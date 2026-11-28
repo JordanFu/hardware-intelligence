@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-  "lastSuccessfulAt": "2026-11-28T10:47:01.251703+00:00",
+  "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+  "lastSuccessfulAt": "2026-11-28T18:15:22.328076+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,25 +55,61 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 60,
-      "matched": 8,
-      "excluded": 52,
+      "matched": 7,
+      "excluded": 53,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-11-28T10:47:01.251703+00:00",
-      "lastSuccessAt": "2026-11-28T10:47:01.251703+00:00",
+      "checkedAt": "2026-11-28T18:15:22.328076+00:00",
+      "lastSuccessAt": "2026-11-28T18:15:22.328076+00:00",
       "received": 50,
-      "matched": 3,
-      "excluded": 47,
+      "matched": 4,
+      "excluded": 46,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "rss-aa5981f9bd5f8caf",
+      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+      "date": "2026-11-28T14:30:00+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-11-28T18:15:22.328076+00:00"
+    },
+    {
+      "id": "rss-37510e144a3f1fa5",
+      "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
+      "url": "https://www.ithome.com/1/034/015.htm",
+      "date": "2026-11-28T13:55:19+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-11-28T18:15:22.328076+00:00"
+    },
+    {
+      "id": "rss-60c6e88b58d4c21f",
+      "title": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布",
+      "url": "https://www.ithome.com/1/033/980.htm",
+      "date": "2026-11-28T10:46:19+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-11-28T18:15:22.328076+00:00"
+    },
     {
       "id": "rss-d8fac39732dfd644",
       "title": "世界最高输电铁塔在江苏首次开展检修，外骨骼机器人辅助极限作业",
@@ -121,6 +157,18 @@
       "category": "可穿戴与眼镜",
       "status": "待核验",
       "discoveredAt": "2026-11-28T10:47:01.251703+00:00"
+    },
+    {
+      "id": "rss-af585889b50f721b",
+      "title": "Best Cyber Monday 2026 3D Printer deals live",
+      "url": "https://www.tomshardware.com/live/news/best-black-friday-3d-printer-deals-day-two",
+      "date": "2026-11-28T08:22:48+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "制造与创作",
+      "status": "待核验",
+      "discoveredAt": "2026-11-28T18:15:22.328076+00:00"
     },
     {
       "id": "rss-25280f317ae24481",
@@ -4825,54 +4873,6 @@
       "category": "制造与创作",
       "status": "待核验",
       "discoveredAt": "2026-11-06T17:29:24.427141+00:00"
-    },
-    {
-      "id": "rss-7dd39f52c78a50bd",
-      "title": "国防部回应“攻击-21”隐身无人机首次在四川舰成功起降：中国军队新域新质作战力量建设取得的重要阶段性成果",
-      "url": "https://www.ithome.com/1/023/343.htm",
-      "date": "2026-11-06T07:07:25+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-11-06T07:39:28.083132+00:00"
-    },
-    {
-      "id": "rss-bcedff7cfd6a8d68",
-      "title": "长城欧拉 5GT 和运动款燃油版 / 混动版激光雷达版开放下订，全车搭载 27 个辅助驾驶传感器",
-      "url": "https://www.ithome.com/1/023/263.htm",
-      "date": "2026-11-06T06:09:13+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-06T07:39:28.083132+00:00"
-    },
-    {
-      "id": "rss-02b3e2fd457151b1",
-      "title": "工信部等六部门：加快推进具身智能、大语言模型、脑机接口、外骨骼等在养老领域应用，鼓励电商平台设立银发消费板块",
-      "url": "https://www.ithome.com/1/023/230.htm",
-      "date": "2026-11-06T05:38:55+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-11-06T05:48:43.574955+00:00"
-    },
-    {
-      "id": "rss-b06c6a4d03736265",
-      "title": "迈从 V9 Turbo+ 头戴耳机“橙光”“烟紫”预售：标配 RGB 磁吸无线充电底座，349 元",
-      "url": "https://www.ithome.com/1/023/084.htm",
-      "date": "2026-11-06T02:04:05+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-06T05:39:30.214176+00:00"
     }
   ]
 }
