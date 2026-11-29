@@ -3,39 +3,135 @@
   "startedAt": "2026-11-06T07:45:08.434151+00:00",
   "nodes": {
     "chain-3": {
-      "attemptedAt": "2026-11-27T00:53:48.256580+00:00",
+      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
       "status": "partial",
-      "assessment": "Tom’s Hardware 转述《华尔街日报》采访，称宇瞻通过备款抓住短暂货源。材料证明的是报道中的准备动作，实际采购数量待查。",
+      "assessment": "从器件变更通知的审阅期限追到真实停产通知，核对采购承诺的时点、出货日期和未指定替代件的条件。",
       "gaps": [
         "补核 Oracle 26C 的 MOQ 计算；各企业实际参数、运输起止、库存边界仍待订单和台账核验。",
         "公开资料没有供应商审核标准、实际通过率、采购质量接口和履约结果。",
-        "具体教育设备的供应商报价、批次和生效时间尚缺。",
+        "TI 的本次通知给出了列名器件最后下单和出货日；具体学习设备所用完整料号、库存、客户订单及替代件批次仍缺。",
         "尚缺公开的宇瞻采购批次、到货证明和备款成本。"
       ],
       "reviewedFields": [
-        "exercise"
+        "basics",
+        "exercise",
+        "flow",
+        "team"
       ],
       "evidence": [
         {
-          "itemId": "m27-r0",
-          "title": "内存紧缺时，宇瞻为何先为采购备现金？",
+          "itemId": "m29-pdn",
+          "title": "器件停产后最后一单怎么买？先把下单、出货和替代验证排成三行",
           "facts": [
             {
-              "claim": "可读转述将备款做法归因于对宇瞻的采访。",
-              "sourceUrl": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
-              "locator": "Tom’s Hardware 转述原发采访的宇瞻段"
+              "claim": "正式通知分别列有末次订购与出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "locator": "PDN 20260209003.3 日期及受影响器件表"
+            },
+            {
+              "claim": "TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。",
+              "sourceUrl": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "locator": "Semiconductor product withdrawal"
             }
           ],
-          "boundary": "本轮未读到《华尔街日报》完整原稿或企业信贷文件；个案不能确定国内整机厂存货、采购价格及交付影响。",
+          "boundary": "只适用于列入该通知的完整料号。未掌握学习机企业使用这些器件或已下单的证据。",
           "sources": [
             {
-              "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
-              "publisherGroup": "华尔街日报",
-              "name": "Tom’s Hardware（转述《华尔街日报》采访）",
-              "publishedAt": "2026-11-26T16:11:07+00:00",
-              "role": "media",
-              "textHash": "4833cc5860352e5500ca650e060bf5c9c80cf87a2ad7853a626def062f1c12fd",
-              "readAt": "2026-11-27T00:45:20.248362+00:00",
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": "2026-02-13",
+              "role": "official",
+              "textHash": "bf8091ecd5920a4048923e32559e63f17dc8a78fba7f1b73ba8bbab61793c2c9",
+              "readAt": "2026-11-29T00:39:16.516938+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "65ffb81f5f87c9adc382e54a0290b5d8fac469162ddd224042efe5301a36db9c",
+              "readAt": "2026-11-29T00:38:10.356898+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e23-ti",
+          "title": "收到元器件变更通知后，留给采购申请样品的时间有多久？",
+          "facts": [
+            {
+              "claim": "公司把收到通知列为可开始影响分析的节点。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "locator": "TI 变更通知流程 FAQ"
+            },
+            {
+              "claim": "TI 允许在变更通知后六十天内申请样品。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "locator": "样品申请期限 FAQ"
+            },
+            {
+              "claim": "2019 年这份通知规定了 180 天样品评估期，并另外列出首次出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "locator": "通知第1页收样起算说明及第3页日期表"
+            }
+          ],
+          "boundary": "当前 FAQ 给出 60 天申样期。历史 PCN 另有 30 天申样、180 天评估的约定，两者适用时期不同；实际订单以对应通知和合同为依据。客户最终验证与量产批准结果未披露。",
+          "sources": [
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "df8186fd098e8dde09feb1f7ba2150664a9bc3bebc98fc96b048128173a5a2fc",
+              "readAt": "2026-11-23T10:40:28.331909+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "publisherGroup": "德州仪器",
+              "name": "TI 样品申请期限 FAQ",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d92be7bf5bc3020f864ada8f0c366a0ce1e5fa6431819af4fb34132b514bb460",
+              "readAt": "2026-11-23T10:40:27.841861+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "TI 工艺变更通知 PCN 20191104001.1",
+              "publishedAt": "2019-12-05",
+              "role": "official",
+              "textHash": "8fc386359c82cbf54cd122ac65a7e1bd1c145fb7038aa69beb0431c3013b2fb9",
+              "readAt": "2026-11-23T10:44:53.578067+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m22-moq",
+          "title": "净缺 100 件，为什么计划员看到一张 150 件的建议单？",
+          "facts": [
+            {
+              "claim": "官方给出净需求 100 与最小订购量 150 的计算例。",
+              "sourceUrl": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+              "locator": "Order Modifiers，Minimum Order Quantity 小节"
+            }
+          ],
+          "boundary": "仅核实该版本软件的计划规则。企业如何配置、供应商接受何种批量及最终采购量仍要看合同与实际订单。",
+          "sources": [
+            {
+              "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+              "publisherGroup": "Oracle",
+              "name": "Oracle",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "db2893ccf268a95d54a91a8c4a324695813562f12ceb6725405bdeb223d946cb",
+              "readAt": "2026-11-22T00:49:07.347292+00:00",
               "coverage": "body"
             }
           ]
@@ -43,20 +139,41 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m27-r0",
-          "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
-          "checkedAt": "2026-11-27T00:45:20.248362+00:00",
+          "itemId": "m29-pdn",
+          "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+          "checkedAt": "2026-11-29T00:39:16.516938+00:00",
           "state": "body",
-          "note": "本轮读取正文。复核宇瞻采访的转述及小批量现货描述。"
+          "note": "本轮读取正文。正式通知分别列有末次订购与出货日期。"
+        },
+        {
+          "itemId": "m29-pdn",
+          "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+          "checkedAt": "2026-11-29T00:38:10.356898+00:00",
+          "state": "body",
+          "note": "本轮读取正文。TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。"
+        },
+        {
+          "itemId": "e23-ti",
+          "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+          "checkedAt": "2026-11-29T00:39:17.567337+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读产品变更通知说明，区分变更通知与产品退出通知。"
+        },
+        {
+          "itemId": "m22-moq",
+          "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+          "checkedAt": "2026-11-29T00:39:17.211727+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复核最低订购量的约束，与停产时限分别记录。"
         }
       ],
-      "reviewedAt": "2026-11-27T00:53:48.256580+00:00",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
       "patch": {
         "basics": "MOQ 是最小订购量；交期包含采购、生产和运输，不能只看供应商承诺。 供应商登记仅是提交资料的入口，不能自动等同于资格审核通过或获得采购订单。 Oracle 26C 计划模块中，净需求 100 件且最小订购量设为 150 件，会产生 150 件的建议单；建议量与实际签约量要用单据另行核对。",
         "exercise": "选一颗关键器件，写出交期风险、替代验证要求和缺料升级路径。 再区分供应商资料登记、资格核验、质量验收和订单获取；无公开依据的门槛标为待核验。 预算评审时将 DRAM 和 NAND 拆成两行，各自列出应用、料号、报价有效期与交货批次。把机构预测写入情景假设，收到供应商报价后再调整成本表。 当现货库存转瞬即逝时，把获得报价、资金可用、供应商确认数量、已锁定交期与最终收货分别记录。缺少确认的数量先保留为采购机会。",
         "team": "研发与采购共同明确替代料边界；供应商质量、计划、财务一起管理风险。小猿管培岗位另提供具体交接样本：销售计划提出配件需求，采购跟进合同和付款，工厂关注物料齐套，售后反馈问题；不能据此推断一人承担全部工作或拥有全部放行权。 采购核对具体通知与可订旧料，研发和质量核对样品及验证结论。放行责任需要项目授权文件。",
         "metrics": "库存周转天数 = 期间平均库存成本 / 期间销售成本 × 期间天数；口径与周期一致。 库存周转须明确成本口径。Oracle Retail 的该指标用本期已售商品成本除以期初、期末库存成本的均值。另将存储现货报价与按季合约报价分列，不能直接跨口径比较。",
-        "flow": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。"
+        "flow": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。"
       },
       "lessons": [
         {
@@ -169,9 +286,20 @@
             "m27-r0"
           ],
           "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+        },
+        {
+          "id": "m29-pdn-chain-3",
+          "title": "末次采购怎样排进研发和售后的时间表？",
+          "learning": "用一张按料号关联的表同步最后下单、最后出货和替代件放行三个时点，同时记录库存及售后需求的假设。",
+          "application": "做学习机备料推演时，把已确认订单、售后需求假设和仍待验证的新料号分列。通知能证明下单规则，实际配额和到货数量须看订单回执。",
+          "boundary": "只适用于列入该通知的完整料号。未掌握学习机企业使用这些器件或已下单的证据。",
+          "itemIds": [
+            "m29-pdn"
+          ],
+          "updatedAt": "2026-11-29T00:44:00.017373+00:00"
         }
       ],
-      "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+      "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "chain-7": {
       "attemptedAt": "2026-11-28T10:46:37.364735+00:00",
@@ -973,40 +1101,106 @@
       "updatedAt": "2026-11-28T00:52:57.772264+00:00"
     },
     "chain-4": {
-      "attemptedAt": "2026-11-27T00:53:48.256580+00:00",
+      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
       "status": "partial",
-      "assessment": "沃尔沃工厂团队和海克斯康机器人部门共同训练 AEON。公开材料将当前训练、随后扩大的试点和实际生产目标分别列出。",
+      "assessment": "检视靖邦披露的 IPQC 核料、SMT 首件和 QA 出货步骤，对照伟锦的换线触发条件，复读测试工装与生产测试站材料。",
       "gaps": [
-        "已核企业制度中的整改归属、复验与例外审批，仍缺具体批次的原始签核记录。",
+        "已核深圳两家制造企业公开的首件和后续出货检查；尚缺同一学习设备批次在换线后的首件编号、异常处置和出货签核记录。",
         "已取得真实工厂的产线周统计，尚缺能逐件重算首次、返测及最终处置的批次流水。",
         "未取得上述公司按同一口径披露的改进前后量产结果。",
         "缺少学习机试产的逐台测项执行记录及变更前后漏测对照。",
         "缺少量产放行记录及现场员工负担对照。"
       ],
       "reviewedFields": [
+        "basics",
+        "exercise",
+        "flow",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "m27-hex",
-          "title": "机器人进厂后谁来教？沃尔沃让自己的团队和供应商一起练",
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
           "facts": [
             {
-              "claim": "供应商公告写明沃尔沃团队与海克斯康机器人部门共同训练。",
-              "sourceUrl": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
-              "locator": "公告第二段与工厂试点安排"
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
             }
           ],
-          "boundary": "未披露工厂内部签字权、量产节拍、岗位数量变化或员工负担的实测结果；学习机例子是迁移练习。",
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
           "sources": [
             {
-              "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
-              "publisherGroup": "海克斯康机器人",
-              "name": "海克斯康机器人",
-              "publishedAt": "2026-11-26",
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
               "role": "official",
-              "textHash": "bf64a12ae32e3bb012bc5cbe693aaf9893f9920c5e98f337f32a9bfd70e5abcc",
-              "readAt": "2026-11-27T00:47:39.364513+00:00",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m24-pi",
+          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
+          "facts": [
+            {
+              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
+              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "locator": "现场视频逐字稿后半段"
+            }
+          ],
+          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
+          "sources": [
+            {
+              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "publisherGroup": "Raspberry Pi",
+              "name": "Raspberry Pi",
+              "publishedAt": "2023-08-01T11:14:48+00:00",
+              "role": "official",
+              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
+              "readAt": "2026-11-24T00:43:08.380245+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m26-fixture",
+          "title": "把研发脚本交给产线，怎样避免提速时漏掉一个必测步骤？",
+          "facts": [
+            {
+              "claim": "作者说明以脚本依赖关系约束产测场景。",
+              "sourceUrl": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "locator": "Exclave 脚本、场景和执行依赖段"
+            }
+          ],
+          "boundary": "属于作者的硬件项目经验；学习机分工是迁移练习，实际适用性和收益需要试产批次验证。",
+          "sources": [
+            {
+              "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "publisherGroup": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "name": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "publishedAt": "2019-03-12",
+              "role": "official",
+              "textHash": "2f229352bf0f71b1dd3805b42f3020ba88b76ec20f9b9d11504d2592d4efac75",
+              "readAt": "2026-11-26T00:40:54.210712+00:00",
               "coverage": "body"
             }
           ]
@@ -1014,16 +1208,37 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m27-hex",
-          "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
-          "checkedAt": "2026-11-27T00:47:39.364513+00:00",
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-11-29T00:38:08.467301+00:00",
           "state": "body",
-          "note": "本轮读取正文。核对工厂参与者、训练任务范围和试点时间。"
+          "note": "本轮读取正文。靖邦介绍了过程质检核料时采用的依据。"
+        },
+        {
+          "itemId": "m29-jb",
+          "url": "https://www.wjpcba.com/company.html",
+          "checkedAt": "2026-11-29T00:38:08.378142+00:00",
+          "state": "body",
+          "note": "本轮读取正文。伟锦称换线时做首件检测，另有出货前批次检验。"
+        },
+        {
+          "itemId": "m24-pi",
+          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+          "checkedAt": "2026-11-29T00:39:19.810292+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读 Raspberry Pi 生产测试站工序说明。"
+        },
+        {
+          "itemId": "m26-fixture",
+          "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+          "checkedAt": "2026-11-29T00:39:19.821249+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读工装覆盖边界，对照首件核料和整机功能验收的区别。"
         }
       ],
-      "reviewedAt": "2026-11-27T00:53:48.256580+00:00",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
       "patch": {
-        "team": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。",
+        "team": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。 换线核料时由过程质检将首件板实物与图纸、BOM 对照。批次出货检查另有对应记录；客户与代工商的签核权需查具体质量约定。",
         "exercise": "沿一次试产异常核对设计版本、工艺条件和关闭证据；为进入下一阶段列清交付物、依赖、验收人和未关闭问题。Autodesk阶段门说明可作为检查框架，系统状态完成不能替代实际验证。",
         "metrics": "一次通过率 = 首次完成该过程并满足质量要求、无需复测或返工等再次处理的单位数 / 进入该过程的单位总数。须固定工序、批次、期间及缺陷规则；不能用返工后最终合格率替代。 ASQ 将返测和离线维修也排除在首次合格之外。生产记录须保留首次判定，再单列返测或维修后的最终处置。 对多站产线还要说明是否按站点比例连乘，是否排除老化站，以及按批次还是按产线周汇总。",
         "basics": "NPI是新产品导入，具体门槛仍需项目定义。DFM关注设计与所选制造工艺的适配；例如Protolabs根据CAD几何提供反馈，分析变量随制造服务变化。几何可制造不等于整机功能、可靠性或量产良率已验证。",
@@ -1163,9 +1378,20 @@
             "m27-hex"
           ],
           "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+        },
+        {
+          "id": "m29-jb-chain-4",
+          "title": "首件板的记录能证明哪一步放行？",
+          "learning": "用首件记录核对开线配置，再向质量团队取得对应批次的出货记录，分别确认谁验了哪一块板、哪一批货。",
+          "application": "学习设备试产可选一个实际批次，把图纸及 BOM 版本、首件板编号、异常处置和出货批次关联。客户实际要求哪些项目签核仍须核对质量协议。",
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "itemIds": [
+            "m29-jb"
+          ],
+          "updatedAt": "2026-11-29T00:44:00.017373+00:00"
         }
       ],
-      "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+      "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "track-2": {
       "attemptedAt": "2026-11-27T10:46:43.619997+00:00",
@@ -2132,78 +2358,150 @@
       "updatedAt": "2026-11-28T00:52:57.772264+00:00"
     },
     "track-4": {
-      "attemptedAt": "2026-11-27T00:53:48.256580+00:00",
+      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
       "status": "partial",
-      "assessment": "拓竹 S1 规格分别给出单帧值、含长度项的体积精度和实验室限定。",
+      "assessment": "复读 Prusa 对单材料余卷和多材料任务的不同建议，并与其他机型的换头时间、跳过单一失败对象两种机制比较。",
       "gaps": [
         "创想三维海外商城确认退货后的寄回期限仍有 7/14 天两种表述，针对具体订单须核实。",
         "跨企业同任务的首次成功率、准备和恢复时间及维护成本仍缺实测。",
-        "同模型的多色方案净节时、废料和良品对照仍待测。",
+        "已核 MMU2S 顺序续卷和误识别造成串料的条件；同一材料组合的良品、废料和恢复净时间仍待跨方案实测。",
         "尚缺现场不同表面与拼接长度下的独立实测。"
       ],
       "reviewedFields": [
-        "metrics"
+        "constraint",
+        "metrics",
+        "team"
       ],
       "evidence": [
         {
-          "itemId": "m27-r6",
-          "title": "拓竹 S1 扫描仪发布：同一份规格里，为什么有两种精度？",
+          "itemId": "m29-prusa",
+          "title": "多料打印自动续卷，什么条件下反而会用错材料？",
           "facts": [
             {
-              "claim": "拓竹写明蓝光模式体积精度中的长度项。",
-              "sourceUrl": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner",
-              "locator": "产品公告，四种模式精度及规格脚注"
-            },
-            {
-              "claim": "规格表明确标注测试条件。",
-              "sourceUrl": "https://store.bblcdn.com/s7/fmpta/d8daa4ae0988445ea90f99341474afce/Bambu_Lab_S1_Technical_Specifications.pdf",
-              "locator": "技术规格第 2 页脚注"
+              "claim": "厂商对多材料任务给出了关闭自动续卷的建议。",
+              "sourceUrl": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "locator": "SpoolJoin · multi-material example"
             }
           ],
-          "boundary": "实验室标称值；暂未见该设备在学习机外壳材料和工况下的独立对照或装配验收结果。",
+          "boundary": "限定 Prusa MMU2S 和该文所述配置。未取得跨机型实测或合格件净时间、节材量的对照。",
           "sources": [
             {
-              "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner",
-              "publisherGroup": "拓竹",
-              "name": "拓竹",
-              "publishedAt": "2026-11-26T14:00:46+00:00",
+              "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "publisherGroup": "Prusa Research",
+              "name": "Prusa Research",
+              "publishedAt": null,
               "role": "official",
-              "textHash": "fad0da65ec9db0b74206e870b2a5f5868ef1cf6e692f08d4683d2615a8cc2446",
-              "readAt": "2026-11-27T00:45:18.545524+00:00",
+              "textHash": "514126b739603d0917f69f5e0ea7808a1460d9db34e92b3371f6fe6ee906f820",
+              "readAt": "2026-11-29T00:38:10.503983+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m25-p3",
+          "title": "拓竹 P3C 标配五个打印工具，换料速度怎么验收到整件？",
+          "facts": [
+            {
+              "claim": "厂商说明标配工具数量。",
+              "sourceUrl": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+              "locator": "产品发布说明首段"
+            },
+            {
+              "claim": "测评记录了两组批量打印用时。",
+              "sourceUrl": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
+              "locator": "测评打印 TPU 履带样件段"
+            }
+          ],
+          "boundary": "独立样件包含两种材料的分别打印，不能当作两机型或多头与单头的对照实验。",
+          "sources": [
+            {
+              "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+              "publisherGroup": "拓竹科技",
+              "name": "拓竹科技",
+              "publishedAt": "2026-11-24",
+              "role": "official",
+              "textHash": "060a4cb5d05b4cc9b5970a4cbcf481153ed4b79fc9ba79962edf2828546dfe30",
+              "readAt": "2026-11-25T00:41:28.384116+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://store.bblcdn.com/s7/fmpta/d8daa4ae0988445ea90f99341474afce/Bambu_Lab_S1_Technical_Specifications.pdf",
-              "publisherGroup": "拓竹",
-              "name": "拓竹",
+              "url": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
+              "publisherGroup": "Tom’s Hardware",
+              "name": "Tom’s Hardware",
+              "publishedAt": "2026-11-24T14:00:00+00:00",
+              "role": "media",
+              "textHash": "c8aba756faf0679478be4814a205fdd24ce53ea45db746068c8db0b4f1ec1f30",
+              "readAt": "2026-11-25T00:40:12.453580+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e21-creality",
+          "title": "同一盘模型坏了一个，怎样记录剩余件的交付？",
+          "facts": [
+            {
+              "claim": "在指定版本和多模型任务下可以跳过有问题的模型。",
+              "sourceUrl": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+              "locator": "K1 系列问题模型跳过功能指引 · 开启条件及确认"
+            },
+            {
+              "claim": "H2D 手册记录首层过高可能降低附着，严重时发生移位或打印失败。",
+              "sourceUrl": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
+              "locator": "第9章 §9.2 首层过高或过低"
+            }
+          ],
+          "boundary": "K1 的跳过功能和 H2D 的首层排障各自限定机型。没有同任务跨机测试，也未取得用户平均节省多少材料和时间的数据。",
+          "sources": [
+            {
+              "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+              "publisherGroup": "创想三维 · K1 系列官方 Wiki",
+              "name": "创想三维 · K1 系列官方 Wiki",
               "publishedAt": null,
               "role": "official",
-              "textHash": "820d30a7e4457496529f3c95d0dc4bf810ac4b88dd45d52ad47ab366cf86bda7",
-              "readAt": "2026-11-27T00:47:39.598696+00:00",
+              "textHash": "752e439639e367aff483dc57056664e1dfad94b28145e4b767868d3c142fba1f",
+              "readAt": "2026-11-21T10:44:14.537821+00:00",
               "coverage": "body"
+            },
+            {
+              "url": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
+              "publisherGroup": "拓竹 H2D 3D 打印用户手册",
+              "name": "拓竹 H2D 3D 打印用户手册",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "b8bd7b2d174d89cb7ac808ccb382d7502e7c0e94446175c37240f922c18b9a18",
+              "readAt": "2026-11-21T10:45:27.969384+00:00",
+              "coverage": "excerpt"
             }
           ]
         }
       ],
       "sourceChecks": [
         {
-          "itemId": "m27-r6",
-          "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner",
-          "checkedAt": "2026-11-27T00:45:18.545524+00:00",
+          "itemId": "m29-prusa",
+          "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+          "checkedAt": "2026-11-29T00:38:10.503983+00:00",
           "state": "body",
-          "note": "本轮读取正文。核对蓝光模式长度项。"
+          "note": "本轮读取正文。厂商对多材料任务给出了关闭自动续卷的建议。"
         },
         {
-          "itemId": "m27-r6",
-          "url": "https://store.bblcdn.com/s7/fmpta/d8daa4ae0988445ea90f99341474afce/Bambu_Lab_S1_Technical_Specifications.pdf",
-          "checkedAt": "2026-11-27T00:47:39.598696+00:00",
+          "itemId": "m25-p3",
+          "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+          "checkedAt": "2026-11-29T00:39:18.108201+00:00",
           "state": "body",
-          "note": "本轮读取正文。核对技术规格的两组精度和实验室脚注。"
+          "note": "本轮读取正文。复读拓竹换头说明，区分换料动作与完整制件耗时。"
+        },
+        {
+          "itemId": "e21-creality",
+          "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+          "checkedAt": "2026-11-29T00:39:17.784296+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复查跳过对象的适用条件，区分对象恢复与材料替换。"
         }
       ],
-      "reviewedAt": "2026-11-27T00:53:48.256580+00:00",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
       "patch": {
-        "constraint": "良率、准备时间、耗材和失败恢复 制造工具不能只按峰值速度比较；需看材料适配、真实任务耗时和型号特定的部署条件。专业焊接设备的使用前提不得与桌面创作设备混同。 在混合喷嘴的同一件模型内，线宽和层高分别影响细节与节拍；两区应在高度带边界重新对齐。此约束来自拓竹 H3C 案例。 H2D 手册说明首层过高可导致附着不良、移位，过低可损伤喷嘴或打印板。先判断故障影响一个对象还是整盘，再选择恢复方式。 对拓竹 H2D 带支撑模型，顶部与水平间距共同影响拆除难度和接触表面质量；吸湿材料还受完工至拆除的等待时间影响。",
+        "constraint": "良率、准备时间、耗材和失败恢复 制造工具不能只按峰值速度比较；需看材料适配、真实任务耗时和型号特定的部署条件。专业焊接设备的使用前提不得与桌面创作设备混同。 在混合喷嘴的同一件模型内，线宽和层高分别影响细节与节拍；两区应在高度带边界重新对齐。此约束来自拓竹 H3C 案例。 H2D 手册说明首层过高可导致附着不良、移位，过低可损伤喷嘴或打印板。先判断故障影响一个对象还是整盘，再选择恢复方式。 对拓竹 H2D 带支撑模型，顶部与水平间距共同影响拆除难度和接触表面质量；吸湿材料还受完工至拆除的等待时间影响。 Prusa MMU2S 耗尽时按槽位顺序续料，多材料任务需考虑误报耗尽后错用下一卷。开印前用指定槽位表和小样分别验收续料与材料正确性。",
         "team": "运动控制、固件、结构、材料、切片软件、制造工程 涉及专业设备时，还需把现场交付、训练和安全责任接口纳入观察；具体职责取决于产品和使用场景。",
         "metrics": "第一次任务成功率；准备时间；废料；维护成本 比较前固定机型、材料、任务与质量要求，另列准备、加工、维护和失败恢复时间；尚无跨企业统一实测数据。 同盘多件要分别记录计划件数、被跳过的对象、最终合格件和重做耗时。可继续执行整盘任务不能替代逐件验收。 试样可记录间距、拆除等待时间、表面损伤和后处理耗时，在外观要求相同的条件下比较。 批量制造测试同时记每盘数量、材料、层高、切片限速和总机时，再分别查合格件数、返工次数与后处理人时。 手持扫描的单帧精度与整件体积精度分别记录。后者如含长度项，应记录物体长度和光源模式，并保留已知基准尺寸的偏差记录。"
       },
@@ -2285,9 +2583,20 @@
             "m27-r6"
           ],
           "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+        },
+        {
+          "id": "m29-prusa-track-4",
+          "title": "自动续卷后，怎样确认制件用对了材料？",
+          "learning": "开印前画出每个槽的材料和切换顺序，对需要保留材料属性的制件，用一轮小样核验耗尽后的实际用料。",
+          "application": "教室打印可以用一个带指定材料的测试件演练耗尽情况，核对打印是否继续、用料是否正确，再分别记录耗材利用和最终合格件。",
+          "boundary": "限定 Prusa MMU2S 和该文所述配置。未取得跨机型实测或合格件净时间、节材量的对照。",
+          "itemIds": [
+            "m29-prusa"
+          ],
+          "updatedAt": "2026-11-29T00:44:00.017373+00:00"
         }
       ],
-      "updatedAt": "2026-11-27T00:53:48.256580+00:00"
+      "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "chain-6": {
       "attemptedAt": "2026-11-28T00:52:57.772264+00:00",
@@ -4782,6 +5091,34 @@
           "hash": "fba4b06ad136e1e7f92b28f9f5b32f9acc407827c69d6d7b435bcafdf089ce01",
           "decision": "integrated",
           "reason": "产品负责写清首次使用需不需要联网，研发报告该请求的服务及语言准备状态，测试在目标机型断网跑同一段录音并记录可见结果。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2026-11-29T00:44:00.017373+00:00",
+      "reviewedNodes": [
+        "chain-3",
+        "chain-4",
+        "track-4"
+      ],
+      "decisions": [
+        {
+          "itemId": "m29-pdn",
+          "hash": "22daadad95d1a30eebe785672952ea58ab72e00d1d52b4cff203d244acbf8a92",
+          "decision": "integrated",
+          "reason": "用一张按料号关联的表同步最后下单、最后出货和替代件放行三个时点，同时记录库存及售后需求的假设。"
+        },
+        {
+          "itemId": "m29-jb",
+          "hash": "36e97b03b10a41aea1f53618b6f510e9a7b5b909b4b6d2a6bfbec6b9119ab983",
+          "decision": "integrated",
+          "reason": "用首件记录核对开线配置，再向质量团队取得对应批次的出货记录，分别确认谁验了哪一块板、哪一批货。"
+        },
+        {
+          "itemId": "m29-prusa",
+          "hash": "86838258c274803a81d700e9e40a05247f4d87d33a2de924b118fcbbbd1c926e",
+          "decision": "integrated",
+          "reason": "开印前画出每个槽的材料和切换顺序，对需要保留材料属性的制件，用一轮小样核验耗尽后的实际用料。"
         }
       ]
     }
@@ -18703,6 +19040,518 @@
           "checkedAt": "2026-11-28T10:43:19.776604+00:00",
           "state": "body",
           "note": "本轮读取正文。核对音频预热与输入、输出延迟定义。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-3",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "status": "partial",
+      "assessment": "从器件变更通知的审阅期限追到真实停产通知，核对采购承诺的时点、出货日期和未指定替代件的条件。",
+      "gaps": [
+        "补核 Oracle 26C 的 MOQ 计算；各企业实际参数、运输起止、库存边界仍待订单和台账核验。",
+        "公开资料没有供应商审核标准、实际通过率、采购质量接口和履约结果。",
+        "TI 的本次通知给出了列名器件最后下单和出货日；具体学习设备所用完整料号、库存、客户订单及替代件批次仍缺。",
+        "尚缺公开的宇瞻采购批次、到货证明和备款成本。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "exercise",
+        "flow",
+        "team"
+      ],
+      "changes": {
+        "flow": {
+          "before": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。",
+          "after": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "m29-pdn-chain-3",
+            "title": "末次采购怎样排进研发和售后的时间表？",
+            "learning": "用一张按料号关联的表同步最后下单、最后出货和替代件放行三个时点，同时记录库存及售后需求的假设。",
+            "application": "做学习机备料推演时，把已确认订单、售后需求假设和仍待验证的新料号分列。通知能证明下单规则，实际配额和到货数量须看订单回执。",
+            "boundary": "只适用于列入该通知的完整料号。未掌握学习机企业使用这些器件或已下单的证据。",
+            "itemIds": [
+              "m29-pdn"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "m29-pdn",
+          "title": "器件停产后最后一单怎么买？先把下单、出货和替代验证排成三行",
+          "facts": [
+            {
+              "claim": "正式通知分别列有末次订购与出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "locator": "PDN 20260209003.3 日期及受影响器件表"
+            },
+            {
+              "claim": "TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。",
+              "sourceUrl": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "locator": "Semiconductor product withdrawal"
+            }
+          ],
+          "boundary": "只适用于列入该通知的完整料号。未掌握学习机企业使用这些器件或已下单的证据。",
+          "sources": [
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": "2026-02-13",
+              "role": "official",
+              "textHash": "bf8091ecd5920a4048923e32559e63f17dc8a78fba7f1b73ba8bbab61793c2c9",
+              "readAt": "2026-11-29T00:39:16.516938+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "65ffb81f5f87c9adc382e54a0290b5d8fac469162ddd224042efe5301a36db9c",
+              "readAt": "2026-11-29T00:38:10.356898+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e23-ti",
+          "title": "收到元器件变更通知后，留给采购申请样品的时间有多久？",
+          "facts": [
+            {
+              "claim": "公司把收到通知列为可开始影响分析的节点。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "locator": "TI 变更通知流程 FAQ"
+            },
+            {
+              "claim": "TI 允许在变更通知后六十天内申请样品。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "locator": "样品申请期限 FAQ"
+            },
+            {
+              "claim": "2019 年这份通知规定了 180 天样品评估期，并另外列出首次出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "locator": "通知第1页收样起算说明及第3页日期表"
+            }
+          ],
+          "boundary": "当前 FAQ 给出 60 天申样期。历史 PCN 另有 30 天申样、180 天评估的约定，两者适用时期不同；实际订单以对应通知和合同为依据。客户最终验证与量产批准结果未披露。",
+          "sources": [
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "df8186fd098e8dde09feb1f7ba2150664a9bc3bebc98fc96b048128173a5a2fc",
+              "readAt": "2026-11-23T10:40:28.331909+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "publisherGroup": "德州仪器",
+              "name": "TI 样品申请期限 FAQ",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d92be7bf5bc3020f864ada8f0c366a0ce1e5fa6431819af4fb34132b514bb460",
+              "readAt": "2026-11-23T10:40:27.841861+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "TI 工艺变更通知 PCN 20191104001.1",
+              "publishedAt": "2019-12-05",
+              "role": "official",
+              "textHash": "8fc386359c82cbf54cd122ac65a7e1bd1c145fb7038aa69beb0431c3013b2fb9",
+              "readAt": "2026-11-23T10:44:53.578067+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m22-moq",
+          "title": "净缺 100 件，为什么计划员看到一张 150 件的建议单？",
+          "facts": [
+            {
+              "claim": "官方给出净需求 100 与最小订购量 150 的计算例。",
+              "sourceUrl": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+              "locator": "Order Modifiers，Minimum Order Quantity 小节"
+            }
+          ],
+          "boundary": "仅核实该版本软件的计划规则。企业如何配置、供应商接受何种批量及最终采购量仍要看合同与实际订单。",
+          "sources": [
+            {
+              "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+              "publisherGroup": "Oracle",
+              "name": "Oracle",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "db2893ccf268a95d54a91a8c4a324695813562f12ceb6725405bdeb223d946cb",
+              "readAt": "2026-11-22T00:49:07.347292+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-pdn",
+          "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+          "checkedAt": "2026-11-29T00:39:16.516938+00:00",
+          "state": "body",
+          "note": "本轮读取正文。正式通知分别列有末次订购与出货日期。"
+        },
+        {
+          "itemId": "m29-pdn",
+          "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+          "checkedAt": "2026-11-29T00:38:10.356898+00:00",
+          "state": "body",
+          "note": "本轮读取正文。TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。"
+        },
+        {
+          "itemId": "e23-ti",
+          "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+          "checkedAt": "2026-11-29T00:39:17.567337+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读产品变更通知说明，区分变更通知与产品退出通知。"
+        },
+        {
+          "itemId": "m22-moq",
+          "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
+          "checkedAt": "2026-11-29T00:39:17.211727+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复核最低订购量的约束，与停产时限分别记录。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-4",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "status": "partial",
+      "assessment": "检视靖邦披露的 IPQC 核料、SMT 首件和 QA 出货步骤，对照伟锦的换线触发条件，复读测试工装与生产测试站材料。",
+      "gaps": [
+        "已核深圳两家制造企业公开的首件和后续出货检查；尚缺同一学习设备批次在换线后的首件编号、异常处置和出货签核记录。",
+        "已取得真实工厂的产线周统计，尚缺能逐件重算首次、返测及最终处置的批次流水。",
+        "未取得上述公司按同一口径披露的改进前后量产结果。",
+        "缺少学习机试产的逐台测项执行记录及变更前后漏测对照。",
+        "缺少量产放行记录及现场员工负担对照。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "exercise",
+        "flow",
+        "team"
+      ],
+      "changes": {
+        "team": {
+          "before": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。",
+          "after": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。 换线核料时由过程质检将首件板实物与图纸、BOM 对照。批次出货检查另有对应记录；客户与代工商的签核权需查具体质量约定。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "m29-jb-chain-4",
+            "title": "首件板的记录能证明哪一步放行？",
+            "learning": "用首件记录核对开线配置，再向质量团队取得对应批次的出货记录，分别确认谁验了哪一块板、哪一批货。",
+            "application": "学习设备试产可选一个实际批次，把图纸及 BOM 版本、首件板编号、异常处置和出货批次关联。客户实际要求哪些项目签核仍须核对质量协议。",
+            "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+            "itemIds": [
+              "m29-jb"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "facts": [
+            {
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
+            }
+          ],
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "sources": [
+            {
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m24-pi",
+          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
+          "facts": [
+            {
+              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
+              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "locator": "现场视频逐字稿后半段"
+            }
+          ],
+          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
+          "sources": [
+            {
+              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "publisherGroup": "Raspberry Pi",
+              "name": "Raspberry Pi",
+              "publishedAt": "2023-08-01T11:14:48+00:00",
+              "role": "official",
+              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
+              "readAt": "2026-11-24T00:43:08.380245+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m26-fixture",
+          "title": "把研发脚本交给产线，怎样避免提速时漏掉一个必测步骤？",
+          "facts": [
+            {
+              "claim": "作者说明以脚本依赖关系约束产测场景。",
+              "sourceUrl": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "locator": "Exclave 脚本、场景和执行依赖段"
+            }
+          ],
+          "boundary": "属于作者的硬件项目经验；学习机分工是迁移练习，实际适用性和收益需要试产批次验证。",
+          "sources": [
+            {
+              "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "publisherGroup": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "name": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "publishedAt": "2019-03-12",
+              "role": "official",
+              "textHash": "2f229352bf0f71b1dd3805b42f3020ba88b76ec20f9b9d11504d2592d4efac75",
+              "readAt": "2026-11-26T00:40:54.210712+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-11-29T00:38:08.467301+00:00",
+          "state": "body",
+          "note": "本轮读取正文。靖邦介绍了过程质检核料时采用的依据。"
+        },
+        {
+          "itemId": "m29-jb",
+          "url": "https://www.wjpcba.com/company.html",
+          "checkedAt": "2026-11-29T00:38:08.378142+00:00",
+          "state": "body",
+          "note": "本轮读取正文。伟锦称换线时做首件检测，另有出货前批次检验。"
+        },
+        {
+          "itemId": "m24-pi",
+          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+          "checkedAt": "2026-11-29T00:39:19.810292+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读 Raspberry Pi 生产测试站工序说明。"
+        },
+        {
+          "itemId": "m26-fixture",
+          "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+          "checkedAt": "2026-11-29T00:39:19.821249+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读工装覆盖边界，对照首件核料和整机功能验收的区别。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-4",
+      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "status": "partial",
+      "assessment": "复读 Prusa 对单材料余卷和多材料任务的不同建议，并与其他机型的换头时间、跳过单一失败对象两种机制比较。",
+      "gaps": [
+        "创想三维海外商城确认退货后的寄回期限仍有 7/14 天两种表述，针对具体订单须核实。",
+        "跨企业同任务的首次成功率、准备和恢复时间及维护成本仍缺实测。",
+        "已核 MMU2S 顺序续卷和误识别造成串料的条件；同一材料组合的良品、废料和恢复净时间仍待跨方案实测。",
+        "尚缺现场不同表面与拼接长度下的独立实测。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics",
+        "team"
+      ],
+      "changes": {
+        "constraint": {
+          "before": "良率、准备时间、耗材和失败恢复 制造工具不能只按峰值速度比较；需看材料适配、真实任务耗时和型号特定的部署条件。专业焊接设备的使用前提不得与桌面创作设备混同。 在混合喷嘴的同一件模型内，线宽和层高分别影响细节与节拍；两区应在高度带边界重新对齐。此约束来自拓竹 H3C 案例。 H2D 手册说明首层过高可导致附着不良、移位，过低可损伤喷嘴或打印板。先判断故障影响一个对象还是整盘，再选择恢复方式。 对拓竹 H2D 带支撑模型，顶部与水平间距共同影响拆除难度和接触表面质量；吸湿材料还受完工至拆除的等待时间影响。",
+          "after": "良率、准备时间、耗材和失败恢复 制造工具不能只按峰值速度比较；需看材料适配、真实任务耗时和型号特定的部署条件。专业焊接设备的使用前提不得与桌面创作设备混同。 在混合喷嘴的同一件模型内，线宽和层高分别影响细节与节拍；两区应在高度带边界重新对齐。此约束来自拓竹 H3C 案例。 H2D 手册说明首层过高可导致附着不良、移位，过低可损伤喷嘴或打印板。先判断故障影响一个对象还是整盘，再选择恢复方式。 对拓竹 H2D 带支撑模型，顶部与水平间距共同影响拆除难度和接触表面质量；吸湿材料还受完工至拆除的等待时间影响。 Prusa MMU2S 耗尽时按槽位顺序续料，多材料任务需考虑误报耗尽后错用下一卷。开印前用指定槽位表和小样分别验收续料与材料正确性。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "m29-prusa-track-4",
+            "title": "自动续卷后，怎样确认制件用对了材料？",
+            "learning": "开印前画出每个槽的材料和切换顺序，对需要保留材料属性的制件，用一轮小样核验耗尽后的实际用料。",
+            "application": "教室打印可以用一个带指定材料的测试件演练耗尽情况，核对打印是否继续、用料是否正确，再分别记录耗材利用和最终合格件。",
+            "boundary": "限定 Prusa MMU2S 和该文所述配置。未取得跨机型实测或合格件净时间、节材量的对照。",
+            "itemIds": [
+              "m29-prusa"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "m29-prusa",
+          "title": "多料打印自动续卷，什么条件下反而会用错材料？",
+          "facts": [
+            {
+              "claim": "厂商对多材料任务给出了关闭自动续卷的建议。",
+              "sourceUrl": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "locator": "SpoolJoin · multi-material example"
+            }
+          ],
+          "boundary": "限定 Prusa MMU2S 和该文所述配置。未取得跨机型实测或合格件净时间、节材量的对照。",
+          "sources": [
+            {
+              "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "publisherGroup": "Prusa Research",
+              "name": "Prusa Research",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "514126b739603d0917f69f5e0ea7808a1460d9db34e92b3371f6fe6ee906f820",
+              "readAt": "2026-11-29T00:38:10.503983+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m25-p3",
+          "title": "拓竹 P3C 标配五个打印工具，换料速度怎么验收到整件？",
+          "facts": [
+            {
+              "claim": "厂商说明标配工具数量。",
+              "sourceUrl": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+              "locator": "产品发布说明首段"
+            },
+            {
+              "claim": "测评记录了两组批量打印用时。",
+              "sourceUrl": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
+              "locator": "测评打印 TPU 履带样件段"
+            }
+          ],
+          "boundary": "独立样件包含两种材料的分别打印，不能当作两机型或多头与单头的对照实验。",
+          "sources": [
+            {
+              "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+              "publisherGroup": "拓竹科技",
+              "name": "拓竹科技",
+              "publishedAt": "2026-11-24",
+              "role": "official",
+              "textHash": "060a4cb5d05b4cc9b5970a4cbcf481153ed4b79fc9ba79962edf2828546dfe30",
+              "readAt": "2026-11-25T00:41:28.384116+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
+              "publisherGroup": "Tom’s Hardware",
+              "name": "Tom’s Hardware",
+              "publishedAt": "2026-11-24T14:00:00+00:00",
+              "role": "media",
+              "textHash": "c8aba756faf0679478be4814a205fdd24ce53ea45db746068c8db0b4f1ec1f30",
+              "readAt": "2026-11-25T00:40:12.453580+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e21-creality",
+          "title": "同一盘模型坏了一个，怎样记录剩余件的交付？",
+          "facts": [
+            {
+              "claim": "在指定版本和多模型任务下可以跳过有问题的模型。",
+              "sourceUrl": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+              "locator": "K1 系列问题模型跳过功能指引 · 开启条件及确认"
+            },
+            {
+              "claim": "H2D 手册记录首层过高可能降低附着，严重时发生移位或打印失败。",
+              "sourceUrl": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
+              "locator": "第9章 §9.2 首层过高或过低"
+            }
+          ],
+          "boundary": "K1 的跳过功能和 H2D 的首层排障各自限定机型。没有同任务跨机测试，也未取得用户平均节省多少材料和时间的数据。",
+          "sources": [
+            {
+              "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+              "publisherGroup": "创想三维 · K1 系列官方 Wiki",
+              "name": "创想三维 · K1 系列官方 Wiki",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "752e439639e367aff483dc57056664e1dfad94b28145e4b767868d3c142fba1f",
+              "readAt": "2026-11-21T10:44:14.537821+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
+              "publisherGroup": "拓竹 H2D 3D 打印用户手册",
+              "name": "拓竹 H2D 3D 打印用户手册",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "b8bd7b2d174d89cb7ac808ccb382d7502e7c0e94446175c37240f922c18b9a18",
+              "readAt": "2026-11-21T10:45:27.969384+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-prusa",
+          "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+          "checkedAt": "2026-11-29T00:38:10.503983+00:00",
+          "state": "body",
+          "note": "本轮读取正文。厂商对多材料任务给出了关闭自动续卷的建议。"
+        },
+        {
+          "itemId": "m25-p3",
+          "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+          "checkedAt": "2026-11-29T00:39:18.108201+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读拓竹换头说明，区分换料动作与完整制件耗时。"
+        },
+        {
+          "itemId": "e21-creality",
+          "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
+          "checkedAt": "2026-11-29T00:39:17.784296+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复查跳过对象的适用条件，区分对象恢复与材料替换。"
         }
       ]
     }
