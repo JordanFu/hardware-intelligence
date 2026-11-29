@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T00:43:13.562879+00:00",
+  "checkedAt": "2026-11-29T10:48:44.064819+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1157,7 +1157,7 @@
       "scopeNote": "消费电子失效分析岗位，未限定学习机",
       "id": "job-797f93614cde9bde",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-11-22T10:41:47.781122+00:00",
+      "lastSeen": "2026-11-29T10:48:44.064819+00:00",
       "sourceHash": "e367857bfc7b181fd665537a96af5c9ec85c08605b3eea26e9d094639bc75bdb",
       "change": "持续可见",
       "versions": [
@@ -4788,6 +4788,25 @@
         }
       ],
       "checkedAt": "2026-11-29T00:43:13.562879+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "到期硬件岗位复查：失效根因到设计改进的接口仍可读。",
+      "familyChecks": [
+        {
+          "family": "硬件",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
+          "jobIds": [
+            "job-797f93614cde9bde"
+          ],
+          "note": "消费者硬件岗位，正文举例手机、PC、机器人，未指明学习设备；未发现实质职责变化。",
+          "readAt": "2026-11-29T10:47:42.347238+00:00"
+        }
+      ],
+      "checkedAt": "2026-11-29T10:48:44.064819+00:00"
     }
   ],
   "insights": [
