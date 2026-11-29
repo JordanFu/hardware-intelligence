@@ -637,50 +637,80 @@
         "recorder"
       ],
       "brief": {
-        "lead": "钉钉官方市场把 A1 录音设备与日历、纪要、待办相连，呈现“采集之后进入工作流”的设计。对照录音设备时，可从这条链路检查信息能否真正被继续使用。",
+        "lead": "钉钉 A1 可以把录音和元数据本地传给应用。随后，用户选用的听记服务处理音频；会议技能再把纪要交给绑定账号。三步可分别检验。",
         "points": [
-          "官方市场显示 DingTalk A1 / A1 Pro 等硬件入口。",
-          "钉钉发布的“会议自动驾驶”说明描述日程感知、A1录音、纪要、行动项与待办的连接。"
+          "钉钉市场列出硬件入口；独立技能详情说明日历触发、生成待办及纪要接收方。",
+          "服务规则把个人与组织权益分开。购买时的权益、能否查看纪要及线下录音是否已告知参与者，都需要各自核实。"
         ]
       },
       "dimensions": {
-        "product": "AI录音设备及配套应用，按具体设备和软件版本核验。",
-        "content": "纪要与行动项连接；原音追溯、检索、导出与配额需实测。",
-        "channel": "市场显示硬件与应用入口；实际成交、软件套餐及长期使用成本待核验。",
-        "delivery": "未取得该产品的供应链、制造质量和售后结果资料。",
+        "product": "A1 与应用之间的录音文件、元数据可经蓝牙或同一局域网 Wi-Fi 传输。",
+        "content": "听记服务负责转写与智能总结；会议技能说明行动项可创建待办，并向 A1 绑定用户推送纪要。",
+        "channel": "听记规则区分个人和组织权益，具体价格与配额以对应订购页为准。",
+        "delivery": "设备到应用的本地文件传输、服务端任务结果和纪要送达分项验收。实际断网转写能力及售后情况待测。",
         "organization": "研究问题：设备、语音服务、纪要质量和工作流连接分别由谁负责？这是接口问题，不是组织事实。"
       },
-      "boundary": "仅为官方市场披露的功能和技能说明；未执行录音或工作流、未验证兼容性与成效，不能当作默认自动执行能力。",
+      "boundary": "适用于所引 A1、听记规则及特定技能说明。在线会议开启提醒只按对应会议场景解释，线下提醒、端到端离线能力和实际工作成效尚待实测。",
       "gaps": [
         "当前业务组织图、编制与净增岗位未披露。",
         "本资料不提供可比的学习或工作成效验证。"
       ],
       "sources": [
         {
-          "id": "edu-dingtalk",
-          "title": "钉钉 · AI应用服务市场",
-          "url": "https://aihub.dingtalk.com/",
-          "publishedAt": null,
+          "id": "ding-skill-meeting",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "title": "钉钉官方技能 · 会议自动驾驶",
+          "publishedAt": "2026-05-19",
           "role": "official",
-          "readAt": "2026-11-09T02:06:02.575877+00:00",
-          "coverage": "excerpt",
-          "textHash": "474811e1038c01d951cca0fa5ca81b745e142c647c42f951152a4a390ccdc790"
+          "readAt": "2026-11-29T10:43:03.202199+00:00",
+          "coverage": "body",
+          "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e"
+        },
+        {
+          "id": "ding-a1-transfer",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "title": "钉钉基本功能隐私权政策",
+          "publishedAt": "2026-09-18",
+          "role": "official",
+          "readAt": "2026-11-29T10:41:45.068350+00:00",
+          "coverage": "body",
+          "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf"
+        },
+        {
+          "id": "ding-listen-service",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "title": "AI 听记服务使用规则",
+          "publishedAt": "2026-09-11",
+          "role": "official",
+          "readAt": "2026-11-29T10:41:44.878935+00:00",
+          "coverage": "body",
+          "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0"
         }
       ],
       "facts": [
         {
-          "sourceId": "edu-dingtalk",
-          "claim": "官方市场展示A1硬件入口。",
-          "locator": "AI硬件"
+          "sourceId": "ding-skill-meeting",
+          "claim": "钉钉发布的会议技能点名 A1，描述生成纪要、创建待办并向绑定账号推送。",
+          "locator": "技能概述、开发者及最近发布时间"
         },
         {
-          "sourceId": "edu-dingtalk",
-          "claim": "钉钉发布的技能描述录音后生成纪要、提取行动项并创建待办。",
-          "locator": "技能 / 会议自动驾驶"
+          "sourceId": "ding-a1-transfer",
+          "claim": "A1 与应用可通过蓝牙或局域网 Wi-Fi 传送录音及元数据，文件传输在本地完成。",
+          "locator": "AI 听记：智能录音设备"
+        },
+        {
+          "sourceId": "ding-a1-transfer",
+          "claim": "在线会议听记由主持人控制开启权限，参会人会收到开启提醒。",
+          "locator": "音视频会议 · 主持人权限与参会人提醒"
+        },
+        {
+          "sourceId": "ding-listen-service",
+          "claim": "听记可从语音转写生成总结，个人与组织权益依购买时说明确定。",
+          "locator": "服务定义及服务费用与权益"
         }
       ],
-      "updatedAt": "2026-11-09T02:07:26.706398+00:00",
-      "reviewedAt": "2026-11-22T00:50:54.415164+00:00",
+      "updatedAt": "2026-11-29T10:46:57.655164+00:00",
+      "reviewedAt": "2026-11-29T10:46:57.655164+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "钉钉",
@@ -4130,6 +4160,72 @@
           "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-11-29T10:46:57.655164+00:00",
+      "summary": "补复核钉钉 A1 录音设备档案，明确设备与应用传输、语音服务及接收者三项边界。",
+      "checks": [
+        {
+          "company": "钉钉",
+          "url": "https://aihub.dingtalk.com/",
+          "name": "钉钉应用市场",
+          "state": "error",
+          "checkedAt": "2026-11-29T10:41:44.676893+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "直接访问失败，浏览器可定位卡片。"
+        },
+        {
+          "company": "钉钉",
+          "url": "https://aihub.dingtalk.com/",
+          "name": "钉钉应用市场",
+          "state": "index",
+          "checkedAt": "2026-11-29T10:42:14.259050+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "浏览器核对 A1 硬件入口，另有独立技能、政策和规则正文支撑档案。"
+        },
+        {
+          "company": "钉钉",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "state": "body",
+          "checkedAt": "2026-11-29T10:43:03.202199+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "钉钉发布的会议技能点名 A1，描述生成纪要、创建待办并向绑定账号推送。"
+        },
+        {
+          "company": "钉钉",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "name": "钉钉基本功能隐私权政策",
+          "state": "body",
+          "checkedAt": "2026-11-29T10:41:45.068350+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "A1 与应用可通过蓝牙或局域网 Wi-Fi 传送录音及元数据，文件传输在本地完成。"
+        },
+        {
+          "company": "钉钉",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "name": "AI 听记服务使用规则",
+          "state": "body",
+          "checkedAt": "2026-11-29T10:41:44.878935+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "听记可从语音转写生成总结，个人与组织权益依购买时说明确定。"
+        }
+      ]
     }
   ],
   "history": [
@@ -7048,6 +7144,132 @@
             "delivery": "未取得该产品的供应链、制造质量和售后结果资料。",
             "organization": "研究问题：家长端权限、设备账号与学习记录发生冲突时由哪个团队承接？实际职责待招聘或制度验证。"
           }
+        }
+      }
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-11-29T10:46:57.655164+00:00",
+      "status": "reviewed",
+      "assessment": "由市场入口追到三份官方正文，核对 A1 传输、听记服务、纪要推送对象及商业权益，并保留线下和离线未知项。",
+      "changes": {
+        "brief": {
+          "before": {
+            "lead": "钉钉官方市场把 A1 录音设备与日历、纪要、待办相连，呈现“采集之后进入工作流”的设计。对照录音设备时，可从这条链路检查信息能否真正被继续使用。",
+            "points": [
+              "官方市场显示 DingTalk A1 / A1 Pro 等硬件入口。",
+              "钉钉发布的“会议自动驾驶”说明描述日程感知、A1录音、纪要、行动项与待办的连接。"
+            ]
+          },
+          "after": {
+            "lead": "钉钉 A1 可以把录音和元数据本地传给应用。随后，用户选用的听记服务处理音频；会议技能再把纪要交给绑定账号。三步可分别检验。",
+            "points": [
+              "钉钉市场列出硬件入口；独立技能详情说明日历触发、生成待办及纪要接收方。",
+              "服务规则把个人与组织权益分开。购买时的权益、能否查看纪要及线下录音是否已告知参与者，都需要各自核实。"
+            ]
+          }
+        },
+        "dimensions": {
+          "before": {
+            "product": "AI录音设备及配套应用，按具体设备和软件版本核验。",
+            "content": "纪要与行动项连接；原音追溯、检索、导出与配额需实测。",
+            "channel": "市场显示硬件与应用入口；实际成交、软件套餐及长期使用成本待核验。",
+            "delivery": "未取得该产品的供应链、制造质量和售后结果资料。",
+            "organization": "研究问题：设备、语音服务、纪要质量和工作流连接分别由谁负责？这是接口问题，不是组织事实。"
+          },
+          "after": {
+            "product": "A1 与应用之间的录音文件、元数据可经蓝牙或同一局域网 Wi-Fi 传输。",
+            "content": "听记服务负责转写与智能总结；会议技能说明行动项可创建待办，并向 A1 绑定用户推送纪要。",
+            "channel": "听记规则区分个人和组织权益，具体价格与配额以对应订购页为准。",
+            "delivery": "设备到应用的本地文件传输、服务端任务结果和纪要送达分项验收。实际断网转写能力及售后情况待测。",
+            "organization": "研究问题：设备、语音服务、纪要质量和工作流连接分别由谁负责？这是接口问题，不是组织事实。"
+          }
+        },
+        "facts": {
+          "before": [
+            {
+              "sourceId": "edu-dingtalk",
+              "claim": "官方市场展示A1硬件入口。",
+              "locator": "AI硬件"
+            },
+            {
+              "sourceId": "edu-dingtalk",
+              "claim": "钉钉发布的技能描述录音后生成纪要、提取行动项并创建待办。",
+              "locator": "技能 / 会议自动驾驶"
+            }
+          ],
+          "after": [
+            {
+              "sourceId": "ding-skill-meeting",
+              "claim": "钉钉发布的会议技能点名 A1，描述生成纪要、创建待办并向绑定账号推送。",
+              "locator": "技能概述、开发者及最近发布时间"
+            },
+            {
+              "sourceId": "ding-a1-transfer",
+              "claim": "A1 与应用可通过蓝牙或局域网 Wi-Fi 传送录音及元数据，文件传输在本地完成。",
+              "locator": "AI 听记：智能录音设备"
+            },
+            {
+              "sourceId": "ding-a1-transfer",
+              "claim": "在线会议听记由主持人控制开启权限，参会人会收到开启提醒。",
+              "locator": "音视频会议 · 主持人权限与参会人提醒"
+            },
+            {
+              "sourceId": "ding-listen-service",
+              "claim": "听记可从语音转写生成总结，个人与组织权益依购买时说明确定。",
+              "locator": "服务定义及服务费用与权益"
+            }
+          ]
+        },
+        "sources": {
+          "before": [
+            {
+              "id": "edu-dingtalk",
+              "title": "钉钉 · AI应用服务市场",
+              "url": "https://aihub.dingtalk.com/",
+              "publishedAt": null,
+              "role": "official",
+              "readAt": "2026-11-09T02:06:02.575877+00:00",
+              "coverage": "excerpt",
+              "textHash": "474811e1038c01d951cca0fa5ca81b745e142c647c42f951152a4a390ccdc790"
+            }
+          ],
+          "after": [
+            {
+              "id": "ding-skill-meeting",
+              "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "title": "钉钉官方技能 · 会议自动驾驶",
+              "publishedAt": "2026-05-19",
+              "role": "official",
+              "readAt": "2026-11-29T10:43:03.202199+00:00",
+              "coverage": "body",
+              "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e"
+            },
+            {
+              "id": "ding-a1-transfer",
+              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "title": "钉钉基本功能隐私权政策",
+              "publishedAt": "2026-09-18",
+              "role": "official",
+              "readAt": "2026-11-29T10:41:45.068350+00:00",
+              "coverage": "body",
+              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf"
+            },
+            {
+              "id": "ding-listen-service",
+              "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "title": "AI 听记服务使用规则",
+              "publishedAt": "2026-09-11",
+              "role": "official",
+              "readAt": "2026-11-29T10:41:44.878935+00:00",
+              "coverage": "body",
+              "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0"
+            }
+          ]
+        },
+        "boundary": {
+          "before": "仅为官方市场披露的功能和技能说明；未执行录音或工作流、未验证兼容性与成效，不能当作默认自动执行能力。",
+          "after": "适用于所引 A1、听记规则及特定技能说明。在线会议开启提醒只按对应会议场景解释，线下提醒、端到端离线能力和实际工作成效尚待实测。"
         }
       }
     }

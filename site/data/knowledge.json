@@ -861,53 +861,72 @@
       "updatedAt": "2026-11-28T00:52:57.772264+00:00"
     },
     "chain-1": {
-      "attemptedAt": "2026-11-28T00:52:57.772264+00:00",
+      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
       "status": "partial",
-      "assessment": "从学习设备的典型任务出发，检验谁操作、哪一端可见、哪些结果仍需监护人确认。",
+      "assessment": "复核钉钉设备传输声明、技能接收对象和听记服务规则，明确任务成功需从接收者一端查证。",
       "gaps": [
         "已核对阅读笔对照测验方法；国内学习硬件的原始立项签核及量产后同条件任务数据仍缺。",
         "不同班额下的等待、参与和独立完成记录未获公开。",
-        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？"
+        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？",
+        "钉钉已公开 A1 本地传输和会议技能接收对象；仍缺具体线下场景中参与者获知、实际接收与任务完成的受控测试。"
       ],
       "reviewedFields": [
-        "exercise"
+        "exercise",
+        "flow",
+        "metrics",
+        "team"
       ],
       "evidence": [
         {
-          "itemId": "m28-hwatch",
-          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
+          "itemId": "e29-a1",
+          "title": "录音传到手机后，谁会收到纪要？沿钉钉 A1 查三次交付",
           "facts": [
             {
-              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-              "locator": "设置说明，机型差异及禁用期间行为段"
+              "claim": "钉钉将本地传输限定在录音设备与应用之间。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "locator": "AI 听记及智能录音设备段"
             },
             {
-              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
-              "locator": "SOS 启动及停止条件"
+              "claim": "技能介绍说明纪要的默认推送对象。",
+              "sourceUrl": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "locator": "会议自动驾驶 · 功能说明"
+            },
+            {
+              "claim": "听记服务规则列明转写及智能总结。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "locator": "服务定义"
             }
           ],
-          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
+          "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
           "sources": [
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-              "publisherGroup": "华为消费者业务",
-              "name": "华为消费者业务",
-              "publishedAt": null,
+              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-18",
               "role": "official",
-              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
-              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf",
+              "readAt": "2026-11-29T10:41:45.068350+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
-              "publisherGroup": "华为消费者业务",
-              "name": "华为消费者业务",
-              "publishedAt": null,
+              "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-05-19",
               "role": "official",
-              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
-              "readAt": "2026-11-28T00:45:12.460479+00:00",
+              "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e",
+              "readAt": "2026-11-29T10:43:03.202199+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-11",
+              "role": "official",
+              "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0",
+              "readAt": "2026-11-29T10:41:44.878935+00:00",
               "coverage": "body"
             }
           ]
@@ -944,31 +963,38 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m28-hwatch",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-          "checkedAt": "2026-11-28T00:45:12.042154+00:00",
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-11-29T10:41:45.068350+00:00",
           "state": "body",
-          "note": "本轮读取正文。华为消费者业务。核对与该条结论直接相关的段落。"
+          "note": "本轮读取正文。钉钉将本地传输限定在录音设备与应用之间。"
         },
         {
-          "itemId": "m28-hwatch",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
-          "checkedAt": "2026-11-28T00:45:12.460479+00:00",
+          "itemId": "e29-a1",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-11-29T10:43:03.202199+00:00",
           "state": "body",
-          "note": "本轮读取正文。华为消费者业务。核对与该条结论直接相关的段落。"
+          "note": "本轮读取正文。技能介绍说明纪要的默认推送对象。"
+        },
+        {
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "checkedAt": "2026-11-29T10:41:44.878935+00:00",
+          "state": "body",
+          "note": "本轮读取正文。听记服务规则列明转写及智能总结。"
         },
         {
           "itemId": "task-success-criteria",
           "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
-          "checkedAt": "2026-11-28T00:50:20.238741+00:00",
+          "checkedAt": "2026-11-29T10:41:48.674715+00:00",
           "state": "body",
-          "note": "本轮读取正文。复读任务成功判据，核对完全成功与部分成功的区分。"
+          "note": "本轮读取正文。复核任务成功与部分成功的定义。"
         }
       ],
-      "reviewedAt": "2026-11-28T00:52:57.772264+00:00",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
       "patch": {
         "team": "用户研究、产品、销售、服务一起区分使用者、购买者与渠道反馈。 平台型硬件还需区分内容创作者、最终使用者与实体履约伙伴；活动意见是需求线索，不能替代使用验证。",
-        "exercise": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。",
+        "exercise": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。 在得到参与者同意的模拟会议中分别核对应用收到音频、语音服务返回文字、绑定账号收到纪要。测试账号的访问权限与纪要质量各自验收。",
         "basics": "JTBD 关注人在具体处境下希望取得的进步，包含功能、社会和情感三个维度。访谈明确所求进步后，将其转成用户可完成、测试者可观察的任务；在参与者中分别报告完整成功和各类部分成功。",
         "flow": "用户任务、情境和替代方案 → 需求优先级与验收条件 早期试玩可以触发改版。将触发改版的观察和新版验收结果分别记录，正式评估未完成时保留待测任务。 学习设备进校时，记录新活动替代了哪节课、由谁监督、比较组保留什么活动。",
         "metrics": "目标任务完成率 = 在约定情境下完成任务的人次 / 尝试人次；明确人群、任务、时间。 评估辅助阅读时，分开报告扫词操作是否成功、用户主观反馈和教材理解测验结果；比较条件需说明是否启用朗读、释义等额外帮助。 报告课堂试点的学业变化要注明对照条件和效应量单位；标准差、卷面分与百分比各有不同含义。"
@@ -1096,9 +1122,20 @@
             "m28-hwatch"
           ],
           "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+        },
+        {
+          "id": "e29-a1-chain-1",
+          "title": "测试录音笔时，怎样确认纪要交给了正确的人？",
+          "learning": "设计学习录音产品时，设备、语音服务和工作流分别交付可验证的结果，并在共享环节查清谁被告知、谁能看到什么。",
+          "application": "用取得参与者同意的测试录音分别核对原音、文字、接收账号及共享范围。钉钉线上会议的开启提醒按对应软件场景理解，线下录音须另查现场的知情方式。",
+          "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
+          "itemIds": [
+            "e29-a1"
+          ],
+          "updatedAt": "2026-11-29T10:46:57.768274+00:00"
         }
       ],
-      "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+      "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-4": {
       "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
@@ -1394,64 +1431,65 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "track-2": {
-      "attemptedAt": "2026-11-27T10:46:43.619997+00:00",
+      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
       "status": "partial",
-      "assessment": "从限时授权离线可用性追到权限撤回的最后一步，DOOR 区分应用更新和门锁同步，Google 的 Nest × Yale 说明另列离线时的限时授权限制。",
+      "assessment": "从门锁授权与主平台联动追到设备真实记录的事件类型，核对日志位置、按条数保留以及门传感器的作用。",
       "gaps": [
         "DOOR 文档已明确特定非联网门锁的同步条件；实际撤权时延、与其他平台的互操作仍待实测。",
         "没有可比故障率、用户样本和售后改善数据。",
-        "未查得同一条件下不同品牌对离线限时授权的完整实测。"
+        "未查得同一条件下不同品牌对离线限时授权的完整实测。",
+        "Nuki 文档区分锁动作与门传感器事件；当前未获同门同次开合的跨设备实测。"
       ],
       "reviewedFields": [
         "chain",
         "constraint",
-        "team"
+        "metrics"
       ],
       "evidence": [
         {
-          "itemId": "e27-doorweb",
-          "title": "访客权限已在应用中撤销，物业怎样确认门锁也收到了？",
+          "itemId": "e29-nukijson",
+          "title": "门锁记录了“解锁”，能据此判断门真的打开过吗？",
           "facts": [
             {
-              "claim": "官方支持页限定了可操作的邀请人。",
-              "sourceUrl": "https://support.door.com/hc/en-us/articles/40212854012695-How-do-I-revoke-guest-access",
-              "locator": "About this feature 与 Steps"
+              "claim": "Nuki 明确按设备代际区分可保留的动作条数。",
+              "sourceUrl": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "locator": "官方帮助文章 · Door Sensor 及代际说明"
             }
           ],
-          "boundary": "记录的是 DOOR 官方说明。实际传播时间、其他品牌表现及现场撤权成功率未获得独立验证。学习设备例子为测试建议。",
+          "boundary": "仅为 Nuki 所列设备的记录语义；未实测撤权时延、跨品牌表现或现场故障率。",
           "sources": [
             {
-              "url": "https://support.door.com/hc/en-us/articles/40212854012695-How-do-I-revoke-guest-access",
-              "publisherGroup": "DOOR 官方支持",
-              "name": "DOOR 官方支持",
+              "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "publisherGroup": "Nuki 官方帮助中心",
+              "name": "Nuki 官方帮助中心",
               "publishedAt": null,
               "role": "official",
-              "textHash": "5a0743f816b3c6e81a4c063d30cf3760954fbdfecb5732e6bfb0e4cd1a55c218",
-              "readAt": "2026-11-27T10:39:11.823300+00:00",
+              "textHash": "d4c02171eebd188563cf96e383f6cb89548b0895858f2d9fe64dab30ce7129a2",
+              "readAt": "2026-11-29T10:43:06.117241+00:00",
               "coverage": "body"
             }
           ]
         },
         {
-          "itemId": "e25-nest",
-          "title": "智能门锁离线，平时能用的限时授权还能兑现吗？",
+          "itemId": "m24-multi",
+          "title": "同一盏灯接入两个平台，怎样验证第二个平台真的接好了？",
           "facts": [
             {
-              "claim": "该机型对限时授权用户给出单独的离线限制。",
-              "sourceUrl": "https://support.google.com/googlehome/answer/9233966?hl=en",
-              "locator": "Offline 使用说明 Important 段"
+              "claim": "官方流程允许为第二个平台生成临时配对凭据。",
+              "sourceUrl": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
+              "locator": "Share the devices 与配对后的控制检查"
             }
           ],
-          "boundary": "限于对应机型及该帮助页描述的离线状态。其他产品的离线授权行为需要各自的说明或实测。",
+          "boundary": "仅限该指南描述的兼容配置。离线撤权、跨品牌响应时延及失败率仍须另测。",
           "sources": [
             {
-              "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
-              "publisherGroup": "Google Nest 帮助",
-              "name": "Google Nest 帮助",
+              "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
+              "publisherGroup": "Google Home 官方帮助",
+              "name": "Google Home 官方帮助",
               "publishedAt": null,
               "role": "official",
-              "textHash": "9a3dfb63d3ec9fa92e6eb72e59cf0fa28338a82be0006407a076effaa017bf18",
-              "readAt": "2026-11-25T10:43:01.191512+00:00",
+              "textHash": "efbefd835dfaacace4234f8ddd09a1b6895cf7819cbbd0b19bda5b10b8cf5db6",
+              "readAt": "2026-11-24T00:43:03.338151+00:00",
               "coverage": "body"
             }
           ]
@@ -1509,67 +1547,36 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m24-multi",
-          "title": "同一盏灯接入两个平台，怎样验证第二个平台真的接好了？",
-          "facts": [
-            {
-              "claim": "官方流程允许为第二个平台生成临时配对凭据。",
-              "sourceUrl": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-              "locator": "Share the devices 与配对后的控制检查"
-            }
-          ],
-          "boundary": "仅限该指南描述的兼容配置。离线撤权、跨品牌响应时延及失败率仍须另测。",
-          "sources": [
-            {
-              "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-              "publisherGroup": "Google Home 官方帮助",
-              "name": "Google Home 官方帮助",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "efbefd835dfaacace4234f8ddd09a1b6895cf7819cbbd0b19bda5b10b8cf5db6",
-              "readAt": "2026-11-24T00:43:03.338151+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
-          "itemId": "e27-doorweb",
-          "url": "https://support.door.com/hc/en-us/articles/40212854012695-How-do-I-revoke-guest-access",
-          "checkedAt": "2026-11-27T10:39:11.823300+00:00",
+          "itemId": "e29-nukijson",
+          "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+          "checkedAt": "2026-11-29T10:43:06.117241+00:00",
           "state": "body",
-          "note": "本轮读取正文。DOOR 关于邀请人权限、联网及离线设备同步条件的说明。"
-        },
-        {
-          "itemId": "e25-nest",
-          "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
-          "checkedAt": "2026-11-27T10:39:35.347236+00:00",
-          "state": "body",
-          "note": "本轮读取正文。Nest × Yale 帮助页涉及的是断网时限时访问能力。"
-        },
-        {
-          "itemId": "e20-mi",
-          "url": "https://www.mi.com/global/support/article/KA-07429/",
-          "checkedAt": "2026-11-27T10:39:33.000024+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对小米设备共享的应用入口。"
+          "note": "本轮读取正文。Nuki 明确按设备代际区分可保留的动作条数。"
         },
         {
           "itemId": "m24-multi",
           "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-          "checkedAt": "2026-11-27T10:39:35.351962+00:00",
+          "checkedAt": "2026-11-29T10:41:49.320992+00:00",
           "state": "body",
-          "note": "本轮读取正文。SmartThings 文档区分主平台发起与次平台接入。"
+          "note": "本轮读取正文。复读 Matter 多平台关联的设置范围。"
+        },
+        {
+          "itemId": "e20-mi",
+          "url": "https://www.mi.com/global/support/article/KA-07429/",
+          "checkedAt": "2026-11-29T10:41:46.652399+00:00",
+          "state": "body",
+          "note": "本轮读取正文。核对共享入口与设备事件证据的区别。"
         }
       ],
-      "reviewedAt": "2026-11-27T10:46:43.619997+00:00",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
       "patch": {
         "constraint": "兼容性、配网成本、稳定性与家庭成员协同。离线范围须按触发、动作和反馈分别核对：Aqara M200说明部分自动化本地执行，但云推送仍需要云连接；不能据“本地自动化”承诺全部提醒和远程控制可用。 适配平台和中枢是前置条件。丢失标签超出近距离链路时，三星的远距离发现依赖附近参与离线查找的设备，历史记录的时间不等于当前位置。 测试智能门锁的离线体验时，将常规授权、限时授权和远程通知分别列项。按对应型号记录离线时仍可执行的操作、失败提示与恢复条件。 回收访客权限时也要区分应用受理与门锁同步。按邀请人、目标设备和连接方式留存回执；DOOR 对未联网设备给出的近端同步要求仅适用于其产品。",
         "team": "嵌入式、连接协议、云平台、客户端、认证与售后 售后交给协议、固件或平台团队的信息应包含型号/版本、连接路径、受影响范围和复现步骤；诊断日志按支持范围自愿启用，并保留本地保存选择。 产品、客户端与售后可用临时照护者借用一台设备的情境，逐项核对邀约界面、可操作的设备、可执行的动作及回收权限的角色。",
-        "metrics": "配网成功率；离线可用率；跨品牌联动失败率 观察时分别记录单设备、桥接路径和平台功能故障；固定型号、固件和平台组合后再比较，不能把重置后重新配网成功视为全部功能恢复。",
+        "metrics": "配网成功率；离线可用率；跨品牌联动失败率 观察时分别记录单设备、桥接路径和平台功能故障；固定型号、固件和平台组合后再比较，不能把重置后重新配网成功视为全部功能恢复。 事件统计分开记录锁舌动作、门传感器观测到的开合和人工核实的通行。解释历史记录时核对设备代际、传感器和覆盖的条数范围。",
         "chain": "连接协议 → 设备与网关 → 场景联动 → 安装与售后 服务切换时，将设备控制、自动迁移的历史和需手动导出的文件分列。不同条目可能对应不同期限和操作人。 Matter 设备跨平台接入时，在主平台生成临时凭据，到第二个平台完成配对，再用一次真实控制核对两端的状态是否一致。"
       },
       "lessons": [
@@ -1672,9 +1679,20 @@
             "e25-nest"
           ],
           "updatedAt": "2026-11-27T10:46:43.619997+00:00"
+        },
+        {
+          "id": "e29-nukijson-track-2",
+          "title": "一次解锁、一次开门、一次通行，需要哪些证据？",
+          "learning": "复盘一次事件时先列证据来源：锁动作、门传感器事件及现场确认分别回答不同问题，缺一项就标明该环节未知。",
+          "application": "记录按动作条数滚动覆盖；高频使用地点与低频地点的可追溯天数可能不同，售后答复应以实际可读范围为准。",
+          "boundary": "仅为 Nuki 所列设备的记录语义；未实测撤权时延、跨品牌表现或现场故障率。",
+          "itemIds": [
+            "e29-nukijson"
+          ],
+          "updatedAt": "2026-11-29T10:46:57.768274+00:00"
         }
       ],
-      "updatedAt": "2026-11-27T10:46:43.619997+00:00"
+      "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-2": {
       "attemptedAt": "2026-11-28T10:46:37.364735+00:00",
@@ -1902,13 +1920,13 @@
       "updatedAt": "2026-11-28T10:46:37.364735+00:00"
     },
     "chain-5": {
-      "attemptedAt": "2026-11-27T10:46:43.619997+00:00",
+      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
       "status": "partial",
-      "assessment": "在原有美国资料外补查澳大利亚对包装、说明书、散装货的要求；重读千分一对生产直通率的定义，以及 Yoto 二次补救要求。未获一件实际出口产品的合规或召回完结证据。",
+      "assessment": "对照监管重发召回通知及供应商的更换指南，补足家庭报装如何进入核验记录；这仍无法给出该召回实际完成率。",
       "gaps": [
         "已核美澳两份不同范围的资料；其他市场、具体产品判定和实际包装抽检结果仍待查。",
         "现场故障与部署成效没有可比当前结果；本次仅核验制造指标的定义和追溯线索。",
-        "缺少逐台处理记录，无法评估第二次补救的实际覆盖率。"
+        "Yoto 已说明安装后登记及核验流程，仍缺符合条件、已寄、已报装、核验通过及恢复使用的分阶段实绩。"
       ],
       "reviewedFields": [
         "basics",
@@ -1918,78 +1936,25 @@
       ],
       "evidence": [
         {
-          "itemId": "e27-auweb",
-          "title": "含纽扣电池的配件出口澳大利亚，警示印在说明书上就够了吗？",
+          "itemId": "e29-yoto-browser",
+          "title": "儿童音频播放器召回：寄出新电池以后，厂商用什么确认用户报装？",
           "facts": [
             {
-              "claim": "监管指南说明一般包装要求中的正面警示符号。",
-              "sourceUrl": "https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-information-standard",
-              "locator": "Warnings on packaging；另见 Lower risk products"
+              "claim": "Yoto 说明电池登记用于核验与跟踪。",
+              "sourceUrl": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "locator": "Ordering the Battery Replacement Kit · registration"
             }
           ],
-          "boundary": "限于澳大利亚该信息标准及所述产品情形；正式供货应结合标准全文及适用例外。没有特定学习设备通过认证或现场合规的结论。",
+          "boundary": "针对 Yoto Mini 2021–2023 版的厂商流程。未获逐台登记、核验及实际恢复使用数据。",
           "sources": [
             {
-              "url": "https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-information-standard",
-              "publisherGroup": "澳大利亚竞争与消费者委员会",
-              "name": "澳大利亚竞争与消费者委员会",
-              "publishedAt": null,
+              "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "publisherGroup": "Yoto",
+              "name": "Yoto",
+              "publishedAt": "2026-09-04",
               "role": "official",
-              "textHash": "8c1eae349e9ee44de9061f0332b01848825dcd6480c7fd147e671a08557d4c88",
-              "readAt": "2026-11-27T10:39:11.824593+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "m20-button",
-          "title": "电池仓过了测试，包装能出货吗？把结构验证与警示文案放进同一次放行评审",
-          "facts": [
-            {
-              "claim": "指南将整机包装警示列为独立要求。",
-              "sourceUrl": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-              "locator": "Products Containing or Designed to Use Button Cell or Coin Batteries 小节"
-            }
-          ],
-          "boundary": "适用于指南界定的美国消费品范围，部分玩具及特定电池有不同适用条件。不能据此断定某款学习设备适用或通过认证。",
-          "sources": [
-            {
-              "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-              "publisherGroup": "美国消费品安全委员会 CPSC",
-              "name": "美国消费品安全委员会 CPSC",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "be4664ad3a096e45e9756ba65ab4fd6388484654b708226bc3a767889f8be8be",
-              "readAt": "2026-11-20T00:39:19.289751+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "qfy-outsourcing-control",
-          "title": "智能笔外协案例：生产执行与工艺、质量责任分开看",
-          "facts": [
-            {
-              "claim": "公司披露全制程外协的技术与品控责任。",
-              "sourceUrl": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "locator": "回复第81至82页：全制程外协"
-            },
-            {
-              "claim": "披露的生产直通率排除返工、返修和重工。",
-              "sourceUrl": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "locator": "回复第83页：生产直通率口径"
-            }
-          ],
-          "boundary": "历史申报回复节选，未全文阅读或独立验证；智能笔供应商的做法不能归为客户品牌内部制度，也不证明当前良率和组织成效。",
-          "sources": [
-            {
-              "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "name": "千分一 · 第二轮审核问询回复（历史材料）",
-              "publishedAt": null,
-              "publisherGroup": "千分一",
-              "role": "official",
-              "textHash": "e4298694324f305b6e8fd7a9a9f248fca7b10d1a776417531750961f3a1bdfb1",
-              "readAt": "2026-11-17T00:45:51.020581+00:00",
+              "textHash": "5ef4e9db33b94dc36b274b092b3157fedd1ba75c21a78ddbdaf74683c61b3747",
+              "readAt": "2026-11-29T10:42:18.702583+00:00",
               "coverage": "excerpt"
             }
           ]
@@ -2032,44 +1997,61 @@
               "coverage": "body"
             }
           ]
+        },
+        {
+          "itemId": "m20-button",
+          "title": "电池仓过了测试，包装能出货吗？把结构验证与警示文案放进同一次放行评审",
+          "facts": [
+            {
+              "claim": "指南将整机包装警示列为独立要求。",
+              "sourceUrl": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+              "locator": "Products Containing or Designed to Use Button Cell or Coin Batteries 小节"
+            }
+          ],
+          "boundary": "适用于指南界定的美国消费品范围，部分玩具及特定电池有不同适用条件。不能据此断定某款学习设备适用或通过认证。",
+          "sources": [
+            {
+              "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+              "publisherGroup": "美国消费品安全委员会 CPSC",
+              "name": "美国消费品安全委员会 CPSC",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "be4664ad3a096e45e9756ba65ab4fd6388484654b708226bc3a767889f8be8be",
+              "readAt": "2026-11-20T00:39:19.289751+00:00",
+              "coverage": "body"
+            }
+          ]
         }
       ],
       "sourceChecks": [
         {
-          "itemId": "e27-auweb",
-          "url": "https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-information-standard",
-          "checkedAt": "2026-11-27T10:39:11.824593+00:00",
+          "itemId": "e29-yoto-browser",
+          "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+          "checkedAt": "2026-11-29T10:42:18.702583+00:00",
           "state": "body",
-          "note": "本轮读取正文。ACCC 指南对包装正面、说明书、散装与较低风险产品的分项要求。"
-        },
-        {
-          "itemId": "m20-button",
-          "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-          "checkedAt": "2026-11-27T10:39:32.507430+00:00",
-          "state": "body",
-          "note": "本轮读取正文。CPSC 指南单列玩具与警示适用范围。"
-        },
-        {
-          "itemId": "qfy-outsourcing-control",
-          "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-          "checkedAt": "2026-11-27T10:39:32.706016+00:00",
-          "state": "body",
-          "note": "本轮读取正文。审核回复第 83 页的直通率定义排除返工和返修。"
+          "note": "本轮读取原文相关段落。Yoto 说明电池登记用于核验与跟踪。"
         },
         {
           "itemId": "e25-yoto",
           "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-          "checkedAt": "2026-11-27T10:39:32.433867+00:00",
+          "checkedAt": "2026-11-29T10:41:46.176124+00:00",
           "state": "body",
-          "note": "本轮读取正文。召回公告指出已领取旧线缆的人也需申请新的电池更换套件。"
+          "note": "本轮读取正文。核对第二次补救与原线缆替换的区别。"
+        },
+        {
+          "itemId": "m20-button",
+          "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+          "checkedAt": "2026-11-29T10:41:45.667084+00:00",
+          "state": "body",
+          "note": "本轮读取正文。核对先判断适用产品再实施补救的范围。"
         }
       ],
-      "reviewedAt": "2026-11-27T10:46:43.619997+00:00",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
       "patch": {
         "flow": "风险识别与需求 → 验证证据、过程控制与上市条件 对有明确使用限制的设备，还要检查现场条件、训练和责任人员是否满足该型号说明，不能仅凭设备合格就认为现场可用。 对适用美国纽扣电池要求的产品，出货评审同时核对电池仓样件、使用与滥用测试、实物及包装警示和随附说明；不同版本的包材分别检查。 儿童可拆部件发生风险时，记录部件怎样脱落、包装识别码、销售渠道和售后处置凭证。分别记录涉及数量与已办理数量。 固件升级作为召回措施时，登记涉及的序列或批次、设备实际版本、通知和升级回执，再验证修复后的风险。 召回方案更改后，以设备批次和补救版本核对通知范围，分开记录已通知、领取套件及完成更换；在上一版登记为完成的用户仍可能需要第二次联系。",
         "team": "质量、安全、研发、制造与服务协同定义缺陷等级、放行权和整改验证。 MetalFab 官方资料要求指定激光安全负责人并限制进入受控区域的人员；这是特定产品的部署职责样本，不能替代其他产品的法规与风险评估。",
         "basics": "初始质量关注开始使用时是否符合要求；可靠性关注运行一段时间后是否仍满足要求。初始合格不能证明使用期可靠。可靠性、安全与法规准入是不同问题；本轮仅核对初始质量与使用期可靠性的时间区分，安全及认证范围仍待专门复核。",
-        "metrics": "生产直通率应明确工序范围、首次检验和返工排除规则；最终检验合格不等于全流程一次通过。现场故障率仍需同时记录样本、使用条件与时间窗。",
+        "metrics": "生产直通率应明确工序范围、首次检验和返工排除规则；最终检验合格不等于全流程一次通过。现场故障率仍需同时记录样本、使用条件与时间窗。 召回项目按同一批受影响设备区分资格、寄发、报装和核验。用旧设备和新配件序列号对账，每个数量说明分母与截止日。",
         "exercise": "给一种故障写出发现、遏制、原因、纠正、复验及防复发的责任链。 从一个受影响设备出发核对旧版、更新是否成功、更新后的测试情境，以及更新失败时的服务入口。 对含纽扣电池的附件，按实际目标市场分别检查盒装、散装与随附说明，记录适用条款、例外及待核实的实物版本。"
       },
       "lessons": [
@@ -2172,9 +2154,20 @@
             "e27-auweb"
           ],
           "updatedAt": "2026-11-27T10:46:43.619997+00:00"
+        },
+        {
+          "id": "e29-yoto-browser-chain-5",
+          "title": "配件寄出、用户报装、厂商核验各算哪一步？",
+          "learning": "按旧设备与新配件的身份标识连接寄出、报装和核验记录，各步骤分别统计。",
+          "application": "登记是用户对安装的报告。要判断是否安全恢复使用，还需另查功能验证、异常回访或维修结果，不能从套件数量推算。",
+          "boundary": "针对 Yoto Mini 2021–2023 版的厂商流程。未获逐台登记、核验及实际恢复使用数据。",
+          "itemIds": [
+            "e29-yoto-browser"
+          ],
+          "updatedAt": "2026-11-29T10:46:57.768274+00:00"
         }
       ],
-      "updatedAt": "2026-11-27T10:46:43.619997+00:00"
+      "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-8": {
       "attemptedAt": "2026-11-28T00:52:57.772264+00:00",
@@ -5119,6 +5112,34 @@
           "hash": "86838258c274803a81d700e9e40a05247f4d87d33a2de924b118fcbbbd1c926e",
           "decision": "integrated",
           "reason": "开印前画出每个槽的材料和切换顺序，对需要保留材料属性的制件，用一轮小样核验耗尽后的实际用料。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2026-11-29T10:46:57.768274+00:00",
+      "reviewedNodes": [
+        "chain-5",
+        "track-2",
+        "chain-1"
+      ],
+      "decisions": [
+        {
+          "itemId": "e29-yoto-browser",
+          "hash": "766b882abc6e256b1133d6664eac736c4e0cbecf0afc311e3fe6207cf54db7bb",
+          "decision": "integrated",
+          "reason": "按旧设备与新配件的身份标识连接寄出、报装和核验记录，各步骤分别统计。"
+        },
+        {
+          "itemId": "e29-nukijson",
+          "hash": "6b6c8fd081ca1334aacf8b062656728c36883dae5eb40fec46648c4545a135c1",
+          "decision": "integrated",
+          "reason": "复盘一次事件时先列证据来源：锁动作、门传感器事件及现场确认分别回答不同问题，缺一项就标明该环节未知。"
+        },
+        {
+          "itemId": "e29-a1",
+          "hash": "745f4d5d67c1e50a3519a8101e802fb9f72c998b34fc9102fc725133111eae5f",
+          "decision": "integrated",
+          "reason": "设计学习录音产品时，设备、语音服务和工作流分别交付可验证的结果，并在共享环节查清谁被告知、谁能看到什么。"
         }
       ]
     }
@@ -19552,6 +19573,475 @@
           "checkedAt": "2026-11-29T00:39:17.784296+00:00",
           "state": "body",
           "note": "本轮读取正文。复查跳过对象的适用条件，区分对象恢复与材料替换。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-5",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "status": "partial",
+      "assessment": "对照监管重发召回通知及供应商的更换指南，补足家庭报装如何进入核验记录；这仍无法给出该召回实际完成率。",
+      "gaps": [
+        "已核美澳两份不同范围的资料；其他市场、具体产品判定和实际包装抽检结果仍待查。",
+        "现场故障与部署成效没有可比当前结果；本次仅核验制造指标的定义和追溯线索。",
+        "Yoto 已说明安装后登记及核验流程，仍缺符合条件、已寄、已报装、核验通过及恢复使用的分阶段实绩。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "exercise",
+        "flow",
+        "metrics"
+      ],
+      "changes": {
+        "metrics": {
+          "before": "生产直通率应明确工序范围、首次检验和返工排除规则；最终检验合格不等于全流程一次通过。现场故障率仍需同时记录样本、使用条件与时间窗。",
+          "after": "生产直通率应明确工序范围、首次检验和返工排除规则；最终检验合格不等于全流程一次通过。现场故障率仍需同时记录样本、使用条件与时间窗。 召回项目按同一批受影响设备区分资格、寄发、报装和核验。用旧设备和新配件序列号对账，每个数量说明分母与截止日。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e29-yoto-browser-chain-5",
+            "title": "配件寄出、用户报装、厂商核验各算哪一步？",
+            "learning": "按旧设备与新配件的身份标识连接寄出、报装和核验记录，各步骤分别统计。",
+            "application": "登记是用户对安装的报告。要判断是否安全恢复使用，还需另查功能验证、异常回访或维修结果，不能从套件数量推算。",
+            "boundary": "针对 Yoto Mini 2021–2023 版的厂商流程。未获逐台登记、核验及实际恢复使用数据。",
+            "itemIds": [
+              "e29-yoto-browser"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e29-yoto-browser",
+          "title": "儿童音频播放器召回：寄出新电池以后，厂商用什么确认用户报装？",
+          "facts": [
+            {
+              "claim": "Yoto 说明电池登记用于核验与跟踪。",
+              "sourceUrl": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "locator": "Ordering the Battery Replacement Kit · registration"
+            }
+          ],
+          "boundary": "针对 Yoto Mini 2021–2023 版的厂商流程。未获逐台登记、核验及实际恢复使用数据。",
+          "sources": [
+            {
+              "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "publisherGroup": "Yoto",
+              "name": "Yoto",
+              "publishedAt": "2026-09-04",
+              "role": "official",
+              "textHash": "5ef4e9db33b94dc36b274b092b3157fedd1ba75c21a78ddbdaf74683c61b3747",
+              "readAt": "2026-11-29T10:42:18.702583+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        },
+        {
+          "itemId": "e25-yoto",
+          "title": "儿童播放器召回方案升级，已经领过配件的家庭还要做什么？",
+          "facts": [
+            {
+              "claim": "第二轮通知覆盖已经领取上一轮配件的消费者。",
+              "sourceUrl": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
+              "locator": "Remedy 段"
+            },
+            {
+              "claim": "首轮通知列明智能充电线。",
+              "sourceUrl": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
+              "locator": "原召回补救说明"
+            }
+          ],
+          "boundary": "两轮公开通知说明补救方案改变；公开资料没有给出逐户触达率、更换完成率或团队内部汇报关系。",
+          "sources": [
+            {
+              "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
+              "publisherGroup": "美国消费品安全委员会",
+              "name": "美国消费品安全委员会",
+              "publishedAt": "2024-12-12",
+              "role": "official",
+              "textHash": "24dfdcb291f3624909affe7023bf39ad31d7ff9f9b0215a37f423703f9922801",
+              "readAt": "2026-11-25T10:42:58.281180+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
+              "publisherGroup": "美国消费品安全委员会",
+              "name": "美国消费品安全委员会",
+              "publishedAt": "2024-04-11",
+              "role": "official",
+              "textHash": "cf583ab4e9acaaaf0fbae26c4d4a485a574b736b32470bb0423121463dc44ab8",
+              "readAt": "2026-11-25T10:42:58.464676+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m20-button",
+          "title": "电池仓过了测试，包装能出货吗？把结构验证与警示文案放进同一次放行评审",
+          "facts": [
+            {
+              "claim": "指南将整机包装警示列为独立要求。",
+              "sourceUrl": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+              "locator": "Products Containing or Designed to Use Button Cell or Coin Batteries 小节"
+            }
+          ],
+          "boundary": "适用于指南界定的美国消费品范围，部分玩具及特定电池有不同适用条件。不能据此断定某款学习设备适用或通过认证。",
+          "sources": [
+            {
+              "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+              "publisherGroup": "美国消费品安全委员会 CPSC",
+              "name": "美国消费品安全委员会 CPSC",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "be4664ad3a096e45e9756ba65ab4fd6388484654b708226bc3a767889f8be8be",
+              "readAt": "2026-11-20T00:39:19.289751+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-yoto-browser",
+          "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+          "checkedAt": "2026-11-29T10:42:18.702583+00:00",
+          "state": "body",
+          "note": "本轮读取原文相关段落。Yoto 说明电池登记用于核验与跟踪。"
+        },
+        {
+          "itemId": "e25-yoto",
+          "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
+          "checkedAt": "2026-11-29T10:41:46.176124+00:00",
+          "state": "body",
+          "note": "本轮读取正文。核对第二次补救与原线缆替换的区别。"
+        },
+        {
+          "itemId": "m20-button",
+          "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+          "checkedAt": "2026-11-29T10:41:45.667084+00:00",
+          "state": "body",
+          "note": "本轮读取正文。核对先判断适用产品再实施补救的范围。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-2",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "status": "partial",
+      "assessment": "从门锁授权与主平台联动追到设备真实记录的事件类型，核对日志位置、按条数保留以及门传感器的作用。",
+      "gaps": [
+        "DOOR 文档已明确特定非联网门锁的同步条件；实际撤权时延、与其他平台的互操作仍待实测。",
+        "没有可比故障率、用户样本和售后改善数据。",
+        "未查得同一条件下不同品牌对离线限时授权的完整实测。",
+        "Nuki 文档区分锁动作与门传感器事件；当前未获同门同次开合的跨设备实测。"
+      ],
+      "reviewedFields": [
+        "chain",
+        "constraint",
+        "metrics"
+      ],
+      "changes": {
+        "metrics": {
+          "before": "配网成功率；离线可用率；跨品牌联动失败率 观察时分别记录单设备、桥接路径和平台功能故障；固定型号、固件和平台组合后再比较，不能把重置后重新配网成功视为全部功能恢复。",
+          "after": "配网成功率；离线可用率；跨品牌联动失败率 观察时分别记录单设备、桥接路径和平台功能故障；固定型号、固件和平台组合后再比较，不能把重置后重新配网成功视为全部功能恢复。 事件统计分开记录锁舌动作、门传感器观测到的开合和人工核实的通行。解释历史记录时核对设备代际、传感器和覆盖的条数范围。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e29-nukijson-track-2",
+            "title": "一次解锁、一次开门、一次通行，需要哪些证据？",
+            "learning": "复盘一次事件时先列证据来源：锁动作、门传感器事件及现场确认分别回答不同问题，缺一项就标明该环节未知。",
+            "application": "记录按动作条数滚动覆盖；高频使用地点与低频地点的可追溯天数可能不同，售后答复应以实际可读范围为准。",
+            "boundary": "仅为 Nuki 所列设备的记录语义；未实测撤权时延、跨品牌表现或现场故障率。",
+            "itemIds": [
+              "e29-nukijson"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e29-nukijson",
+          "title": "门锁记录了“解锁”，能据此判断门真的打开过吗？",
+          "facts": [
+            {
+              "claim": "Nuki 明确按设备代际区分可保留的动作条数。",
+              "sourceUrl": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "locator": "官方帮助文章 · Door Sensor 及代际说明"
+            }
+          ],
+          "boundary": "仅为 Nuki 所列设备的记录语义；未实测撤权时延、跨品牌表现或现场故障率。",
+          "sources": [
+            {
+              "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "publisherGroup": "Nuki 官方帮助中心",
+              "name": "Nuki 官方帮助中心",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d4c02171eebd188563cf96e383f6cb89548b0895858f2d9fe64dab30ce7129a2",
+              "readAt": "2026-11-29T10:43:06.117241+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m24-multi",
+          "title": "同一盏灯接入两个平台，怎样验证第二个平台真的接好了？",
+          "facts": [
+            {
+              "claim": "官方流程允许为第二个平台生成临时配对凭据。",
+              "sourceUrl": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
+              "locator": "Share the devices 与配对后的控制检查"
+            }
+          ],
+          "boundary": "仅限该指南描述的兼容配置。离线撤权、跨品牌响应时延及失败率仍须另测。",
+          "sources": [
+            {
+              "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
+              "publisherGroup": "Google Home 官方帮助",
+              "name": "Google Home 官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "efbefd835dfaacace4234f8ddd09a1b6895cf7819cbbd0b19bda5b10b8cf5db6",
+              "readAt": "2026-11-24T00:43:03.338151+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e20-mi",
+          "title": "给家人开设备权限，分享一台设备和加入整个家庭差在哪里？",
+          "facts": [
+            {
+              "claim": "小米支持页分别说明设备卡片分享与邀请家庭成员这两条路径。",
+              "sourceUrl": "https://www.mi.com/global/support/article/KA-07429/",
+              "locator": "Method 1 / Method 3"
+            },
+            {
+              "claim": "SmartThings 的邀请以地点为单位，只能由地点所有者移除成员。",
+              "sourceUrl": "https://www.samsung.com/us/support/answer/ANS10002634/",
+              "locator": "Invite members / View or remove members"
+            },
+            {
+              "claim": "家庭管理员可以添加普通成员，但不能删除整个家庭。",
+              "sourceUrl": "https://developer.tuya.com/en/docs/app-development/extension-family-member?id=Kcy2iwdhz60pm",
+              "locator": "Home Member Management · Member roles（2025-12-25 更新）"
+            }
+          ],
+          "boundary": "三份资料分别来自小米全球版说明、三星美国支持页和涂鸦 SDK。插件、地区、门锁等特定设备权限，以及撤销在离线设备上何时生效，仍需逐项核验。",
+          "sources": [
+            {
+              "url": "https://www.mi.com/global/support/article/KA-07429/",
+              "publisherGroup": "小米全球支持",
+              "name": "小米全球支持",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d29456e292cfb87704e1fe7d05cda807cf8dc2288fbaccde5087ee01d0eaac50",
+              "readAt": "2026-11-20T10:42:16.984424+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.samsung.com/us/support/answer/ANS10002634/",
+              "publisherGroup": "Samsung 美国支持",
+              "name": "Samsung 美国支持",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e336a8fb80343eb6458527cb239d48aa4d2f546369a89e603292fa2c4007ace2",
+              "readAt": "2026-11-20T10:42:17.836170+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://developer.tuya.com/en/docs/app-development/extension-family-member?id=Kcy2iwdhz60pm",
+              "publisherGroup": "涂鸦 Smart App SDK",
+              "name": "涂鸦 Smart App SDK",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "991699639eb2465541f4c84e8753712d3a84cb1ca4cdb40d110279207828dd50",
+              "readAt": "2026-11-20T10:42:52.227992+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-nukijson",
+          "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+          "checkedAt": "2026-11-29T10:43:06.117241+00:00",
+          "state": "body",
+          "note": "本轮读取正文。Nuki 明确按设备代际区分可保留的动作条数。"
+        },
+        {
+          "itemId": "m24-multi",
+          "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
+          "checkedAt": "2026-11-29T10:41:49.320992+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复读 Matter 多平台关联的设置范围。"
+        },
+        {
+          "itemId": "e20-mi",
+          "url": "https://www.mi.com/global/support/article/KA-07429/",
+          "checkedAt": "2026-11-29T10:41:46.652399+00:00",
+          "state": "body",
+          "note": "本轮读取正文。核对共享入口与设备事件证据的区别。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-1",
+      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "status": "partial",
+      "assessment": "复核钉钉设备传输声明、技能接收对象和听记服务规则，明确任务成功需从接收者一端查证。",
+      "gaps": [
+        "已核对阅读笔对照测验方法；国内学习硬件的原始立项签核及量产后同条件任务数据仍缺。",
+        "不同班额下的等待、参与和独立完成记录未获公开。",
+        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？",
+        "钉钉已公开 A1 本地传输和会议技能接收对象；仍缺具体线下场景中参与者获知、实际接收与任务完成的受控测试。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow",
+        "metrics",
+        "team"
+      ],
+      "changes": {
+        "exercise": {
+          "before": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。",
+          "after": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。 在得到参与者同意的模拟会议中分别核对应用收到音频、语音服务返回文字、绑定账号收到纪要。测试账号的访问权限与纪要质量各自验收。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e29-a1-chain-1",
+            "title": "测试录音笔时，怎样确认纪要交给了正确的人？",
+            "learning": "设计学习录音产品时，设备、语音服务和工作流分别交付可验证的结果，并在共享环节查清谁被告知、谁能看到什么。",
+            "application": "用取得参与者同意的测试录音分别核对原音、文字、接收账号及共享范围。钉钉线上会议的开启提醒按对应软件场景理解，线下录音须另查现场的知情方式。",
+            "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
+            "itemIds": [
+              "e29-a1"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e29-a1",
+          "title": "录音传到手机后，谁会收到纪要？沿钉钉 A1 查三次交付",
+          "facts": [
+            {
+              "claim": "钉钉将本地传输限定在录音设备与应用之间。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "locator": "AI 听记及智能录音设备段"
+            },
+            {
+              "claim": "技能介绍说明纪要的默认推送对象。",
+              "sourceUrl": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "locator": "会议自动驾驶 · 功能说明"
+            },
+            {
+              "claim": "听记服务规则列明转写及智能总结。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "locator": "服务定义"
+            }
+          ],
+          "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
+          "sources": [
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-18",
+              "role": "official",
+              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf",
+              "readAt": "2026-11-29T10:41:45.068350+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-05-19",
+              "role": "official",
+              "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e",
+              "readAt": "2026-11-29T10:43:03.202199+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-11",
+              "role": "official",
+              "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0",
+              "readAt": "2026-11-29T10:41:44.878935+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "task-success-criteria",
+          "title": "孩子拍完题就算成功吗？教研和产品怎样约定一次任务的终点",
+          "facts": [
+            {
+              "claim": "完成率按参与者能否完成指定任务计算。",
+              "sourceUrl": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
+              "locator": "Measuring Success"
+            },
+            {
+              "claim": "遇到部分成功时，作者建议分级报告人数比例。",
+              "sourceUrl": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
+              "locator": "Reporting Levels of Success"
+            }
+          ],
+          "boundary": "原文用订花任务解释度量方法。拍题是学习硬件的应用示例，尚无竞品在这个任务上的测量结果或放行阈值。",
+          "sources": [
+            {
+              "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
+              "publisherGroup": "Nielsen Norman Group",
+              "name": "Jakob Nielsen 与 Raluca Budiu",
+              "publishedAt": "2001-02-17",
+              "role": "research",
+              "textHash": "cbe2047b44e0d15bb9a81b55a025eeb613a38c110a7c9adfe61742aa5d8ac7c3",
+              "readAt": "2026-11-19T10:39:23.443650+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-11-29T10:41:45.068350+00:00",
+          "state": "body",
+          "note": "本轮读取正文。钉钉将本地传输限定在录音设备与应用之间。"
+        },
+        {
+          "itemId": "e29-a1",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-11-29T10:43:03.202199+00:00",
+          "state": "body",
+          "note": "本轮读取正文。技能介绍说明纪要的默认推送对象。"
+        },
+        {
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "checkedAt": "2026-11-29T10:41:44.878935+00:00",
+          "state": "body",
+          "note": "本轮读取正文。听记服务规则列明转写及智能总结。"
+        },
+        {
+          "itemId": "task-success-criteria",
+          "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
+          "checkedAt": "2026-11-29T10:41:48.674715+00:00",
+          "state": "body",
+          "note": "本轮读取正文。复核任务成功与部分成功的定义。"
         }
       ]
     }
