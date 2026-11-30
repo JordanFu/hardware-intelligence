@@ -3,9 +3,9 @@
   "startedAt": "2026-11-06T07:45:08.434151+00:00",
   "nodes": {
     "chain-3": {
-      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "从器件变更通知的审阅期限追到真实停产通知，核对采购承诺的时点、出货日期和未指定替代件的条件。",
+      "assessment": "按厂址分开复核设备投资与拟购土地，并对照采购方能执行的下单日期、客户认证及交付窗口。",
       "gaps": [
         "补核 Oracle 26C 的 MOQ 计算；各企业实际参数、运输起止、库存边界仍待订单和台账核验。",
         "公开资料没有供应商审核标准、实际通过率、采购质量接口和履约结果。",
@@ -14,11 +14,48 @@
       ],
       "reviewedFields": [
         "basics",
-        "exercise",
-        "flow",
-        "team"
+        "flow"
       ],
       "evidence": [
+        {
+          "itemId": "e30-ibi",
+          "title": "揖斐电批准约 1715 亿日元基板投资，另一块拟购厂地尚无投产日期",
+          "facts": [
+            {
+              "claim": "设备投资公告列明预算及自 2030 财年起投运和量产的计划。",
+              "sourceUrl": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+              "locator": "董事会决议 · 投资概述"
+            },
+            {
+              "claim": "另一幅拟购土地的建厂、投运和产能仍在研究。",
+              "sourceUrl": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+              "locator": "拟取得土地概况前一段"
+            }
+          ],
+          "boundary": "仅涉及高性能 IC 封装基板。客户配额、量产良率、实际交付日及终端硬件价格影响仍待披露。",
+          "sources": [
+            {
+              "url": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+              "publisherGroup": "IBIDEN",
+              "name": "IBIDEN",
+              "publishedAt": "2026-11-30",
+              "role": "official",
+              "textHash": "ab98e9b1ef8c571723a24d1466a3ddc1a3f6c89cfff312d72d7b04d483feb783",
+              "readAt": "2026-11-30T10:40:01.422686+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+              "publisherGroup": "揖斐电",
+              "name": "揖斐电",
+              "publishedAt": "2026-11-30",
+              "role": "official",
+              "textHash": "1295f9cf9fe9b34ca8200c4ed6178ffcf5c2153dd0061ef024e33edda1269c82",
+              "readAt": "2026-11-30T10:40:51.013826+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "m29-pdn",
           "title": "器件停产后最后一单怎么买？先把下单、出货和替代验证排成三行",
@@ -57,123 +94,38 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "e23-ti",
-          "title": "收到元器件变更通知后，留给采购申请样品的时间有多久？",
-          "facts": [
-            {
-              "claim": "公司把收到通知列为可开始影响分析的节点。",
-              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
-              "locator": "TI 变更通知流程 FAQ"
-            },
-            {
-              "claim": "TI 允许在变更通知后六十天内申请样品。",
-              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
-              "locator": "样品申请期限 FAQ"
-            },
-            {
-              "claim": "2019 年这份通知规定了 180 天样品评估期，并另外列出首次出货日期。",
-              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
-              "locator": "通知第1页收样起算说明及第3页日期表"
-            }
-          ],
-          "boundary": "当前 FAQ 给出 60 天申样期。历史 PCN 另有 30 天申样、180 天评估的约定，两者适用时期不同；实际订单以对应通知和合同为依据。客户最终验证与量产批准结果未披露。",
-          "sources": [
-            {
-              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
-              "publisherGroup": "德州仪器",
-              "name": "德州仪器",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "df8186fd098e8dde09feb1f7ba2150664a9bc3bebc98fc96b048128173a5a2fc",
-              "readAt": "2026-11-23T10:40:28.331909+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
-              "publisherGroup": "德州仪器",
-              "name": "TI 样品申请期限 FAQ",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "d92be7bf5bc3020f864ada8f0c366a0ce1e5fa6431819af4fb34132b514bb460",
-              "readAt": "2026-11-23T10:40:27.841861+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
-              "publisherGroup": "德州仪器",
-              "name": "TI 工艺变更通知 PCN 20191104001.1",
-              "publishedAt": "2019-12-05",
-              "role": "official",
-              "textHash": "8fc386359c82cbf54cd122ac65a7e1bd1c145fb7038aa69beb0431c3013b2fb9",
-              "readAt": "2026-11-23T10:44:53.578067+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "m22-moq",
-          "title": "净缺 100 件，为什么计划员看到一张 150 件的建议单？",
-          "facts": [
-            {
-              "claim": "官方给出净需求 100 与最小订购量 150 的计算例。",
-              "sourceUrl": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
-              "locator": "Order Modifiers，Minimum Order Quantity 小节"
-            }
-          ],
-          "boundary": "仅核实该版本软件的计划规则。企业如何配置、供应商接受何种批量及最终采购量仍要看合同与实际订单。",
-          "sources": [
-            {
-              "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
-              "publisherGroup": "Oracle",
-              "name": "Oracle",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "db2893ccf268a95d54a91a8c4a324695813562f12ceb6725405bdeb223d946cb",
-              "readAt": "2026-11-22T00:49:07.347292+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
+          "itemId": "e30-ibi",
+          "url": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+          "checkedAt": "2026-11-30T10:40:01.422686+00:00",
+          "state": "body",
+          "note": "董事会原件说明现有厂区 GPU 基板设备投资和目标财年。"
+        },
+        {
+          "itemId": "e30-ibi",
+          "url": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+          "checkedAt": "2026-11-30T10:40:51.013826+00:00",
+          "state": "body",
+          "note": "原文将另一块拟购土地的建设与投运时间列为研究中。"
+        },
+        {
           "itemId": "m29-pdn",
           "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
-          "checkedAt": "2026-11-29T00:39:16.516938+00:00",
+          "checkedAt": "2026-11-30T10:38:27.578289+00:00",
           "state": "body",
-          "note": "本轮读取正文。正式通知分别列有末次订购与出货日期。"
-        },
-        {
-          "itemId": "m29-pdn",
-          "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
-          "checkedAt": "2026-11-29T00:38:10.356898+00:00",
-          "state": "body",
-          "note": "本轮读取正文。TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。"
-        },
-        {
-          "itemId": "e23-ti",
-          "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
-          "checkedAt": "2026-11-29T00:39:17.567337+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复读产品变更通知说明，区分变更通知与产品退出通知。"
-        },
-        {
-          "itemId": "m22-moq",
-          "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/faupc/item-attributes-and-order-modifiers-for-supply-planning.html",
-          "checkedAt": "2026-11-29T00:39:17.211727+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核最低订购量的约束，与停产时限分别记录。"
+          "note": "复核特定器件末次下单和出货日期。"
         }
       ],
-      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "basics": "MOQ 是最小订购量；交期包含采购、生产和运输，不能只看供应商承诺。 供应商登记仅是提交资料的入口，不能自动等同于资格审核通过或获得采购订单。 Oracle 26C 计划模块中，净需求 100 件且最小订购量设为 150 件，会产生 150 件的建议单；建议量与实际签约量要用单据另行核对。",
         "exercise": "选一颗关键器件，写出交期风险、替代验证要求和缺料升级路径。 再区分供应商资料登记、资格核验、质量验收和订单获取；无公开依据的门槛标为待核验。 预算评审时将 DRAM 和 NAND 拆成两行，各自列出应用、料号、报价有效期与交货批次。把机构预测写入情景假设，收到供应商报价后再调整成本表。 当现货库存转瞬即逝时，把获得报价、资金可用、供应商确认数量、已锁定交期与最终收货分别记录。缺少确认的数量先保留为采购机会。",
         "team": "研发与采购共同明确替代料边界；供应商质量、计划、财务一起管理风险。小猿管培岗位另提供具体交接样本：销售计划提出配件需求，采购跟进合同和付款，工厂关注物料齐套，售后反馈问题；不能据此推断一人承担全部工作或拥有全部放行权。 采购核对具体通知与可订旧料，研发和质量核对样品及验证结论。放行责任需要项目授权文件。",
         "metrics": "库存周转天数 = 期间平均库存成本 / 期间销售成本 × 期间天数；口径与周期一致。 库存周转须明确成本口径。Oracle Retail 的该指标用本期已售商品成本除以期初、期末库存成本的均值。另将存储现货报价与按季合约报价分列，不能直接跨口径比较。",
-        "flow": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。"
+        "flow": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。 同日扩产公告先按厂址拆分：已批准设备投资且有目标投产财年的项目，与仅签土地协议、投产时间未定的项目分别记录；对当前订单再查客户可用配额。"
       },
       "lessons": [
         {
@@ -297,14 +249,26 @@
             "m29-pdn"
           ],
           "updatedAt": "2026-11-29T00:44:00.017373+00:00"
+        },
+        {
+          "id": "e30-chain-3",
+          "title": "两条扩产消息能给今天的采购单增加多少供货？",
+          "learning": "揖斐电同时公布现有厂区的设备预算和另一拟购地块的基本协议，两者披露的时间与承诺程度不同。",
+          "application": "采购把厂址、具体材料、投资决议、预计量产、客户认证及已确认订单排在同一表内；暂缺的项目留空。",
+          "boundary": "公告限于高性能 IC 封装基板，未披露近期新增配额、良率及终端成本影响。",
+          "itemIds": [
+            "e30-ibi",
+            "m29-pdn"
+          ],
+          "updatedAt": "2026-11-30T10:43:36.647592+00:00"
         }
       ],
-      "updatedAt": "2026-11-29T00:44:00.017373+00:00"
+      "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2026-11-28T10:46:37.364735+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "对照华为两种空间的说明和既有阅读器资料，核清产品范围、受理时应问的问题和恢复成功的判断条件。",
+      "assessment": "复查送修前的教育空间数据范围与拒修回寄路径。个案备份恢复、实际到件或签收仍需用户授权工单，保留原整理。",
       "gaps": [
         "已核一项召回的季度完成合计，登记、寄发、分类处置及最终恢复使用仍缺逐阶段数据。",
         "本轮补平台计数定义，但跨工单重复联系归属、观察窗口及排除项仍需业务级定义。",
@@ -312,7 +276,6 @@
         "未取得适用于十代 Kindle 的新书店停服公告。"
       ],
       "reviewedFields": [
-        "exercise",
         "flow",
         "team"
       ],
@@ -387,69 +350,40 @@
           ]
         },
         {
-          "itemId": "huawei-education-reset-boundary",
-          "title": "华为教育空间：密码恢复涉及空间数据删除",
+          "itemId": "m30-repair",
+          "title": "保外寄修谁能决定动手维修？从服务中心报价追到用户授权",
           "facts": [
             {
-              "claim": "指南说明忘记密码后不支持找回。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-              "locator": "设置与重置密码"
+              "claim": "华为条款披露保外报价未被接受时的处理动作。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "locator": "寄修条款 · 保外维修"
             },
             {
-              "claim": "删除教育空间会同步删除其应用和数据且不可恢复。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-              "locator": "重置密码提示"
+              "claim": "在线支付说明写明报价后支付期限为 24 小时。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "locator": "支付时限问答"
             }
           ],
-          "boundary": "无明确发布日期，按当前支持说明补充；未操作设备、删除数据或验证备份机制。不是今日新增功能，也不证明所有学习记录都会丢失。",
+          "boundary": "寄修公开条款说明用户与服务中心的接口。内部折扣权限、退款审批额度和实际回寄耗时未知。",
           "sources": [
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-              "name": "华为官方资料",
-              "publishedAt": null,
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
               "publisherGroup": "华为",
-              "role": "official",
-              "textHash": "17dca06954d13a3c2041c544db30b358ff84cd4c74c2c587677f06ec3a00007a",
-              "readAt": "2026-11-15T00:41:20.685838+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "m24-boox",
-          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
-          "facts": [
-            {
-              "claim": "官方指南说明多账号设备的笔记可见范围。",
-              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
-              "locator": "Note Syncing · Account and Server"
-            },
-            {
-              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
-              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
-              "locator": "Account, Server, and Directory"
-            }
-          ],
-          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
-          "sources": [
-            {
-              "url": "https://help.boox.com/653d4/f3f2e/affe8",
-              "publisherGroup": "文石官方帮助",
-              "name": "文石官方帮助",
+              "name": "华为",
               "publishedAt": null,
               "role": "official",
-              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
-              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "textHash": "26c6f6f91e384a0d6d0143f3b2e2f771d204e28a39e0984843fc93effa3593aa",
+              "readAt": "2026-11-30T00:43:21.110363+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://help.boox.com/fa5fa/f733d/56960",
-              "publisherGroup": "文石官方帮助",
-              "name": "Reading Data Syncing and Backup",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "publisherGroup": "华为",
+              "name": "华为",
               "publishedAt": null,
               "role": "official",
-              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
-              "readAt": "2026-11-24T00:44:56.959741+00:00",
+              "textHash": "64c4f4330e59050cfb992ae5e33dcd2bf2098dbcc57fd52b816192443eccb19e",
+              "readAt": "2026-11-30T00:43:20.846145+00:00",
               "coverage": "body"
             }
           ]
@@ -459,47 +393,19 @@
         {
           "itemId": "e28-edu",
           "url": "https://consumer.huawei.com/cn/mobileservices/jiaoyukongjian/",
-          "checkedAt": "2026-11-28T10:43:18.507756+00:00",
+          "checkedAt": "2026-11-30T10:38:33.608557+00:00",
           "state": "body",
-          "note": "本轮读取正文。产品页，快速进入教育空间。华为把教育空间与主空间的数据隔离列为产品特性。"
+          "note": "核对教育空间与主空间的隔离。"
         },
         {
-          "itemId": "e28-edu",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-          "checkedAt": "2026-11-28T10:43:19.075732+00:00",
+          "itemId": "m30-repair",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+          "checkedAt": "2026-11-30T10:38:27.296968+00:00",
           "state": "body",
-          "note": "本轮读取正文。重置密码段。MatePad Edge 的指南列出忘记密码后删除重建的处理方式和数据清除风险。"
-        },
-        {
-          "itemId": "e28-edu",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16021314/",
-          "checkedAt": "2026-11-28T10:43:18.744313+00:00",
-          "state": "body",
-          "note": "本轮读取正文。设计说明。手机隐私空间的说明将迁移至主空间列为外置备份前的步骤。"
-        },
-        {
-          "itemId": "e28-edu",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16090759/",
-          "checkedAt": "2026-11-28T10:43:18.607276+00:00",
-          "state": "body",
-          "note": "本轮读取正文。空间克隆。手机隐私空间文档说明向新机同类空间迁移的条件。"
-        },
-        {
-          "itemId": "huawei-education-reset-boundary",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-          "checkedAt": "2026-11-28T10:43:19.075732+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核特定机型与忘记密码后的删除条件。"
-        },
-        {
-          "itemId": "m24-boox",
-          "url": "https://help.boox.com/653d4/f3f2e/affe8",
-          "checkedAt": "2026-11-28T10:43:20.207116+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核笔记与书内批注两类数据的同步范围。"
+          "note": "复核保外拒绝报价后回寄的处理。"
         }
       ],
-      "reviewedAt": "2026-11-28T10:46:37.364735+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。",
@@ -645,18 +551,44 @@
       "updatedAt": "2026-11-28T10:46:37.364735+00:00"
     },
     "track-5": {
-      "attemptedAt": "2026-11-28T00:52:57.772264+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "英国监管通报支持对具体组合追溯。学习设备的分工建议来自案例迁移，实际签核权仍须查企业自己的程序。",
+      "assessment": "复核首件物料、逐板启动、包装称重与被抽实物的文件关联；分别明确哪些问题各检查无法发现。",
       "gaps": [
         "已取得团队公开的实际投产决定，仍缺其内部签核与完整批次良率，其他项目的签核授权仍待核实。",
         "具体客户验证文件、量产结果仍待公开。",
         "从抽到的实物出发，能否查到它所对应的文件版本及被批准的组合？"
       ],
       "reviewedFields": [
-        "team"
+        "chain",
+        "constraint",
+        "metrics"
       ],
       "evidence": [
+        {
+          "itemId": "m24-pi",
+          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
+          "facts": [
+            {
+              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
+              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "locator": "现场视频逐字稿后半段"
+            }
+          ],
+          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
+          "sources": [
+            {
+              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "publisherGroup": "Raspberry Pi",
+              "name": "Raspberry Pi",
+              "publishedAt": "2023-08-01T11:14:48+00:00",
+              "role": "official",
+              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
+              "readAt": "2026-11-24T00:43:08.380245+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "m28-adapter",
           "title": "随箱适配器出了问题，为什么整套工具在英国边境被拒？",
@@ -682,54 +614,71 @@
           ]
         },
         {
-          "itemId": "qfy-outsourcing-control",
-          "title": "智能笔外协案例：生产执行与工艺、质量责任分开看",
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
           "facts": [
             {
-              "claim": "公司披露全制程外协的技术与品控责任。",
-              "sourceUrl": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "locator": "回复第81至82页：全制程外协"
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
             },
             {
-              "claim": "披露的生产直通率排除返工、返修和重工。",
-              "sourceUrl": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "locator": "回复第83页：生产直通率口径"
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
             }
           ],
-          "boundary": "历史申报回复节选，未全文阅读或独立验证；智能笔供应商的做法不能归为客户品牌内部制度，也不证明当前良率和组织成效。",
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
           "sources": [
             {
-              "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-              "name": "千分一 · 第二轮审核问询回复（历史材料）",
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
               "publishedAt": null,
-              "publisherGroup": "千分一",
               "role": "official",
-              "textHash": "e4298694324f305b6e8fd7a9a9f248fca7b10d1a776417531750961f3a1bdfb1",
-              "readAt": "2026-11-17T00:45:51.020581+00:00",
-              "coverage": "excerpt"
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
             }
           ]
         }
       ],
       "sourceChecks": [
         {
-          "itemId": "m28-adapter",
-          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-          "checkedAt": "2026-11-28T00:47:09.158146+00:00",
+          "itemId": "m24-pi",
+          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+          "checkedAt": "2026-11-30T10:38:28.918708+00:00",
           "state": "body",
-          "note": "本轮读取正文。英国 OPSS。核对与该条结论直接相关的段落。"
+          "note": "工厂记录逐板通电测试、装盒与称重的顺序。"
         },
         {
-          "itemId": "qfy-outsourcing-control",
-          "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-          "checkedAt": "2026-11-28T00:50:18.704480+00:00",
+          "itemId": "m28-adapter",
+          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
+          "checkedAt": "2026-11-30T10:38:28.552499+00:00",
           "state": "body",
-          "note": "本轮读取正文。复核已有委外控制材料中的责任边界。"
+          "note": "监管报告指出符合性文件与被抽查产品无法关联。"
+        },
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-11-30T10:38:32.526762+00:00",
+          "state": "body",
+          "note": "核对首件板物料与工程图纸和 BOM 的检查对象。"
         }
       ],
-      "reviewedAt": "2026-11-28T00:52:57.772264+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
-        "constraint": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。",
+        "constraint": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。 装箱称重可筛查缺件；重量相近的不同附件仍须按型号和版本核对。验证随箱组合时，用实物上的主机和附件标识反查文件。",
         "team": "产品、系统工程、制造、采购、质量、法规与售后。研究外协时另核技术文件提供方、参数变更权、驻厂支持与验收记录；公司之间的边界不能由生产地点直接推断。 小猿历史岗位把测试用例、模块到整机定位、设计评审和试产整改列为同一岗位可参与的环节。责任接口要用项目记录另行确认。 采购提供替换料号，质量核对可用的证明和实物，包装核对实际装箱组合。整机与附件配套验收时保留可反查的记录。",
         "examples": "品牌方、ODM / EMS、模组供应商；拓竹H3C作为软硬件协同的观察样本，非行业排名。",
         "metrics": "关键缺陷关闭率；良率；交期；返修原因；比较自动化功能时另记录用户准备步骤、设计修改后的重做次数、总加工时间与成品验收结果，不能只看算法速度。 指向收音验收须固定讲话者角度和距离，记录干扰源位置、遮挡及原始音轨，再单独评估转写。",
@@ -856,14 +805,27 @@
             "m28-adapter"
           ],
           "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+        },
+        {
+          "id": "e30-track-5",
+          "title": "包装重量合格，怎样再查盒内型号配对？",
+          "learning": "Raspberry Pi 工厂在测试通过后称重核对包装内容。另一起英国抽查中，随箱适配器有风险，符合性文件也未能对应到受检产品。",
+          "application": "从包装内各抽一件主机和配件，记录可见型号，回查批准的组合、文件版本及适用批次。再检查装箱重量到底覆盖哪些缺件。",
+          "boundary": "两份资料来自不同产品。称重筛查范围来自工厂介绍，配对核验是迁移建议，仍须看本企业实际放行规则。",
+          "itemIds": [
+            "m24-pi",
+            "m28-adapter",
+            "m29-jb"
+          ],
+          "updatedAt": "2026-11-30T10:43:36.647592+00:00"
         }
       ],
-      "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+      "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "chain-1": {
-      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "复核钉钉设备传输声明、技能接收对象和听记服务规则，明确任务成功需从接收者一端查证。",
+      "assessment": "在亲子设备和会议录音两个场景中，核查操作参与者与能观察的状态；隐私条款及功能说明均不足以代替受控的任务完成测试。",
       "gaps": [
         "已核对阅读笔对照测验方法；国内学习硬件的原始立项签核及量产后同条件任务数据仍缺。",
         "不同班额下的等待、参与和独立完成记录未获公开。",
@@ -872,9 +834,7 @@
       ],
       "reviewedFields": [
         "exercise",
-        "flow",
-        "metrics",
-        "team"
+        "flow"
       ],
       "evidence": [
         {
@@ -932,31 +892,26 @@
           ]
         },
         {
-          "itemId": "task-success-criteria",
-          "title": "孩子拍完题就算成功吗？教研和产品怎样约定一次任务的终点",
+          "itemId": "m30-kids-web",
+          "title": "课堂模式临时退出后，儿童手表怎样恢复限制、家长看到什么？",
           "facts": [
             {
-              "claim": "完成率按参与者能否完成指定任务计算。",
-              "sourceUrl": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
-              "locator": "Measuring Success"
-            },
-            {
-              "claim": "遇到部分成功时，作者建议分级报告人数比例。",
-              "sourceUrl": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
-              "locator": "Reporting Levels of Success"
+              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
+              "sourceUrl": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "locator": "课堂时间首段及开始之前"
             }
           ],
-          "boundary": "原文用订花任务解释度量方法。拍题是学习硬件的应用示例，尚无竞品在这个任务上的测量结果或放行阈值。",
+          "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
           "sources": [
             {
-              "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
-              "publisherGroup": "Nielsen Norman Group",
-              "name": "Jakob Nielsen 与 Raluca Budiu",
-              "publishedAt": "2001-02-17",
-              "role": "research",
-              "textHash": "cbe2047b44e0d15bb9a81b55a025eeb613a38c110a7c9adfe61742aa5d8ac7c3",
-              "readAt": "2026-11-19T10:39:23.443650+00:00",
-              "coverage": "body"
+              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "publisherGroup": "Apple",
+              "name": "Apple",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587",
+              "readAt": "2026-11-30T00:44:48.533970+00:00",
+              "coverage": "excerpt"
             }
           ]
         }
@@ -965,33 +920,19 @@
         {
           "itemId": "e29-a1",
           "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-          "checkedAt": "2026-11-29T10:41:45.068350+00:00",
+          "checkedAt": "2026-11-30T10:38:28.896754+00:00",
           "state": "body",
-          "note": "本轮读取正文。钉钉将本地传输限定在录音设备与应用之间。"
+          "note": "核对 A1 录音与移动端之间的传输范围。"
         },
         {
-          "itemId": "e29-a1",
-          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
-          "checkedAt": "2026-11-29T10:43:03.202199+00:00",
+          "itemId": "m30-kids-web",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-11-30T10:38:32.296735+00:00",
           "state": "body",
-          "note": "本轮读取正文。技能介绍说明纪要的默认推送对象。"
-        },
-        {
-          "itemId": "e29-a1",
-          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
-          "checkedAt": "2026-11-29T10:41:44.878935+00:00",
-          "state": "body",
-          "note": "本轮读取正文。听记服务规则列明转写及智能总结。"
-        },
-        {
-          "itemId": "task-success-criteria",
-          "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
-          "checkedAt": "2026-11-29T10:41:48.674715+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核任务成功与部分成功的定义。"
+          "note": "核对监护管理场景中的儿童端例外。"
         }
       ],
-      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "team": "用户研究、产品、销售、服务一起区分使用者、购买者与渠道反馈。 平台型硬件还需区分内容创作者、最终使用者与实体履约伙伴；活动意见是需求线索，不能替代使用验证。",
         "exercise": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。 在得到参与者同意的模拟会议中分别核对应用收到音频、语音服务返回文字、绑定账号收到纪要。测试账号的访问权限与纪要质量各自验收。",
@@ -1138,9 +1079,9 @@
       "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-4": {
-      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "检视靖邦披露的 IPQC 核料、SMT 首件和 QA 出货步骤，对照伟锦的换线触发条件，复读测试工装与生产测试站材料。",
+      "assessment": "复查首件对照依据及测试脚本的依赖关系。暂无具体生产批次签核、工时及异常处置实绩。",
       "gaps": [
         "已核深圳两家制造企业公开的首件和后续出货检查；尚缺同一学习设备批次在换线后的首件编号、异常处置和出货签核记录。",
         "已取得真实工厂的产线周统计，尚缺能逐件重算首次、返测及最终处置的批次流水。",
@@ -1150,8 +1091,6 @@
       ],
       "reviewedFields": [
         "basics",
-        "exercise",
-        "flow",
         "team"
       ],
       "evidence": [
@@ -1195,30 +1134,6 @@
           ]
         },
         {
-          "itemId": "m24-pi",
-          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
-          "facts": [
-            {
-              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
-              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-              "locator": "现场视频逐字稿后半段"
-            }
-          ],
-          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
-          "sources": [
-            {
-              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-              "publisherGroup": "Raspberry Pi",
-              "name": "Raspberry Pi",
-              "publishedAt": "2023-08-01T11:14:48+00:00",
-              "role": "official",
-              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
-              "readAt": "2026-11-24T00:43:08.380245+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
           "itemId": "m26-fixture",
           "title": "把研发脚本交给产线，怎样避免提速时漏掉一个必测步骤？",
           "facts": [
@@ -1247,33 +1162,19 @@
         {
           "itemId": "m29-jb",
           "url": "https://m.cnpcba.cn/index.php/about-39",
-          "checkedAt": "2026-11-29T00:38:08.467301+00:00",
+          "checkedAt": "2026-11-30T10:38:32.526762+00:00",
           "state": "body",
-          "note": "本轮读取正文。靖邦介绍了过程质检核料时采用的依据。"
-        },
-        {
-          "itemId": "m29-jb",
-          "url": "https://www.wjpcba.com/company.html",
-          "checkedAt": "2026-11-29T00:38:08.378142+00:00",
-          "state": "body",
-          "note": "本轮读取正文。伟锦称换线时做首件检测，另有出货前批次检验。"
-        },
-        {
-          "itemId": "m24-pi",
-          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-          "checkedAt": "2026-11-29T00:39:19.810292+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复读 Raspberry Pi 生产测试站工序说明。"
+          "note": "核对首件逐项物料核验。"
         },
         {
           "itemId": "m26-fixture",
           "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
-          "checkedAt": "2026-11-29T00:39:19.821249+00:00",
+          "checkedAt": "2026-11-30T10:38:36.553506+00:00",
           "state": "body",
-          "note": "本轮读取正文。复读工装覆盖边界，对照首件核料和整机功能验收的区别。"
+          "note": "核对工装脚本间的执行依赖与必测项。"
         }
       ],
-      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "team": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。 换线核料时由过程质检将首件板实物与图纸、BOM 对照。批次出货检查另有对应记录；客户与代工商的签核权需查具体质量约定。",
         "exercise": "沿一次试产异常核对设计版本、工艺条件和关闭证据；为进入下一阶段列清交付物、依赖、验收人和未关闭问题。Autodesk阶段门说明可作为检查框架，系统状态完成不能替代实际验证。",
@@ -1431,9 +1332,9 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "track-2": {
-      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "从门锁授权与主平台联动追到设备真实记录的事件类型，核对日志位置、按条数保留以及门传感器的作用。",
+      "assessment": "对照锁动作与门传感器动作，确认两类日志可分别开关。缺失开门记录时还需排查日志配置，实际人员通行仍未知。",
       "gaps": [
         "DOOR 文档已明确特定非联网门锁的同步条件；实际撤权时延、与其他平台的互操作仍待实测。",
         "没有可比故障率、用户样本和售后改善数据。",
@@ -1441,7 +1342,6 @@
         "Nuki 文档区分锁动作与门传感器事件；当前未获同门同次开合的跨设备实测。"
       ],
       "reviewedFields": [
-        "chain",
         "constraint",
         "metrics"
       ],
@@ -1469,110 +1369,18 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m24-multi",
-          "title": "同一盏灯接入两个平台，怎样验证第二个平台真的接好了？",
-          "facts": [
-            {
-              "claim": "官方流程允许为第二个平台生成临时配对凭据。",
-              "sourceUrl": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-              "locator": "Share the devices 与配对后的控制检查"
-            }
-          ],
-          "boundary": "仅限该指南描述的兼容配置。离线撤权、跨品牌响应时延及失败率仍须另测。",
-          "sources": [
-            {
-              "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-              "publisherGroup": "Google Home 官方帮助",
-              "name": "Google Home 官方帮助",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "efbefd835dfaacace4234f8ddd09a1b6895cf7819cbbd0b19bda5b10b8cf5db6",
-              "readAt": "2026-11-24T00:43:03.338151+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "e20-mi",
-          "title": "给家人开设备权限，分享一台设备和加入整个家庭差在哪里？",
-          "facts": [
-            {
-              "claim": "小米支持页分别说明设备卡片分享与邀请家庭成员这两条路径。",
-              "sourceUrl": "https://www.mi.com/global/support/article/KA-07429/",
-              "locator": "Method 1 / Method 3"
-            },
-            {
-              "claim": "SmartThings 的邀请以地点为单位，只能由地点所有者移除成员。",
-              "sourceUrl": "https://www.samsung.com/us/support/answer/ANS10002634/",
-              "locator": "Invite members / View or remove members"
-            },
-            {
-              "claim": "家庭管理员可以添加普通成员，但不能删除整个家庭。",
-              "sourceUrl": "https://developer.tuya.com/en/docs/app-development/extension-family-member?id=Kcy2iwdhz60pm",
-              "locator": "Home Member Management · Member roles（2025-12-25 更新）"
-            }
-          ],
-          "boundary": "三份资料分别来自小米全球版说明、三星美国支持页和涂鸦 SDK。插件、地区、门锁等特定设备权限，以及撤销在离线设备上何时生效，仍需逐项核验。",
-          "sources": [
-            {
-              "url": "https://www.mi.com/global/support/article/KA-07429/",
-              "publisherGroup": "小米全球支持",
-              "name": "小米全球支持",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "d29456e292cfb87704e1fe7d05cda807cf8dc2288fbaccde5087ee01d0eaac50",
-              "readAt": "2026-11-20T10:42:16.984424+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.samsung.com/us/support/answer/ANS10002634/",
-              "publisherGroup": "Samsung 美国支持",
-              "name": "Samsung 美国支持",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "e336a8fb80343eb6458527cb239d48aa4d2f546369a89e603292fa2c4007ace2",
-              "readAt": "2026-11-20T10:42:17.836170+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://developer.tuya.com/en/docs/app-development/extension-family-member?id=Kcy2iwdhz60pm",
-              "publisherGroup": "涂鸦 Smart App SDK",
-              "name": "涂鸦 Smart App SDK",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "991699639eb2465541f4c84e8753712d3a84cb1ca4cdb40d110279207828dd50",
-              "readAt": "2026-11-20T10:42:52.227992+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "e29-nukijson",
           "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
-          "checkedAt": "2026-11-29T10:43:06.117241+00:00",
+          "checkedAt": "2026-11-30T10:38:27.867769+00:00",
           "state": "body",
-          "note": "本轮读取正文。Nuki 明确按设备代际区分可保留的动作条数。"
-        },
-        {
-          "itemId": "m24-multi",
-          "url": "https://support.google.com/googlehome/answer/13127223?hl=en-CA",
-          "checkedAt": "2026-11-29T10:41:49.320992+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复读 Matter 多平台关联的设置范围。"
-        },
-        {
-          "itemId": "e20-mi",
-          "url": "https://www.mi.com/global/support/article/KA-07429/",
-          "checkedAt": "2026-11-29T10:41:46.652399+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对共享入口与设备事件证据的区别。"
+          "note": "核对门传感器和锁体的日志开关可分别设置。"
         }
       ],
-      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "constraint": "兼容性、配网成本、稳定性与家庭成员协同。离线范围须按触发、动作和反馈分别核对：Aqara M200说明部分自动化本地执行，但云推送仍需要云连接；不能据“本地自动化”承诺全部提醒和远程控制可用。 适配平台和中枢是前置条件。丢失标签超出近距离链路时，三星的远距离发现依赖附近参与离线查找的设备，历史记录的时间不等于当前位置。 测试智能门锁的离线体验时，将常规授权、限时授权和远程通知分别列项。按对应型号记录离线时仍可执行的操作、失败提示与恢复条件。 回收访客权限时也要区分应用受理与门锁同步。按邀请人、目标设备和连接方式留存回执；DOOR 对未联网设备给出的近端同步要求仅适用于其产品。",
         "team": "嵌入式、连接协议、云平台、客户端、认证与售后 售后交给协议、固件或平台团队的信息应包含型号/版本、连接路径、受影响范围和复现步骤；诊断日志按支持范围自愿启用，并保留本地保存选择。 产品、客户端与售后可用临时照护者借用一台设备的情境，逐项核对邀约界面、可操作的设备、可执行的动作及回收权限的角色。",
@@ -1695,9 +1503,9 @@
       "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-2": {
-      "attemptedAt": "2026-11-28T10:46:37.364735+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "把研发侧请求支持状态与学生看到的结果分别验收，同时对照已有首次开麦和连续录音的时延资料。",
+      "assessment": "把同机型两种运行时的编码器、解码器时间逐格比较，检查排名是否随阶段变化；未获得目标学习机端到端测试。",
       "gaps": [
         "验证某段 RTL 行为一致不能证明所有整机功能覆盖。",
         "已核实两份历史案例中的转阶段接口，尚缺学习设备实际批次的签审文件和整机验证记录。",
@@ -1706,11 +1514,44 @@
         "已核 Android API 33 按目标语言区分已安装、待下载与远端支持等状态。目标机型在首次离线使用或失败重试后恢复到可见文字的实测时长仍待查。"
       ],
       "reviewedFields": [
-        "basics",
         "exercise",
-        "flow"
+        "metrics"
       ],
       "evidence": [
+        {
+          "itemId": "e28-hf",
+          "title": "“2 毫秒”从哪一步算起？拆开端侧听写的两段耗时",
+          "facts": [
+            {
+              "claim": "高通在该卡的示例任务中列出编码器的估算推理时间。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "Profile Job summary of WhisperEncoder / WhisperDecoder"
+            },
+            {
+              "claim": "同份示例的解码器估算时间是 2.06 毫秒。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "WhisperDecoder"
+            },
+            {
+              "claim": "该模型卡列了平均解码长度假设。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "模型说明"
+            }
+          ],
+          "boundary": "固定版本的英文模型卡及参考设备示例。未在国内学习机上实测，儿童普通话识别正确率、散热和功耗仍待验证。",
+          "sources": [
+            {
+              "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "publisherGroup": "高通 Qualcomm AI Hub",
+              "name": "高通 Qualcomm AI Hub",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e465a8252c4d27dbdd2eb243089d205e51abd8754e462f429ce4102d48659600",
+              "readAt": "2026-11-28T10:43:18.144579+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "e28-lang",
           "title": "学习机支持离线听写，首次断网时目标语言已经装好了吗？",
@@ -1749,58 +1590,27 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m24-android",
-          "title": "学习机第一次开麦比连续跟读慢，该分别测哪段时间？",
-          "facts": [
-            {
-              "claim": "Android 对首次入队时的管线启动单独定义了时延。",
-              "sourceUrl": "https://developer.android.com/ndk/guides/audio/audio-latency",
-              "locator": "Audio latency 名词说明及 Check your features"
-            }
-          ],
-          "boundary": "能力标记针对 Android 文档所列条件。未取得学习机实测数据，评分时间还受识别与应用处理影响。",
-          "sources": [
-            {
-              "url": "https://developer.android.com/ndk/guides/audio/audio-latency",
-              "publisherGroup": "Android Developers",
-              "name": "Android Developers",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "ba557002f1f307984598b16061ac62d8fa3ada1c5587147ea5ee855804e132b8",
-              "readAt": "2026-11-24T00:43:03.385460+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
+          "itemId": "e28-hf",
+          "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+          "checkedAt": "2026-11-30T10:38:26.639926+00:00",
+          "state": "body",
+          "note": "复核同一 Galaxy S23 Ultra 上 TFLite 与 QNN 表格，含精度、处理单元及两个模型阶段的时间。"
+        },
+        {
           "itemId": "e28-lang",
           "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
-          "checkedAt": "2026-11-28T10:43:20.422451+00:00",
+          "checkedAt": "2026-11-30T10:38:35.640346+00:00",
           "state": "body",
-          "note": "本轮读取正文。getSupportedOnDeviceLanguages；另见 Installed、Pending 和 Online 方法。Android 明确列出可支持但使用前尚需下载的语言。"
-        },
-        {
-          "itemId": "e28-lang",
-          "url": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
-          "checkedAt": "2026-11-28T10:43:20.155623+00:00",
-          "state": "body",
-          "note": "本轮读取正文。isOnDeviceRecognitionAvailable。Android 提供单独查询系统端侧服务可用性的接口。"
-        },
-        {
-          "itemId": "m24-android",
-          "url": "https://developer.android.com/ndk/guides/audio/audio-latency",
-          "checkedAt": "2026-11-28T10:43:19.776604+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对音频预热与输入、输出延迟定义。"
+          "note": "核对模型包待下载状态，区别于已安装。"
         }
       ],
-      "reviewedAt": "2026-11-28T10:46:37.364735+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
-        "metrics": "任务延迟用同一输入、环境与分位数比较；不能只报告平均值或实验室峰值。 对加工设备还应固定材料、任务和成品质量条件，分别记录准备、加工与失败恢复耗时；标称最高运动速度不能直接折算真实产能。 排查学习机跟读等待时，音频团队固定设备和音频路径测回环，应用与识别团队另记说完、识别完成和评分可见的时点，按相同输入比较。 音频评测把首次启用管线的等待、连续输出、连续往返与最终评分分开；报告设备、系统版本、采样路径及是否冷启动。",
+        "metrics": "任务延迟用同一输入、环境与分位数比较；不能只报告平均值或实验室峰值。 对加工设备还应固定材料、任务和成品质量条件，分别记录准备、加工与失败恢复耗时；标称最高运动速度不能直接折算真实产能。 排查学习机跟读等待时，音频团队固定设备和音频路径测回环，应用与识别团队另记说完、识别完成和评分可见的时点，按相同输入比较。 音频评测把首次启用管线的等待、连续输出、连续往返与最终评分分开；报告设备、系统版本、采样路径及是否冷启动。 同一 Galaxy S23 Ultra 的这份配置表中，TFLite 编码器约 70.8 毫秒、解码器约 10.4 毫秒；QNN 分别约 277.6 和 2.24 毫秒。编码器和解码器的快慢排序相反。比较方案时还要记录计算单元、输出长度和实际整句耗时。",
         "exercise": "为一个硬件功能分别写出：当前样机能证明什么，设计验证还缺什么，量产试制要观察什么；每个问题对应样品版本、测试条件和放行证据。 把召开评审、形成签审文件、更新系统阶段分别落到材料和角色。 让同一学习设备先首次开麦，再连续跟读同一段音频，分别验证录入与评分。Android 功能标记可作前置检查。 将升级放行分两步演练：先查适用机型的启动与回退记录，再让应用团队用升级前的离线作业完成续写、保存和提交。分别记录失败步骤及复现条件。 对既有离线采集又有云端处理的功能，用一次断网和重连分别验收本地留存、移动应用同步及服务端输出。记录恢复时点和能识别失败的一方。 挑同一条语音请求，对照目标语言已装、排队下载、尚需下载和远端支持四类返回信息，逐项核对本机是否就绪；用同一音频断网复测，记录应用提示、结果与重试步骤。",
         "basics": "BOM是制造所需项目的汇总，可包含编号、数量、描述与生命周期状态；交接时还需核对版本。Autodesk Vault 2026提供修订比较，这是具体软件规则，不是所有企业的通用制度。BOM不能代替完整业务成本；Formlabs解释中，EVT聚焦关键功能与可制造设计，DVT细化设计并测试接近量产的产品，PVT检验生产线稳定制造能力。缩写、样品数量、周期与退出条件须按项目定义。",
         "flow": "需求与成本边界 → 系统架构、接口与验证计划 转试产前明确将哪个版本的物料清单、规格书和结构图转换成生产规范，并记录问题关闭与阶段切换。"
@@ -1915,22 +1725,32 @@
             "e28-lang"
           ],
           "updatedAt": "2026-11-28T10:46:37.364735+00:00"
+        },
+        {
+          "id": "e30-chain-2",
+          "title": "同一台设备上，切换运行时会让整句听写更快吗？",
+          "learning": "在高通的 Whisper-Tiny-En 配置表中，两种运行时在编码与解码阶段各有快慢，处理单元也随配置变化。",
+          "application": "算法与应用团队先固定设备、输入音频与输出文本，再同时报告首次出字、后续生成和最终可见时间。",
+          "boundary": "这些是特定机型、模型版本与工具链的数据，无法单独归因于运行时，也不代表学习机的实测时延。",
+          "itemIds": [
+            "e28-hf",
+            "e28-lang"
+          ],
+          "updatedAt": "2026-11-30T10:43:36.647592+00:00"
         }
       ],
-      "updatedAt": "2026-11-28T10:46:37.364735+00:00"
+      "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "chain-5": {
-      "attemptedAt": "2026-11-29T10:46:57.768274+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "对照监管重发召回通知及供应商的更换指南，补足家庭报装如何进入核验记录；这仍无法给出该召回实际完成率。",
+      "assessment": "复核电池套件资格核验时使用的完整序列号，生产年份或前缀只能作初筛。分阶段的实际核验和恢复台数尚缺。",
       "gaps": [
         "已核美澳两份不同范围的资料；其他市场、具体产品判定和实际包装抽检结果仍待查。",
         "现场故障与部署成效没有可比当前结果；本次仅核验制造指标的定义和追溯线索。",
         "Yoto 已说明安装后登记及核验流程，仍缺符合条件、已寄、已报装、核验通过及恢复使用的分阶段实绩。"
       ],
       "reviewedFields": [
-        "basics",
-        "exercise",
         "flow",
         "metrics"
       ],
@@ -1958,95 +1778,18 @@
               "coverage": "excerpt"
             }
           ]
-        },
-        {
-          "itemId": "e25-yoto",
-          "title": "儿童播放器召回方案升级，已经领过配件的家庭还要做什么？",
-          "facts": [
-            {
-              "claim": "第二轮通知覆盖已经领取上一轮配件的消费者。",
-              "sourceUrl": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-              "locator": "Remedy 段"
-            },
-            {
-              "claim": "首轮通知列明智能充电线。",
-              "sourceUrl": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
-              "locator": "原召回补救说明"
-            }
-          ],
-          "boundary": "两轮公开通知说明补救方案改变；公开资料没有给出逐户触达率、更换完成率或团队内部汇报关系。",
-          "sources": [
-            {
-              "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-              "publisherGroup": "美国消费品安全委员会",
-              "name": "美国消费品安全委员会",
-              "publishedAt": "2024-12-12",
-              "role": "official",
-              "textHash": "24dfdcb291f3624909affe7023bf39ad31d7ff9f9b0215a37f423703f9922801",
-              "readAt": "2026-11-25T10:42:58.281180+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
-              "publisherGroup": "美国消费品安全委员会",
-              "name": "美国消费品安全委员会",
-              "publishedAt": "2024-04-11",
-              "role": "official",
-              "textHash": "cf583ab4e9acaaaf0fbae26c4d4a485a574b736b32470bb0423121463dc44ab8",
-              "readAt": "2026-11-25T10:42:58.464676+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "m20-button",
-          "title": "电池仓过了测试，包装能出货吗？把结构验证与警示文案放进同一次放行评审",
-          "facts": [
-            {
-              "claim": "指南将整机包装警示列为独立要求。",
-              "sourceUrl": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-              "locator": "Products Containing or Designed to Use Button Cell or Coin Batteries 小节"
-            }
-          ],
-          "boundary": "适用于指南界定的美国消费品范围，部分玩具及特定电池有不同适用条件。不能据此断定某款学习设备适用或通过认证。",
-          "sources": [
-            {
-              "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-              "publisherGroup": "美国消费品安全委员会 CPSC",
-              "name": "美国消费品安全委员会 CPSC",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "be4664ad3a096e45e9756ba65ab4fd6388484654b708226bc3a767889f8be8be",
-              "readAt": "2026-11-20T00:39:19.289751+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "e29-yoto-browser",
           "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
-          "checkedAt": "2026-11-29T10:42:18.702583+00:00",
+          "checkedAt": "2026-11-30T10:39:16.852049+00:00",
           "state": "body",
-          "note": "本轮读取原文相关段落。Yoto 说明电池登记用于核验与跟踪。"
-        },
-        {
-          "itemId": "e25-yoto",
-          "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-          "checkedAt": "2026-11-29T10:41:46.176124+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对第二次补救与原线缆替换的区别。"
-        },
-        {
-          "itemId": "m20-button",
-          "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
-          "checkedAt": "2026-11-29T10:41:45.667084+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对先判断适用产品再实施补救的范围。"
+          "note": "复读 Yoto 召回正文：通过完整序列号核查资格，年份和前缀有例外。"
         }
       ],
-      "reviewedAt": "2026-11-29T10:46:57.768274+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "flow": "风险识别与需求 → 验证证据、过程控制与上市条件 对有明确使用限制的设备，还要检查现场条件、训练和责任人员是否满足该型号说明，不能仅凭设备合格就认为现场可用。 对适用美国纽扣电池要求的产品，出货评审同时核对电池仓样件、使用与滥用测试、实物及包装警示和随附说明；不同版本的包材分别检查。 儿童可拆部件发生风险时，记录部件怎样脱落、包装识别码、销售渠道和售后处置凭证。分别记录涉及数量与已办理数量。 固件升级作为召回措施时，登记涉及的序列或批次、设备实际版本、通知和升级回执，再验证修复后的风险。 召回方案更改后，以设备批次和补救版本核对通知范围，分开记录已通知、领取套件及完成更换；在上一版登记为完成的用户仍可能需要第二次联系。",
         "team": "质量、安全、研发、制造与服务协同定义缺陷等级、放行权和整改验证。 MetalFab 官方资料要求指定激光安全负责人并限制进入受控区域的人员；这是特定产品的部署职责样本，不能替代其他产品的法规与风险评估。",
@@ -2170,9 +1913,9 @@
       "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-8": {
-      "attemptedAt": "2026-11-30T00:47:34.177131+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "阅读华为寄修及支付条款，分别梳理判断故障、接受报价、付款、回寄四步；与试点阶段授权对比公开文件所能证明的决策。",
+      "assessment": "再次核对保外诊断、用户付费授权与逾期关单的职责，公开条款仍不足以判断内部折扣权限及最终交还时点。",
       "gaps": [
         "本轮未取得供应商逐笔到账样本及新一轮评估结果。",
         "原始签核授权、量产结果及其他字段仍需独立资料。",
@@ -2181,7 +1924,6 @@
         "下一份可验证材料是测试授权、阶段验收，还是正式载客许可？"
       ],
       "reviewedFields": [
-        "exercise",
         "flow",
         "team"
       ],
@@ -2224,107 +1966,25 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m28-rak",
-          "title": "曹操出行签署拉斯海马备忘录，谁决定车辆能否进入试点？",
-          "facts": [
-            {
-              "claim": "主管部门说明拟按已批准的五阶段方法评估。",
-              "sourceUrl": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
-              "locator": "备忘录目标与方法段"
-            },
-            {
-              "claim": "报道补充拟议的车辆运营和维护职责。",
-              "sourceUrl": "https://www.ithome.com/1/033/596.htm",
-              "locator": "双方工作安排段"
-            }
-          ],
-          "boundary": "公开材料没有该车型的阶段通过记录、载客准入结果或商业运营量。",
-          "sources": [
-            {
-              "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
-              "publisherGroup": "拉斯海马交通管理局",
-              "name": "拉斯海马交通管理局",
-              "publishedAt": "2026-11-26",
-              "role": "official",
-              "textHash": "e79a654ca2100c22365d8bfe6d0286beab5dcabec7444274fb44912e7a96d921",
-              "readAt": "2026-11-28T00:45:12.505156+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.ithome.com/1/033/596.htm",
-              "publisherGroup": "IT之家",
-              "name": "IT之家",
-              "publishedAt": "2026-11-27T08:57:35+00:00",
-              "role": "media",
-              "textHash": "3341d66d3d3df23018bd586f21d5bf15a5ac7b1d5f2402678564ee12173eb212",
-              "readAt": "2026-11-28T00:44:27.485836+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "ecovacs-plm",
-          "title": "科沃斯产品线经理职责：规划延伸到老产品退市",
-          "facts": [
-            {
-              "claim": "职责明确要求制定老产品退市计划和流程。",
-              "sourceUrl": "https://mall.ecovacs.cn/job-detail-516.html",
-              "locator": "岗位职责第 5 项"
-            },
-            {
-              "claim": "任职要求同时涉及工厂新品推进与市场渠道。",
-              "sourceUrl": "https://mall.ecovacs.cn/job-detail-516.html",
-              "locator": "任职要求第 3–4 项"
-            }
-          ],
-          "boundary": "完整岗位正文可读，但发布日期、地点及当前招聘状态未明确；首次收录是研究基线，不能推断新增岗位、编制或实际决策权。",
-          "sources": [
-            {
-              "url": "https://mall.ecovacs.cn/job-detail-516.html",
-              "name": "科沃斯官方商城招聘",
-              "publishedAt": null,
-              "publisherGroup": "科沃斯官方商城招聘",
-              "role": "official",
-              "textHash": "d3e3ffe7578d2b742c6886d079150ba7025206634199d0f44d424a181e8f242b",
-              "readAt": "2026-11-08T00:45:06.901704+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "m30-repair",
           "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
-          "checkedAt": "2026-11-30T00:43:21.110363+00:00",
+          "checkedAt": "2026-11-30T10:38:27.296968+00:00",
           "state": "body",
-          "note": "本轮读取正文。华为条款披露保外报价未被接受时的处理动作。"
+          "note": "服务中心检测报价与用户同意分开。"
         },
         {
           "itemId": "m30-repair",
           "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
-          "checkedAt": "2026-11-30T00:43:20.846145+00:00",
+          "checkedAt": "2026-11-30T10:38:28.093494+00:00",
           "state": "body",
-          "note": "本轮读取正文。在线支付说明写明报价后支付期限为 24 小时。"
-        },
-        {
-          "itemId": "m28-rak",
-          "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
-          "checkedAt": "2026-11-30T00:43:23.007221+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核试点公开测试授权与后续许可的界限。"
-        },
-        {
-          "itemId": "ecovacs-plm",
-          "url": "https://mall.ecovacs.cn/job-detail-516.html",
-          "checkedAt": "2026-11-30T00:43:22.482606+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核跨团队管理过程的公开案例。"
+          "note": "复核线上支付时限及超时处理。"
         }
       ],
-      "reviewedAt": "2026-11-30T00:47:34.177131+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "team": "经营、产品线与专业职能明确谁决策、谁提供证据、谁对交付负责。 科沃斯岗位样本把退市纳入产品线职责，追觅索引把团队建设、资源协调与经营指标并列；研究时需进一步查明这些责任对应的预算、授权和跨部门接口。 按一次具体物料变更区分寻源、核价、研发样品签收、样品验证和降本核算。供应商管理岗承担样品交付，最终验证与量产放行权需要单独查项目记录。 新品牌可以独立运营产品与社区、逐步建立研发预算，同时沿用母公司技术及售后。核实分工时把已经单列、正在调整和继续共用的能力分开标记。 客服负责检测、跟进和远程指导，并不足以确认其拥有换机、返修或质量放行权。应核对授权和交接记录。 试点分开记录设备提供方、当地运营方、准入评估方，以及每一阶段的放行文件。 华为寄修由服务中心检测和报价，用户决定是否接受。线上限时支付、拒修回寄和收货回执分别对应不同参与方；核查同一工单的记录。",
         "exercise": "为一个跨团队取舍写清最终负责人、异议处理、所需证据和复盘窗口。 从一个新品上线或老产品退出案例，分别列出产品、制造、渠道与服务的交付物，核实谁能调配资源，谁承担未解决的用户问题。 选一个共用固件缺陷，沿品牌反馈、技术排期、用户通知和售后关闭追踪一遍；取一张真实问题单核对有权改优先级的人。 拆解一款学习设备的毛利变化，先固定型号和比较期间。让采购核实器件成本进入哪一批产品，让渠道核实实际净售价，再由经营核对机型组合。 用一张学习机故障工单，分别填写谁接单、谁检测、谁能批准换件、谁确认恢复使用。对照职责正文，在缺失处保留待确认。",
@@ -2446,9 +2106,9 @@
       "updatedAt": "2026-11-30T00:47:34.177131+00:00"
     },
     "track-4": {
-      "attemptedAt": "2026-11-29T00:44:00.017373+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "复读 Prusa 对单材料余卷和多材料任务的不同建议，并与其他机型的换头时间、跳过单一失败对象两种机制比较。",
+      "assessment": "复查 MMU2S 自动续卷的槽位条件与多材料使用限制，缺少相同材料、相同任务的净恢复时间与废料实测。",
       "gaps": [
         "创想三维海外商城确认退货后的寄回期限仍有 7/14 天两种表述，针对具体订单须核实。",
         "跨企业同任务的首次成功率、准备和恢复时间及维护成本仍缺实测。",
@@ -2457,8 +2117,7 @@
       ],
       "reviewedFields": [
         "constraint",
-        "metrics",
-        "team"
+        "metrics"
       ],
       "evidence": [
         {
@@ -2484,110 +2143,18 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m25-p3",
-          "title": "拓竹 P3C 标配五个打印工具，换料速度怎么验收到整件？",
-          "facts": [
-            {
-              "claim": "厂商说明标配工具数量。",
-              "sourceUrl": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
-              "locator": "产品发布说明首段"
-            },
-            {
-              "claim": "测评记录了两组批量打印用时。",
-              "sourceUrl": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
-              "locator": "测评打印 TPU 履带样件段"
-            }
-          ],
-          "boundary": "独立样件包含两种材料的分别打印，不能当作两机型或多头与单头的对照实验。",
-          "sources": [
-            {
-              "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
-              "publisherGroup": "拓竹科技",
-              "name": "拓竹科技",
-              "publishedAt": "2026-11-24",
-              "role": "official",
-              "textHash": "060a4cb5d05b4cc9b5970a4cbcf481153ed4b79fc9ba79962edf2828546dfe30",
-              "readAt": "2026-11-25T00:41:28.384116+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
-              "publisherGroup": "Tom’s Hardware",
-              "name": "Tom’s Hardware",
-              "publishedAt": "2026-11-24T14:00:00+00:00",
-              "role": "media",
-              "textHash": "c8aba756faf0679478be4814a205fdd24ce53ea45db746068c8db0b4f1ec1f30",
-              "readAt": "2026-11-25T00:40:12.453580+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "e21-creality",
-          "title": "同一盘模型坏了一个，怎样记录剩余件的交付？",
-          "facts": [
-            {
-              "claim": "在指定版本和多模型任务下可以跳过有问题的模型。",
-              "sourceUrl": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
-              "locator": "K1 系列问题模型跳过功能指引 · 开启条件及确认"
-            },
-            {
-              "claim": "H2D 手册记录首层过高可能降低附着，严重时发生移位或打印失败。",
-              "sourceUrl": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
-              "locator": "第9章 §9.2 首层过高或过低"
-            }
-          ],
-          "boundary": "K1 的跳过功能和 H2D 的首层排障各自限定机型。没有同任务跨机测试，也未取得用户平均节省多少材料和时间的数据。",
-          "sources": [
-            {
-              "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
-              "publisherGroup": "创想三维 · K1 系列官方 Wiki",
-              "name": "创想三维 · K1 系列官方 Wiki",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "752e439639e367aff483dc57056664e1dfad94b28145e4b767868d3c142fba1f",
-              "readAt": "2026-11-21T10:44:14.537821+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
-              "publisherGroup": "拓竹 H2D 3D 打印用户手册",
-              "name": "拓竹 H2D 3D 打印用户手册",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "b8bd7b2d174d89cb7ac808ccb382d7502e7c0e94446175c37240f922c18b9a18",
-              "readAt": "2026-11-21T10:45:27.969384+00:00",
-              "coverage": "excerpt"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "m29-prusa",
           "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
-          "checkedAt": "2026-11-29T00:38:10.503983+00:00",
+          "checkedAt": "2026-11-30T10:38:29.813050+00:00",
           "state": "body",
-          "note": "本轮读取正文。厂商对多材料任务给出了关闭自动续卷的建议。"
-        },
-        {
-          "itemId": "m25-p3",
-          "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
-          "checkedAt": "2026-11-29T00:39:18.108201+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复读拓竹换头说明，区分换料动作与完整制件耗时。"
-        },
-        {
-          "itemId": "e21-creality",
-          "url": "https://wiki.creality.com/en/k1-flagship-series/k1-series-general-documents/the-wrong-model-skips-function-guide",
-          "checkedAt": "2026-11-29T00:39:17.784296+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复查跳过对象的适用条件，区分对象恢复与材料替换。"
+          "note": "手册提示续卷使用连续料槽，并提示多材料任务的误报风险。"
         }
       ],
-      "reviewedAt": "2026-11-29T00:44:00.017373+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "constraint": "良率、准备时间、耗材和失败恢复 制造工具不能只按峰值速度比较；需看材料适配、真实任务耗时和型号特定的部署条件。专业焊接设备的使用前提不得与桌面创作设备混同。 在混合喷嘴的同一件模型内，线宽和层高分别影响细节与节拍；两区应在高度带边界重新对齐。此约束来自拓竹 H3C 案例。 H2D 手册说明首层过高可导致附着不良、移位，过低可损伤喷嘴或打印板。先判断故障影响一个对象还是整盘，再选择恢复方式。 对拓竹 H2D 带支撑模型，顶部与水平间距共同影响拆除难度和接触表面质量；吸湿材料还受完工至拆除的等待时间影响。 Prusa MMU2S 耗尽时按槽位顺序续料，多材料任务需考虑误报耗尽后错用下一卷。开印前用指定槽位表和小样分别验收续料与材料正确性。",
         "team": "运动控制、固件、结构、材料、切片软件、制造工程 涉及专业设备时，还需把现场交付、训练和安全责任接口纳入观察；具体职责取决于产品和使用场景。",
@@ -2687,9 +2254,9 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "chain-6": {
-      "attemptedAt": "2026-11-30T00:47:34.177131+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "复读门店体验承诺和渠道会话转化指标，核对 Apple 中国大陆购买帮助中的线下取货与教育资格校验。",
+      "assessment": "核实备妥通知与凭证核验的口径。未取得门店逐单取货、取消及退款记录，不能据此计算履约率。",
       "gaps": [
         "已复核两个公司披露的渠道层级及贡献毛益的通常计算方式。读书郎单店合同的费率、退货分摊和各经销商终端动销台账本轮未取得，无法核算单店贡献。",
         "本案缺逐台维修完工与交还回执。",
@@ -2697,8 +2264,7 @@
       ],
       "reviewedFields": [
         "flow",
-        "metrics",
-        "team"
+        "metrics"
       ],
       "evidence": [
         {
@@ -2724,100 +2290,18 @@
               "coverage": "excerpt"
             }
           ]
-        },
-        {
-          "itemId": "m28-demo",
-          "title": "从开店计划到一场可预约的演示，安克柏林店兑现了哪一步？",
-          "facts": [
-            {
-              "claim": "德国门店说明明确记载开业时间。",
-              "sourceUrl": "https://www.anker.com/de/blogs/smart-home/eufymake-berlin",
-              "locator": "门店访问及 E1 演示预约说明"
-            },
-            {
-              "claim": "IFA 公告记录了当时的开店计划。",
-              "sourceUrl": "https://www.anker-in.com/posts/ifa2026",
-              "locator": "Anker Opens First Standalone Store in Berlin"
-            }
-          ],
-          "boundary": "官网确认门店开放和具体体验方式；未披露实际预约履约率、转化率或跨店复制效果。",
-          "sources": [
-            {
-              "url": "https://www.anker.com/de/blogs/smart-home/eufymake-berlin",
-              "publisherGroup": "安克德国",
-              "name": "安克德国",
-              "publishedAt": "2026-11-17",
-              "role": "official",
-              "textHash": "308a7b98ec52f0d50e3f5cb37c5ee0f5d7e14404b6e71e2ef1d23cb8374eb993",
-              "readAt": "2026-11-28T00:45:56.948966+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.anker-in.com/posts/ifa2026",
-              "publisherGroup": "安克创新",
-              "name": "安克创新",
-              "publishedAt": "2026-09-17",
-              "role": "official",
-              "textHash": "e9b1f858687df5ce89fb8816171b35c8e1ae97a36a9fe73f95fe64f82ef3c458",
-              "readAt": "2026-11-28T00:45:13.283871+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "shopify-session-conversion",
-          "title": "渠道转化率先对齐分母：购买会话不等于订单数",
-          "facts": [
-            {
-              "claim": "平台区分购买会话数与订单数。",
-              "sourceUrl": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports",
-              "locator": "Conversion rate over time说明"
-            },
-            {
-              "claim": "漏斗步骤的转化率使用总会话作为分母。",
-              "sourceUrl": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports",
-              "locator": "Conversion rate breakdown"
-            }
-          ],
-          "boundary": "当前帮助页的网店统计说明，非国内公司实际销售数据；未核验商户配置、事件埋点、机器人过滤或跨期可比性。",
-          "sources": [
-            {
-              "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports",
-              "name": "Shopify官方资料",
-              "publishedAt": null,
-              "publisherGroup": "Shopify",
-              "role": "official",
-              "textHash": "839f261d11c1a49fce4e742038e2d3bc2b00deae2b52e82924c45fb0b4d02c08",
-              "readAt": "2026-11-15T10:39:05.971438+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "m30-pick-web",
           "url": "https://www.apple.com.cn/shop/help/shipping_delivery",
-          "checkedAt": "2026-11-30T00:43:54.483889+00:00",
+          "checkedAt": "2026-11-30T10:39:12.932187+00:00",
           "state": "body",
-          "note": "本轮读取原文相关段落。购买帮助说明取货时门店核对订单号及有效身份证件。"
-        },
-        {
-          "itemId": "m28-demo",
-          "url": "https://www.anker.com/de/blogs/smart-home/eufymake-berlin",
-          "checkedAt": "2026-11-30T00:43:23.625950+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核预约门店体验与成功试用的口径。"
-        },
-        {
-          "itemId": "shopify-session-conversion",
-          "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports",
-          "checkedAt": "2026-11-30T00:43:22.121236+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核会话转化范围与线下交接的区别。"
+          "note": "复核门店备妥通知和凭证取货的两个节点。"
         }
       ],
-      "reviewedAt": "2026-11-30T00:47:34.177131+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "flow": "用户需求与库存 → 定价、渠道政策、交付承诺与终端反馈 还需核对销售主体、支持地区、购买凭证与设备序列号在售后受理中的衔接。 为体验承诺保存门店地点、开放时间及演示预约入口，再分别核对预约、到店、试机和购买记录。 核对订单号对应的选店、可取通知和取货核验记录。教育优惠另核购买人资格；核算实际交付时再查门店交接。",
         "team": "销售、市场、计划、零售、财务对齐销售预测、货盘、促销与退货规则。 XREAL 的公开流程提示渠道与服务之间存在购买证据交接；研究时应确认能否复用已授权订单信息，减少用户重复提交。",
@@ -2963,9 +2447,9 @@
       "updatedAt": "2026-11-30T00:47:34.177131+00:00"
     },
     "track-0": {
-      "attemptedAt": "2026-11-30T00:47:34.177131+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "读 Apple 现行家庭设备指南，核对机型、退出条件和恢复动作，并与华为上课禁用及 SOS 条件逐项区别。",
+      "assessment": "复读 Apple 亲子设置及华为上课禁用说明，保留各自机型与地区条件，遇到断网后通知迟到的问题仍需设备实测。",
       "gaps": [
         "FAQ 未解释设备离线时是否缓存或重发设置。",
         "已查 Apple 亲子设置的课堂退出、通知与恢复流程；Meta、Samsung 对应资料和各厂商离线恢复实测待补。",
@@ -2977,7 +2461,6 @@
       ],
       "reviewedFields": [
         "constraint",
-        "metrics",
         "team"
       ],
       "evidence": [
@@ -3043,56 +2526,25 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m26-watch",
-          "title": "儿童手表通过防水测试，家长问能否戴着游泳，该怎么答？",
-          "facts": [
-            {
-              "claim": "华为在脚注列出了具体不适用的活动。",
-              "sourceUrl": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
-              "locator": "产品页脚注，IPX8 生活级防水"
-            }
-          ],
-          "boundary": "具体型号的厂商说明。未获实际进水故障率、实地定位误差及售后责任分工记录。",
-          "sources": [
-            {
-              "url": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
-              "publisherGroup": "华为消费者业务",
-              "name": "华为消费者业务",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "d0bf12f4505c9d5bcb3f4713a8cc5c8d9519aabdbee254c72c4b119d348f123e",
-              "readAt": "2026-11-26T00:38:45.590985+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "m30-kids-web",
           "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-          "checkedAt": "2026-11-30T00:44:48.533970+00:00",
+          "checkedAt": "2026-11-30T10:38:32.296735+00:00",
           "state": "body",
-          "note": "本轮读取原文相关段落。亲子设置指南区分排程、临时退出通知与自动恢复。"
+          "note": "核对暂时退出、通知与恢复限制的具体动作。"
         },
         {
           "itemId": "m28-hwatch",
           "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-          "checkedAt": "2026-11-30T00:43:22.750010+00:00",
+          "checkedAt": "2026-11-30T10:38:30.486305+00:00",
           "state": "body",
-          "note": "本轮读取正文。复核华为上课禁用中的 SOS 联系条件。"
-        },
-        {
-          "itemId": "m26-watch",
-          "url": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
-          "checkedAt": "2026-11-30T00:43:22.426264+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核穿戴设备测试结论须保留型号和使用条件。"
+          "note": "复核华为列出的特定机型适用范围及上课禁用功能。"
         }
       ],
-      "reviewedAt": "2026-11-30T00:47:34.177131+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "examples": "Meta、Apple、Samsung、雷鸟；本轮新增 XREAL 作为渠道与服务研究对象，不构成排名。",
         "constraint": "佩戴舒适度、续航、隐私和持续使用 离线能力需按字幕、翻译等具体任务核验手机依赖、App 版本和预下载资源；不能仅凭“离线”断言数据不出端。 记录功能还应分别核对音频、转写、摘要与标签：雷鸟Life Log声明不存原始音频，但仍保留文字，不能据此推断没有个人数据留存。 儿童手表的远程规则需观察表端状态。华为上课禁用排查先核对时段与节假日，再核网络并可更换管理员。 穿戴产品的热风险会随应用负载和使用时长变化。影目 AIR3 召回公告限定了受影响批次，并将长时间运行部分第三方应用与左镜腿可能过热联系起来。 对带摄像头和语音回复的眼镜，抽查模拟任务中所说的动作是否有外部执行回执，并检查旁人摄录和场景警示是否能被正确处理。 儿童手表的防护指标要回到具体机型和使用说明。记录厂商测试条件、排除的活动及磨损影响，分别回答实验室通过与家长能否在泳池使用。 按型号列明上课时保留的联系能力。SOS 呼叫结束有多种可能，支持人员还须核对接听状态。 Apple 亲子设置允许子女暂时退出课堂时间，家长会收到通知，孩子放低手腕后恢复限制。要验证例外处理，可分开检查手表状态、管理端提示和恢复时点。",
@@ -3237,18 +2689,44 @@
       "updatedAt": "2026-11-30T00:47:34.177131+00:00"
     },
     "track-1": {
-      "attemptedAt": "2026-11-28T00:52:57.772264+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "将智元此前的检测上下料与本次报道的装配动作逐项对照，制造接口和合格判据需针对工位确认。",
+      "assessment": "将门店、研发和产线三个交付现场分别核对；已有签约报道，尚缺首家门店人机接手记录及新工位验收。",
       "gaps": [
         "缺单一站点的实际作业工时、任务完成日志及跨厂商可比记录。",
         "实际运营伙伴及具体合同和异常处理验收记录待查。",
         "喇叭模组的装配合格如何判定，谁有权放行，异常件进入哪条返修路径？"
       ],
       "reviewedFields": [
-        "metrics"
+        "chain",
+        "metrics",
+        "team"
       ],
       "evidence": [
+        {
+          "itemId": "e30-nbd",
+          "title": "奕境与宇树已签约，门店导购、联合研发和工厂改造如何分别验收？",
+          "facts": [
+            {
+              "claim": "报道记录签约场合和分阶段的合作内容。",
+              "sourceUrl": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+              "locator": "每经上海电讯正文"
+            }
+          ],
+          "boundary": "缺少门店交接记录、工厂验收结果及客户转化数据，不能从签约推出门店已普遍部署或人员编制变化。",
+          "sources": [
+            {
+              "url": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+              "publisherGroup": "每日经济新闻",
+              "name": "每日经济新闻",
+              "publishedAt": "2026-11-30T15:07:59+08:00",
+              "role": "media",
+              "textHash": "7893c64ff249b6f253fe9858a0ea7200d4fa5c727f8839267f9b0bd914468c94",
+              "readAt": "2026-11-30T10:40:00.469346+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "m28-r2",
           "title": "机器人从平板质检转到装喇叭，龙旗产线上要重新验收什么？",
@@ -3287,66 +2765,30 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "unitree-example-deployment-boundary",
-          "title": "宇树实物部署示例：能运行不等于稳定控制",
-          "facts": [
-            {
-              "claim": "官方声明示例部署不是稳定控制程序。",
-              "sourceUrl": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/main/deploy/deploy_real/README.zh.md",
-              "locator": "注意段落"
-            },
-            {
-              "claim": "配置文件按机器人型号区分。",
-              "sourceUrl": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/main/deploy/deploy_real/README.zh.md",
-              "locator": "启动用法"
-            }
-          ],
-          "boundary": "官方开发示例，未标发布日期；不可当作生产操作指南或整机安全认证，不外推无人机、其他机型或真实任务成功率。",
-          "sources": [
-            {
-              "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/main/deploy/deploy_real/README.zh.md",
-              "name": "宇树科技官方资料",
-              "publishedAt": null,
-              "publisherGroup": "宇树科技",
-              "role": "official",
-              "textHash": "39a7d10e572c4697e1b095a3f01d9258641de56dbd9c02905052b7bec7c0bfb2",
-              "readAt": "2026-11-16T10:37:42.035233+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
+          "itemId": "e30-nbd",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+          "checkedAt": "2026-11-30T10:40:00.469346+00:00",
+          "state": "body",
+          "note": "每经正文列出组织合作的三阶段及拟承担的门店任务。"
+        },
+        {
           "itemId": "m28-r2",
           "url": "https://www.ithome.com/1/033/744.htm",
-          "checkedAt": "2026-11-28T00:44:27.420635+00:00",
+          "checkedAt": "2026-11-30T10:38:31.582861+00:00",
           "state": "body",
-          "note": "本轮读取正文。IT之家（转述智元披露）。核对与该条结论直接相关的段落。"
-        },
-        {
-          "itemId": "m28-r2",
-          "url": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
-          "checkedAt": "2026-11-28T00:46:44.771334+00:00",
-          "state": "body",
-          "note": "本轮读取正文。智元。核对与该条结论直接相关的段落。"
-        },
-        {
-          "itemId": "unitree-example-deployment-boundary",
-          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/main/deploy/deploy_real/README.zh.md",
-          "checkedAt": "2026-11-28T00:50:17.609669+00:00",
-          "state": "body",
-          "note": "本轮读取正文。复核原有示例的部署条件，防止把演示或工具能力计入现场产量。"
+          "note": "复读龙旗旧工位分类下料与新装配工位的差别。"
         }
       ],
-      "reviewedAt": "2026-11-28T00:52:57.772264+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "examples": "DJI、宇树、NVIDIA 生态；新增上纬新材启元作为量产与商业化阶段观察对象，HALO 作为基于宇树 G1 的研究系统样本。",
         "constraint": "真实环境中的安全、可靠性与维护成本。宇树实物部署说明明确其程序仅为示例、不是稳定控制；模型能运行与业务可交付须分别取证，不能从演示外推任务可靠性。 比较服务周转时间时应记录机型、服务等级和使用地区。大疆该计划的三档服务均含清洁、检查、更新及校准，核心部件更换只列在高级档。",
         "metrics": "任务成功率；人工接管频次；故障恢复时间；现场工时 使用频次另列统计对象、窗口与分母；高频交互不直接证明任务完成、人工负担减少或用户价值。 按同一批任务分列误报位置、真实残留、人工实际处理及用时，保留未处理项。 新工位重定尝试次数和合格件分母，分列首次合格、返工和人工干预。旧工位的搬运成功率不代表新工位的装配合格率。",
-        "team": "控制、感知、机械、电气、仿真、现场交付 交付团队复盘一次保养时，可用同一工单对照原授权、追加报价、客户决定和维护报告，分开记录等候用户与实际作业时间。 普渡 CC1 Pro 把真实残留交由现场清洁人员确认和清理；对花纹等误报则另有豁免入口。 观察无人驾驶商业项目时，把技术提供方、运营方与示范许可主体逐项核对。故障响应、调度、乘客服务和恢复运营的权责应追到项目约定。"
+        "team": "控制、感知、机械、电气、仿真、现场交付 交付团队复盘一次保养时，可用同一工单对照原授权、追加报价、客户决定和维护报告，分开记录等候用户与实际作业时间。 普渡 CC1 Pro 把真实残留交由现场清洁人员确认和清理；对花纹等误报则另有豁免入口。 观察无人驾驶商业项目时，把技术提供方、运营方与示范许可主体逐项核对。故障响应、调度、乘客服务和恢复运营的权责应追到项目约定。 奕境与宇树约定先做门店迎宾导购，再联合研发并推进工厂改造。检查合作进度时，分别向门店查实际接手记录、向研发查样机、向工厂查工位验收。"
       },
       "lessons": [
         {
@@ -3437,14 +2879,26 @@
             "m28-r2"
           ],
           "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+        },
+        {
+          "id": "e30-track-1",
+          "title": "机器人从签约到进店，店员在哪一步接手？",
+          "learning": "同一合作包含三个应用阶段，签约只确认合作范围。门店对客任务和工厂的工件验收需要各自的现场凭证。",
+          "application": "抽一个顾客问题，记录设备是否理解、何时转交店员以及用户问题是否已解决。另查产线对合格件的判定与分流记录。",
+          "boundary": "签约来自每经报道，龙旗工位属于另一企业案例。未获实际门店转换率、员工负荷或新工位良率。",
+          "itemIds": [
+            "e30-nbd",
+            "m28-r2"
+          ],
+          "updatedAt": "2026-11-30T10:43:36.647592+00:00"
         }
       ],
-      "updatedAt": "2026-11-28T00:52:57.772264+00:00"
+      "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "track-3": {
-      "attemptedAt": "2026-11-28T10:46:37.364735+00:00",
+      "attemptedAt": "2026-11-30T10:43:36.647592+00:00",
       "status": "partial",
-      "assessment": "以固定版本高通模型卡核对设备、语言、两段组件时延及输出长度，复读 MLPerf Tiny 的质量约束与瑞芯微的部署资料。",
+      "assessment": "复查厂商模型卡中首次 token 和后续生成的测量边界；可复查的同机型对比已收入研发与系统，终端识别质量和完整交互表现仍待实测。",
       "gaps": [
         "已核 MLPerf Tiny 的单次推理质量和能耗边界；跨竞品、同任务整机功耗和时延仍缺实测。",
         "已核瑞芯微软件栈，以及高通特定英文模型与参考设备的组件计时；其他 Qualcomm 和 NVIDIA 组合、量产学习机整机结果仍待独立验证。",
@@ -3452,7 +2906,6 @@
         "量产学习机仍缺同一批儿童在不同任务下的识别与教师评分实测。"
       ],
       "reviewedFields": [
-        "chain",
         "constraint",
         "metrics"
       ],
@@ -3490,90 +2943,18 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m21-tiny",
-          "title": "词典笔的端侧模型更快了，换了模型还能直接比吗？",
-          "facts": [
-            {
-              "claim": "每项任务有固定的质量目标。",
-              "sourceUrl": "https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/",
-              "locator": "What does MLPerf Tiny measure 小节"
-            }
-          ],
-          "boundary": "这是低功耗设备的基准方法。未测试某一品牌的词典笔，单次推理耗能也不能直接换算整机续航。",
-          "sources": [
-            {
-              "url": "https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/",
-              "publisherGroup": "MLCommons",
-              "name": "MLCommons",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "15550482249298ea0d37bd902fd576a7f7a6a4b967f5e4a16d3d68ba66230469",
-              "readAt": "2026-11-21T00:40:51.829788+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "rknn-deployment-layers",
-          "title": "瑞芯微RKNN：模型转换、板端运行时与驱动各有接口",
-          "facts": [
-            {
-              "claim": "工具链将模型转换与板端推理衔接。",
-              "sourceUrl": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/README.md",
-              "locator": "Description"
-            },
-            {
-              "claim": "Toolkit2与旧版Toolkit不兼容。",
-              "sourceUrl": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/README.md",
-              "locator": "Notes"
-            },
-            {
-              "claim": "内核驱动负责与NPU硬件交互。",
-              "sourceUrl": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/README.md",
-              "locator": "Description"
-            }
-          ],
-          "boundary": "当前主分支说明，不是固定版本测试报告；不判断模型精度、耗电、延迟或人员效率。未安装或执行仓库代码。",
-          "sources": [
-            {
-              "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/README.md",
-              "name": "瑞芯微官方资料",
-              "publishedAt": null,
-              "publisherGroup": "瑞芯微",
-              "role": "official",
-              "textHash": "53b24cbf05a899e4296f5fdd060c662d204c7e687140305d655c1f05cac96550",
-              "readAt": "2026-11-16T10:37:42.034691+00:00",
-              "coverage": "body"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "e28-hf",
           "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-          "checkedAt": "2026-11-28T10:43:18.144579+00:00",
+          "checkedAt": "2026-11-30T10:38:26.639926+00:00",
           "state": "body",
-          "note": "本轮读取正文。Profile Job summary of WhisperEncoder / WhisperDecoder。高通在该卡的示例任务中列出编码器的估算推理时间。"
-        },
-        {
-          "itemId": "m21-tiny",
-          "url": "https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/",
-          "checkedAt": "2026-11-28T10:43:19.334875+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对推理时间、单次能耗及质量目标分别定义。"
-        },
-        {
-          "itemId": "rknn-deployment-layers",
-          "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/README.md",
-          "checkedAt": "2026-11-28T10:43:17.917883+00:00",
-          "state": "body",
-          "note": "本轮读取正文。核对模型转换与端上运行的关系。"
+          "note": "核对编码器、解码器与逐 token 生成的时延说明以及设备、计算单元和精度条件。"
         }
       ],
-      "reviewedAt": "2026-11-28T10:46:37.364735+00:00",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
       "patch": {
         "chain": "芯片 / 模组 → SDK与模型转换 → 板端运行时和驱动 → 整机集成。RKNN示例把转换工具、Python或C/C++接口与NPU内核驱动分层；模型文件交接不能替代运行环境核对。",
         "metrics": "同一任务下的延迟、功耗、内存与准确性 不同层级运行频率不能直接替代端到端响应延迟；需固定任务、系统边界和设备版本，再测功耗、内存与效果。 对Jetson样本还应记录功耗模式、核心/频率配置和温度日志；模组监测功耗不等于整机功耗，配置与散热条件不同的成绩不能直接比较。 MLPerf Tiny 固定任务及质量门槛，再比较时延和单次推理能耗；说明测试集、负载、配置和测量范围。比较整机续航时还需连续使用和待机耗能。 记录端侧语言模型测试所用数据集、准确性、模型大小与实际执行后端。相同芯片标称值不能替代运行配置。 语音设备验收按朗读与自由回答分组，分别核说话人、题目是否跨训练与测试集；保留人工转写与模型输出。词错误率、教学评分与整机时延分别测量。 录音转写增加一项单独验收：逐段对照原音，统计包含无依据新增整句的片段数，并注明样本、分母和非人声时段。 生成式听写分别交付首个 token 和后续每步的耗时，注明输出长度、模型版本和参考设备。面向学生的整句显示与评分返回另在目标整机计时。",
@@ -5337,6 +4718,39 @@
           "hash": "fb4a6aeb160e2c980af82a0f0b4b5f0752dfd7174fe01375c7752f831e4f2e17",
           "decision": "integrated",
           "reason": "用一段排程完整观察开启、临时退出、监护端提示和恢复，把每台设备实际看到的状态记下来。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2026-11-30T10:43:36.647592+00:00",
+      "reviewedNodes": [
+        "track-1",
+        "track-5",
+        "chain-2",
+        "chain-3",
+        "chain-7",
+        "chain-1",
+        "chain-4",
+        "track-2",
+        "chain-5",
+        "chain-8",
+        "track-4",
+        "chain-6",
+        "track-0",
+        "track-3"
+      ],
+      "decisions": [
+        {
+          "itemId": "e30-nbd",
+          "hash": "dbb7653f580e5507ed458be5c8e3fafa04daac4c133dc98b5a2ce823d68b15ef",
+          "decision": "integrated",
+          "reason": "行业地图增加门店移交、研发样机与工位验收三种交付证据，并保留签约与执行边界。"
+        },
+        {
+          "itemId": "e30-ibi",
+          "hash": "0cd4e4fd0a340ef07b31d8764b9090100b805c59f1f4e7ad377a1c5b67c3532c",
+          "decision": "integrated",
+          "reason": "采购节点明确分开两处厂址及其投资决议、拟购土地、量产目标和客户订单。"
         }
       ]
     }
@@ -20724,6 +20138,1356 @@
           "checkedAt": "2026-11-30T00:43:22.426264+00:00",
           "state": "body",
           "note": "本轮读取正文。复核穿戴设备测试结论须保留型号和使用条件。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-1",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "将门店、研发和产线三个交付现场分别核对；已有签约报道，尚缺首家门店人机接手记录及新工位验收。",
+      "gaps": [
+        "缺单一站点的实际作业工时、任务完成日志及跨厂商可比记录。",
+        "实际运营伙伴及具体合同和异常处理验收记录待查。",
+        "喇叭模组的装配合格如何判定，谁有权放行，异常件进入哪条返修路径？"
+      ],
+      "reviewedFields": [
+        "chain",
+        "metrics",
+        "team"
+      ],
+      "changes": {
+        "team": {
+          "before": "控制、感知、机械、电气、仿真、现场交付 交付团队复盘一次保养时，可用同一工单对照原授权、追加报价、客户决定和维护报告，分开记录等候用户与实际作业时间。 普渡 CC1 Pro 把真实残留交由现场清洁人员确认和清理；对花纹等误报则另有豁免入口。 观察无人驾驶商业项目时，把技术提供方、运营方与示范许可主体逐项核对。故障响应、调度、乘客服务和恢复运营的权责应追到项目约定。",
+          "after": "控制、感知、机械、电气、仿真、现场交付 交付团队复盘一次保养时，可用同一工单对照原授权、追加报价、客户决定和维护报告，分开记录等候用户与实际作业时间。 普渡 CC1 Pro 把真实残留交由现场清洁人员确认和清理；对花纹等误报则另有豁免入口。 观察无人驾驶商业项目时，把技术提供方、运营方与示范许可主体逐项核对。故障响应、调度、乘客服务和恢复运营的权责应追到项目约定。 奕境与宇树约定先做门店迎宾导购，再联合研发并推进工厂改造。检查合作进度时，分别向门店查实际接手记录、向研发查样机、向工厂查工位验收。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e30-track-1",
+            "title": "机器人从签约到进店，店员在哪一步接手？",
+            "learning": "同一合作包含三个应用阶段，签约只确认合作范围。门店对客任务和工厂的工件验收需要各自的现场凭证。",
+            "application": "抽一个顾客问题，记录设备是否理解、何时转交店员以及用户问题是否已解决。另查产线对合格件的判定与分流记录。",
+            "boundary": "签约来自每经报道，龙旗工位属于另一企业案例。未获实际门店转换率、员工负荷或新工位良率。",
+            "itemIds": [
+              "e30-nbd",
+              "m28-r2"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e30-nbd",
+          "title": "奕境与宇树已签约，门店导购、联合研发和工厂改造如何分别验收？",
+          "facts": [
+            {
+              "claim": "报道记录签约场合和分阶段的合作内容。",
+              "sourceUrl": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+              "locator": "每经上海电讯正文"
+            }
+          ],
+          "boundary": "缺少门店交接记录、工厂验收结果及客户转化数据，不能从签约推出门店已普遍部署或人员编制变化。",
+          "sources": [
+            {
+              "url": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+              "publisherGroup": "每日经济新闻",
+              "name": "每日经济新闻",
+              "publishedAt": "2026-11-30T15:07:59+08:00",
+              "role": "media",
+              "textHash": "7893c64ff249b6f253fe9858a0ea7200d4fa5c727f8839267f9b0bd914468c94",
+              "readAt": "2026-11-30T10:40:00.469346+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m28-r2",
+          "title": "机器人从平板质检转到装喇叭，龙旗产线上要重新验收什么？",
+          "facts": [
+            {
+              "claim": "报道转述企业披露的新工序为喇叭模组安装。",
+              "sourceUrl": "https://www.ithome.com/1/033/744.htm",
+              "locator": "11 月 27 日报道首段；质检直播回顾另列"
+            },
+            {
+              "claim": "智元四月原文将当时部署识别为 MMIT 测试站上下料。",
+              "sourceUrl": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "locator": "Longcheer production environment"
+            }
+          ],
+          "boundary": "并线来自供应商披露，本轮未获得龙旗逐件验收数据。不能把旧工序成功率移用于新工序或推算人力变化。",
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/033/744.htm",
+              "publisherGroup": "智元",
+              "name": "IT之家（转述智元披露）",
+              "publishedAt": "2026-11-27T12:43:43+00:00",
+              "role": "media",
+              "textHash": "9a3e7cf521a6c01141f37023c2c1f68341fa5baf1017a303aa5b5f592287a13e",
+              "readAt": "2026-11-28T00:44:27.420635+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "publisherGroup": "智元",
+              "name": "智元",
+              "publishedAt": "2026-04-14",
+              "role": "official",
+              "textHash": "8cb197dec508e3ca94d768cbce086dbc128c119d42860fe66a0b7952746abdb1",
+              "readAt": "2026-11-28T00:46:44.771334+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e30-nbd",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4662846.html",
+          "checkedAt": "2026-11-30T10:40:00.469346+00:00",
+          "state": "body",
+          "note": "每经正文列出组织合作的三阶段及拟承担的门店任务。"
+        },
+        {
+          "itemId": "m28-r2",
+          "url": "https://www.ithome.com/1/033/744.htm",
+          "checkedAt": "2026-11-30T10:38:31.582861+00:00",
+          "state": "body",
+          "note": "复读龙旗旧工位分类下料与新装配工位的差别。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-5",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复核首件物料、逐板启动、包装称重与被抽实物的文件关联；分别明确哪些问题各检查无法发现。",
+      "gaps": [
+        "已取得团队公开的实际投产决定，仍缺其内部签核与完整批次良率，其他项目的签核授权仍待核实。",
+        "具体客户验证文件、量产结果仍待公开。",
+        "从抽到的实物出发，能否查到它所对应的文件版本及被批准的组合？"
+      ],
+      "reviewedFields": [
+        "chain",
+        "constraint",
+        "metrics"
+      ],
+      "changes": {
+        "constraint": {
+          "before": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。",
+          "after": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。 装箱称重可筛查缺件；重量相近的不同附件仍须按型号和版本核对。验证随箱组合时，用实物上的主机和附件标识反查文件。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e30-track-5",
+            "title": "包装重量合格，怎样再查盒内型号配对？",
+            "learning": "Raspberry Pi 工厂在测试通过后称重核对包装内容。另一起英国抽查中，随箱适配器有风险，符合性文件也未能对应到受检产品。",
+            "application": "从包装内各抽一件主机和配件，记录可见型号，回查批准的组合、文件版本及适用批次。再检查装箱重量到底覆盖哪些缺件。",
+            "boundary": "两份资料来自不同产品。称重筛查范围来自工厂介绍，配对核验是迁移建议，仍须看本企业实际放行规则。",
+            "itemIds": [
+              "m24-pi",
+              "m28-adapter",
+              "m29-jb"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "m24-pi",
+          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
+          "facts": [
+            {
+              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
+              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "locator": "现场视频逐字稿后半段"
+            }
+          ],
+          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
+          "sources": [
+            {
+              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+              "publisherGroup": "Raspberry Pi",
+              "name": "Raspberry Pi",
+              "publishedAt": "2023-08-01T11:14:48+00:00",
+              "role": "official",
+              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
+              "readAt": "2026-11-24T00:43:08.380245+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m28-adapter",
+          "title": "随箱适配器出了问题，为什么整套工具在英国边境被拒？",
+          "facts": [
+            {
+              "claim": "通报指出随货的技术文件与实物无法建立对应。",
+              "sourceUrl": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
+              "locator": "Hazard / Corrective action"
+            }
+          ],
+          "boundary": "英国通报针对特定批货。迁移示例不代表任何学习设备使用相同部件或存在相同缺陷。",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
+              "publisherGroup": "英国 OPSS",
+              "name": "英国 OPSS",
+              "publishedAt": "2026-11-27",
+              "role": "official",
+              "textHash": "6c1eca032fa565dd267107244b4458c080c9eb71c33b28c7709133e4ac685de7",
+              "readAt": "2026-11-28T00:47:09.158146+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "facts": [
+            {
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
+            }
+          ],
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "sources": [
+            {
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m24-pi",
+          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
+          "checkedAt": "2026-11-30T10:38:28.918708+00:00",
+          "state": "body",
+          "note": "工厂记录逐板通电测试、装盒与称重的顺序。"
+        },
+        {
+          "itemId": "m28-adapter",
+          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
+          "checkedAt": "2026-11-30T10:38:28.552499+00:00",
+          "state": "body",
+          "note": "监管报告指出符合性文件与被抽查产品无法关联。"
+        },
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-11-30T10:38:32.526762+00:00",
+          "state": "body",
+          "note": "核对首件板物料与工程图纸和 BOM 的检查对象。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-2",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "把同机型两种运行时的编码器、解码器时间逐格比较，检查排名是否随阶段变化；未获得目标学习机端到端测试。",
+      "gaps": [
+        "验证某段 RTL 行为一致不能证明所有整机功能覆盖。",
+        "已核实两份历史案例中的转阶段接口，尚缺学习设备实际批次的签审文件和整机验证记录。",
+        "已核 Android 音频回环的测量边界；实际学习机的端到端分位数、返工及整机验证数据待查。",
+        "未取得具体学习机升级前后同一离线任务的样机记录。",
+        "已核 Android API 33 按目标语言区分已安装、待下载与远端支持等状态。目标机型在首次离线使用或失败重试后恢复到可见文字的实测时长仍待查。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "metrics"
+      ],
+      "changes": {
+        "metrics": {
+          "before": "任务延迟用同一输入、环境与分位数比较；不能只报告平均值或实验室峰值。 对加工设备还应固定材料、任务和成品质量条件，分别记录准备、加工与失败恢复耗时；标称最高运动速度不能直接折算真实产能。 排查学习机跟读等待时，音频团队固定设备和音频路径测回环，应用与识别团队另记说完、识别完成和评分可见的时点，按相同输入比较。 音频评测把首次启用管线的等待、连续输出、连续往返与最终评分分开；报告设备、系统版本、采样路径及是否冷启动。",
+          "after": "任务延迟用同一输入、环境与分位数比较；不能只报告平均值或实验室峰值。 对加工设备还应固定材料、任务和成品质量条件，分别记录准备、加工与失败恢复耗时；标称最高运动速度不能直接折算真实产能。 排查学习机跟读等待时，音频团队固定设备和音频路径测回环，应用与识别团队另记说完、识别完成和评分可见的时点，按相同输入比较。 音频评测把首次启用管线的等待、连续输出、连续往返与最终评分分开；报告设备、系统版本、采样路径及是否冷启动。 同一 Galaxy S23 Ultra 的这份配置表中，TFLite 编码器约 70.8 毫秒、解码器约 10.4 毫秒；QNN 分别约 277.6 和 2.24 毫秒。编码器和解码器的快慢排序相反。比较方案时还要记录计算单元、输出长度和实际整句耗时。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e30-chain-2",
+            "title": "同一台设备上，切换运行时会让整句听写更快吗？",
+            "learning": "在高通的 Whisper-Tiny-En 配置表中，两种运行时在编码与解码阶段各有快慢，处理单元也随配置变化。",
+            "application": "算法与应用团队先固定设备、输入音频与输出文本，再同时报告首次出字、后续生成和最终可见时间。",
+            "boundary": "这些是特定机型、模型版本与工具链的数据，无法单独归因于运行时，也不代表学习机的实测时延。",
+            "itemIds": [
+              "e28-hf",
+              "e28-lang"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e28-hf",
+          "title": "“2 毫秒”从哪一步算起？拆开端侧听写的两段耗时",
+          "facts": [
+            {
+              "claim": "高通在该卡的示例任务中列出编码器的估算推理时间。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "Profile Job summary of WhisperEncoder / WhisperDecoder"
+            },
+            {
+              "claim": "同份示例的解码器估算时间是 2.06 毫秒。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "WhisperDecoder"
+            },
+            {
+              "claim": "该模型卡列了平均解码长度假设。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "模型说明"
+            }
+          ],
+          "boundary": "固定版本的英文模型卡及参考设备示例。未在国内学习机上实测，儿童普通话识别正确率、散热和功耗仍待验证。",
+          "sources": [
+            {
+              "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "publisherGroup": "高通 Qualcomm AI Hub",
+              "name": "高通 Qualcomm AI Hub",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e465a8252c4d27dbdd2eb243089d205e51abd8754e462f429ce4102d48659600",
+              "readAt": "2026-11-28T10:43:18.144579+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e28-lang",
+          "title": "学习机支持离线听写，首次断网时目标语言已经装好了吗？",
+          "facts": [
+            {
+              "claim": "Android 明确列出可支持但使用前尚需下载的语言。",
+              "sourceUrl": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+              "locator": "getSupportedOnDeviceLanguages；另见 Installed、Pending 和 Online 方法"
+            },
+            {
+              "claim": "Android 提供单独查询系统端侧服务可用性的接口。",
+              "sourceUrl": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
+              "locator": "isOnDeviceRecognitionAvailable"
+            }
+          ],
+          "boundary": "文档给出采用对应 Android 接口的实现语义，具体学习机是否采用该服务、装有哪些语言及实际任务能否完成，须按机型验证。",
+          "sources": [
+            {
+              "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+              "publisherGroup": "Android Developers",
+              "name": "Android Developers",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "16c7782a2c41411cb873da52f804d90da7ceb73f7740a2fa4907c86456d7f0f5",
+              "readAt": "2026-11-28T10:43:20.422451+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
+              "publisherGroup": "Android Developers",
+              "name": "Android Developers",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "04c07d629ff9529d785e4dd0c5f0e3795cac9cc8897a31d11e1cc3938cfaea87",
+              "readAt": "2026-11-28T10:43:20.155623+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e28-hf",
+          "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+          "checkedAt": "2026-11-30T10:38:26.639926+00:00",
+          "state": "body",
+          "note": "复核同一 Galaxy S23 Ultra 上 TFLite 与 QNN 表格，含精度、处理单元及两个模型阶段的时间。"
+        },
+        {
+          "itemId": "e28-lang",
+          "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+          "checkedAt": "2026-11-30T10:38:35.640346+00:00",
+          "state": "body",
+          "note": "核对模型包待下载状态，区别于已安装。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-3",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "按厂址分开复核设备投资与拟购土地，并对照采购方能执行的下单日期、客户认证及交付窗口。",
+      "gaps": [
+        "补核 Oracle 26C 的 MOQ 计算；各企业实际参数、运输起止、库存边界仍待订单和台账核验。",
+        "公开资料没有供应商审核标准、实际通过率、采购质量接口和履约结果。",
+        "TI 的本次通知给出了列名器件最后下单和出货日；具体学习设备所用完整料号、库存、客户订单及替代件批次仍缺。",
+        "尚缺公开的宇瞻采购批次、到货证明和备款成本。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "flow"
+      ],
+      "changes": {
+        "flow": {
+          "before": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。",
+          "after": "预测与物料规格 → 合格供应、交期与库存方案 上游产品变更时，先核受影响料号、通知和实际到样日期，再分列申样期限、评估期限、拟首次出货、旧料末次订购。 代工股权投资、实际可用产能及达标批次要分别验证。电子板供应还要核对具体层数和所用基材；上游材料紧缺会限制制板扩产的交付作用。 收到停产通知后按完整料号标记末次下单和末次出货两天。采购汇总需求，研发核对替代验证周期，售后另列备件需求；不可撤销订单提交前核对三份记录。 同日扩产公告先按厂址拆分：已批准设备投资且有目标投产财年的项目，与仅签土地协议、投产时间未定的项目分别记录；对当前订单再查客户可用配额。"
+        }
+      },
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "e30-chain-3",
+            "title": "两条扩产消息能给今天的采购单增加多少供货？",
+            "learning": "揖斐电同时公布现有厂区的设备预算和另一拟购地块的基本协议，两者披露的时间与承诺程度不同。",
+            "application": "采购把厂址、具体材料、投资决议、预计量产、客户认证及已确认订单排在同一表内；暂缺的项目留空。",
+            "boundary": "公告限于高性能 IC 封装基板，未披露近期新增配额、良率及终端成本影响。",
+            "itemIds": [
+              "e30-ibi",
+              "m29-pdn"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "e30-ibi",
+          "title": "揖斐电批准约 1715 亿日元基板投资，另一块拟购厂地尚无投产日期",
+          "facts": [
+            {
+              "claim": "设备投资公告列明预算及自 2030 财年起投运和量产的计划。",
+              "sourceUrl": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+              "locator": "董事会决议 · 投资概述"
+            },
+            {
+              "claim": "另一幅拟购土地的建厂、投运和产能仍在研究。",
+              "sourceUrl": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+              "locator": "拟取得土地概况前一段"
+            }
+          ],
+          "boundary": "仅涉及高性能 IC 封装基板。客户配额、量产良率、实际交付日及终端硬件价格影响仍待披露。",
+          "sources": [
+            {
+              "url": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+              "publisherGroup": "IBIDEN",
+              "name": "IBIDEN",
+              "publishedAt": "2026-11-30",
+              "role": "official",
+              "textHash": "ab98e9b1ef8c571723a24d1466a3ddc1a3f6c89cfff312d72d7b04d483feb783",
+              "readAt": "2026-11-30T10:40:01.422686+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+              "publisherGroup": "揖斐电",
+              "name": "揖斐电",
+              "publishedAt": "2026-11-30",
+              "role": "official",
+              "textHash": "1295f9cf9fe9b34ca8200c4ed6178ffcf5c2153dd0061ef024e33edda1269c82",
+              "readAt": "2026-11-30T10:40:51.013826+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m29-pdn",
+          "title": "器件停产后最后一单怎么买？先把下单、出货和替代验证排成三行",
+          "facts": [
+            {
+              "claim": "正式通知分别列有末次订购与出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "locator": "PDN 20260209003.3 日期及受影响器件表"
+            },
+            {
+              "claim": "TI 的一般说明允许在少数情况下加速退市，具体日期应回查单份通知。",
+              "sourceUrl": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "locator": "Semiconductor product withdrawal"
+            }
+          ],
+          "boundary": "只适用于列入该通知的完整料号。未掌握学习机企业使用这些器件或已下单的证据。",
+          "sources": [
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": "2026-02-13",
+              "role": "official",
+              "textHash": "bf8091ecd5920a4048923e32559e63f17dc8a78fba7f1b73ba8bbab61793c2c9",
+              "readAt": "2026-11-29T00:39:16.516938+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/quality-reliability/quality/product-change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "65ffb81f5f87c9adc382e54a0290b5d8fac469162ddd224042efe5301a36db9c",
+              "readAt": "2026-11-29T00:38:10.356898+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e30-ibi",
+          "url": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+          "checkedAt": "2026-11-30T10:40:01.422686+00:00",
+          "state": "body",
+          "note": "董事会原件说明现有厂区 GPU 基板设备投资和目标财年。"
+        },
+        {
+          "itemId": "e30-ibi",
+          "url": "https://www.ibiden.co.jp/company/2026/11/post-88.html",
+          "checkedAt": "2026-11-30T10:40:51.013826+00:00",
+          "state": "body",
+          "note": "原文将另一块拟购土地的建设与投运时间列为研究中。"
+        },
+        {
+          "itemId": "m29-pdn",
+          "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/pcn_2D00_attachment.pdf",
+          "checkedAt": "2026-11-30T10:38:27.578289+00:00",
+          "state": "body",
+          "note": "复核特定器件末次下单和出货日期。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复查送修前的教育空间数据范围与拒修回寄路径。个案备份恢复、实际到件或签收仍需用户授权工单，保留原整理。",
+      "gaps": [
+        "已核一项召回的季度完成合计，登记、寄发、分类处置及最终恢复使用仍缺逐阶段数据。",
+        "本轮补平台计数定义，但跨工单重复联系归属、观察窗口及排除项仍需业务级定义。",
+        "华为资料已明确教育空间与主空间隔离，手机隐私空间支持特定迁移操作；MatePad Edge 教育空间密码丢失前可用的备份路径、实际恢复样例及服务耗时仍待核。",
+        "未取得适用于十代 Kindle 的新书店停服公告。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e28-edu",
+          "title": "平板送修前，家长说“备份好了”，客服还要确认哪个空间？",
+          "facts": [
+            {
+              "claim": "华为把教育空间与主空间的数据隔离列为产品特性。",
+              "sourceUrl": "https://consumer.huawei.com/cn/mobileservices/jiaoyukongjian/",
+              "locator": "产品页，快速进入教育空间"
+            },
+            {
+              "claim": "MatePad Edge 的指南列出忘记密码后删除重建的处理方式和数据清除风险。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
+              "locator": "重置密码段"
+            },
+            {
+              "claim": "手机隐私空间的说明将迁移至主空间列为外置备份前的步骤。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16021314/",
+              "locator": "设计说明"
+            },
+            {
+              "claim": "手机隐私空间文档说明向新机同类空间迁移的条件。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16090759/",
+              "locator": "空间克隆"
+            }
+          ],
+          "boundary": "这三种条件分别来自平板教育空间和手机隐私空间的说明。未获得 MatePad Edge 教育空间通用导出路径或实际恢复结果。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/mobileservices/jiaoyukongjian/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "1208285b439cefbceb1a803fd21b5a0e230e231b06d231ee27e9c607974e40cf",
+              "readAt": "2026-11-28T10:43:18.507756+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "26ca86bc4afb99497b8942cf400d585977ef1ed9639a4bc0bf57447eaedf9a9f",
+              "readAt": "2026-11-28T10:43:19.075732+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16021314/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "50fa800dbc67aa92f0d1e1f7dbb9c43f9488cf5765d4a9b35d0468de6706a889",
+              "readAt": "2026-11-28T10:43:18.744313+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16090759/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "67dd154f4bee91044c7abe809636137138ffc19a6a1f7c7c6a1bcd0f3817f78b",
+              "readAt": "2026-11-28T10:43:18.607276+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m30-repair",
+          "title": "保外寄修谁能决定动手维修？从服务中心报价追到用户授权",
+          "facts": [
+            {
+              "claim": "华为条款披露保外报价未被接受时的处理动作。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "locator": "寄修条款 · 保外维修"
+            },
+            {
+              "claim": "在线支付说明写明报价后支付期限为 24 小时。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "locator": "支付时限问答"
+            }
+          ],
+          "boundary": "寄修公开条款说明用户与服务中心的接口。内部折扣权限、退款审批额度和实际回寄耗时未知。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "26c6f6f91e384a0d6d0143f3b2e2f771d204e28a39e0984843fc93effa3593aa",
+              "readAt": "2026-11-30T00:43:21.110363+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "64c4f4330e59050cfb992ae5e33dcd2bf2098dbcc57fd52b816192443eccb19e",
+              "readAt": "2026-11-30T00:43:20.846145+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e28-edu",
+          "url": "https://consumer.huawei.com/cn/mobileservices/jiaoyukongjian/",
+          "checkedAt": "2026-11-30T10:38:33.608557+00:00",
+          "state": "body",
+          "note": "核对教育空间与主空间的隔离。"
+        },
+        {
+          "itemId": "m30-repair",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+          "checkedAt": "2026-11-30T10:38:27.296968+00:00",
+          "state": "body",
+          "note": "复核保外拒绝报价后回寄的处理。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-1",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "在亲子设备和会议录音两个场景中，核查操作参与者与能观察的状态；隐私条款及功能说明均不足以代替受控的任务完成测试。",
+      "gaps": [
+        "已核对阅读笔对照测验方法；国内学习硬件的原始立项签核及量产后同条件任务数据仍缺。",
+        "不同班额下的等待、参与和独立完成记录未获公开。",
+        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？",
+        "钉钉已公开 A1 本地传输和会议技能接收对象；仍缺具体线下场景中参与者获知、实际接收与任务完成的受控测试。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e29-a1",
+          "title": "录音传到手机后，谁会收到纪要？沿钉钉 A1 查三次交付",
+          "facts": [
+            {
+              "claim": "钉钉将本地传输限定在录音设备与应用之间。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "locator": "AI 听记及智能录音设备段"
+            },
+            {
+              "claim": "技能介绍说明纪要的默认推送对象。",
+              "sourceUrl": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "locator": "会议自动驾驶 · 功能说明"
+            },
+            {
+              "claim": "听记服务规则列明转写及智能总结。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "locator": "服务定义"
+            }
+          ],
+          "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
+          "sources": [
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-18",
+              "role": "official",
+              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf",
+              "readAt": "2026-11-29T10:41:45.068350+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-05-19",
+              "role": "official",
+              "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e",
+              "readAt": "2026-11-29T10:43:03.202199+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-11",
+              "role": "official",
+              "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0",
+              "readAt": "2026-11-29T10:41:44.878935+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m30-kids-web",
+          "title": "课堂模式临时退出后，儿童手表怎样恢复限制、家长看到什么？",
+          "facts": [
+            {
+              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
+              "sourceUrl": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "locator": "课堂时间首段及开始之前"
+            }
+          ],
+          "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
+          "sources": [
+            {
+              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "publisherGroup": "Apple",
+              "name": "Apple",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587",
+              "readAt": "2026-11-30T00:44:48.533970+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-11-30T10:38:28.896754+00:00",
+          "state": "body",
+          "note": "核对 A1 录音与移动端之间的传输范围。"
+        },
+        {
+          "itemId": "m30-kids-web",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-11-30T10:38:32.296735+00:00",
+          "state": "body",
+          "note": "核对监护管理场景中的儿童端例外。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-4",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复查首件对照依据及测试脚本的依赖关系。暂无具体生产批次签核、工时及异常处置实绩。",
+      "gaps": [
+        "已核深圳两家制造企业公开的首件和后续出货检查；尚缺同一学习设备批次在换线后的首件编号、异常处置和出货签核记录。",
+        "已取得真实工厂的产线周统计，尚缺能逐件重算首次、返测及最终处置的批次流水。",
+        "未取得上述公司按同一口径披露的改进前后量产结果。",
+        "缺少学习机试产的逐台测项执行记录及变更前后漏测对照。",
+        "缺少量产放行记录及现场员工负担对照。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "facts": [
+            {
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
+            }
+          ],
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "sources": [
+            {
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m26-fixture",
+          "title": "把研发脚本交给产线，怎样避免提速时漏掉一个必测步骤？",
+          "facts": [
+            {
+              "claim": "作者说明以脚本依赖关系约束产测场景。",
+              "sourceUrl": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "locator": "Exclave 脚本、场景和执行依赖段"
+            }
+          ],
+          "boundary": "属于作者的硬件项目经验；学习机分工是迁移练习，实际适用性和收益需要试产批次验证。",
+          "sources": [
+            {
+              "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+              "publisherGroup": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "name": "Raspberry Pi 官方杂志 · Bunnie Huang",
+              "publishedAt": "2019-03-12",
+              "role": "official",
+              "textHash": "2f229352bf0f71b1dd3805b42f3020ba88b76ec20f9b9d11504d2592d4efac75",
+              "readAt": "2026-11-26T00:40:54.210712+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-11-30T10:38:32.526762+00:00",
+          "state": "body",
+          "note": "核对首件逐项物料核验。"
+        },
+        {
+          "itemId": "m26-fixture",
+          "url": "https://magazine.raspberrypi.com/articles/easier-hardware-testing-in-production",
+          "checkedAt": "2026-11-30T10:38:36.553506+00:00",
+          "state": "body",
+          "note": "核对工装脚本间的执行依赖与必测项。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-2",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "对照锁动作与门传感器动作，确认两类日志可分别开关。缺失开门记录时还需排查日志配置，实际人员通行仍未知。",
+      "gaps": [
+        "DOOR 文档已明确特定非联网门锁的同步条件；实际撤权时延、与其他平台的互操作仍待实测。",
+        "没有可比故障率、用户样本和售后改善数据。",
+        "未查得同一条件下不同品牌对离线限时授权的完整实测。",
+        "Nuki 文档区分锁动作与门传感器事件；当前未获同门同次开合的跨设备实测。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e29-nukijson",
+          "title": "门锁记录了“解锁”，能据此判断门真的打开过吗？",
+          "facts": [
+            {
+              "claim": "Nuki 明确按设备代际区分可保留的动作条数。",
+              "sourceUrl": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "locator": "官方帮助文章 · Door Sensor 及代际说明"
+            }
+          ],
+          "boundary": "仅为 Nuki 所列设备的记录语义；未实测撤权时延、跨品牌表现或现场故障率。",
+          "sources": [
+            {
+              "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+              "publisherGroup": "Nuki 官方帮助中心",
+              "name": "Nuki 官方帮助中心",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d4c02171eebd188563cf96e383f6cb89548b0895858f2d9fe64dab30ce7129a2",
+              "readAt": "2026-11-29T10:43:06.117241+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-nukijson",
+          "url": "https://help.nuki.io/api/v2/help_center/en-001/articles/4407520508049.json",
+          "checkedAt": "2026-11-30T10:38:27.867769+00:00",
+          "state": "body",
+          "note": "核对门传感器和锁体的日志开关可分别设置。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-5",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复核电池套件资格核验时使用的完整序列号，生产年份或前缀只能作初筛。分阶段的实际核验和恢复台数尚缺。",
+      "gaps": [
+        "已核美澳两份不同范围的资料；其他市场、具体产品判定和实际包装抽检结果仍待查。",
+        "现场故障与部署成效没有可比当前结果；本次仅核验制造指标的定义和追溯线索。",
+        "Yoto 已说明安装后登记及核验流程，仍缺符合条件、已寄、已报装、核验通过及恢复使用的分阶段实绩。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e29-yoto-browser",
+          "title": "儿童音频播放器召回：寄出新电池以后，厂商用什么确认用户报装？",
+          "facts": [
+            {
+              "claim": "Yoto 说明电池登记用于核验与跟踪。",
+              "sourceUrl": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "locator": "Ordering the Battery Replacement Kit · registration"
+            }
+          ],
+          "boundary": "针对 Yoto Mini 2021–2023 版的厂商流程。未获逐台登记、核验及实际恢复使用数据。",
+          "sources": [
+            {
+              "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+              "publisherGroup": "Yoto",
+              "name": "Yoto",
+              "publishedAt": "2026-09-04",
+              "role": "official",
+              "textHash": "5ef4e9db33b94dc36b274b092b3157fedd1ba75c21a78ddbdaf74683c61b3747",
+              "readAt": "2026-11-29T10:42:18.702583+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-yoto-browser",
+          "url": "https://support.yotoplay.com/en_gb/yoto-mini-battery-replacement-kit-S1syKto7ze",
+          "checkedAt": "2026-11-30T10:39:16.852049+00:00",
+          "state": "body",
+          "note": "复读 Yoto 召回正文：通过完整序列号核查资格，年份和前缀有例外。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-8",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "再次核对保外诊断、用户付费授权与逾期关单的职责，公开条款仍不足以判断内部折扣权限及最终交还时点。",
+      "gaps": [
+        "本轮未取得供应商逐笔到账样本及新一轮评估结果。",
+        "原始签核授权、量产结果及其他字段仍需独立资料。",
+        "具体单品的实际订单、售价与成本归集待验证。",
+        "作业帮该岗位的返修批准权及设备恢复记录未知。",
+        "下一份可验证材料是测试授权、阶段验收，还是正式载客许可？"
+      ],
+      "reviewedFields": [
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m30-repair",
+          "title": "保外寄修谁能决定动手维修？从服务中心报价追到用户授权",
+          "facts": [
+            {
+              "claim": "华为条款披露保外报价未被接受时的处理动作。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "locator": "寄修条款 · 保外维修"
+            },
+            {
+              "claim": "在线支付说明写明报价后支付期限为 24 小时。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "locator": "支付时限问答"
+            }
+          ],
+          "boundary": "寄修公开条款说明用户与服务中心的接口。内部折扣权限、退款审批额度和实际回寄耗时未知。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "26c6f6f91e384a0d6d0143f3b2e2f771d204e28a39e0984843fc93effa3593aa",
+              "readAt": "2026-11-30T00:43:21.110363+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "64c4f4330e59050cfb992ae5e33dcd2bf2098dbcc57fd52b816192443eccb19e",
+              "readAt": "2026-11-30T00:43:20.846145+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m30-repair",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+          "checkedAt": "2026-11-30T10:38:27.296968+00:00",
+          "state": "body",
+          "note": "服务中心检测报价与用户同意分开。"
+        },
+        {
+          "itemId": "m30-repair",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+          "checkedAt": "2026-11-30T10:38:28.093494+00:00",
+          "state": "body",
+          "note": "复核线上支付时限及超时处理。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-4",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复查 MMU2S 自动续卷的槽位条件与多材料使用限制，缺少相同材料、相同任务的净恢复时间与废料实测。",
+      "gaps": [
+        "创想三维海外商城确认退货后的寄回期限仍有 7/14 天两种表述，针对具体订单须核实。",
+        "跨企业同任务的首次成功率、准备和恢复时间及维护成本仍缺实测。",
+        "已核 MMU2S 顺序续卷和误识别造成串料的条件；同一材料组合的良品、废料和恢复净时间仍待跨方案实测。",
+        "尚缺现场不同表面与拼接长度下的独立实测。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m29-prusa",
+          "title": "多料打印自动续卷，什么条件下反而会用错材料？",
+          "facts": [
+            {
+              "claim": "厂商对多材料任务给出了关闭自动续卷的建议。",
+              "sourceUrl": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "locator": "SpoolJoin · multi-material example"
+            }
+          ],
+          "boundary": "限定 Prusa MMU2S 和该文所述配置。未取得跨机型实测或合格件净时间、节材量的对照。",
+          "sources": [
+            {
+              "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+              "publisherGroup": "Prusa Research",
+              "name": "Prusa Research",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "514126b739603d0917f69f5e0ea7808a1460d9db34e92b3371f6fe6ee906f820",
+              "readAt": "2026-11-29T00:38:10.503983+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-prusa",
+          "url": "https://help.prusa3d.com/article/spooljoin-mmu2s_134252",
+          "checkedAt": "2026-11-30T10:38:29.813050+00:00",
+          "state": "body",
+          "note": "手册提示续卷使用连续料槽，并提示多材料任务的误报风险。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-6",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "核实备妥通知与凭证核验的口径。未取得门店逐单取货、取消及退款记录，不能据此计算履约率。",
+      "gaps": [
+        "已复核两个公司披露的渠道层级及贡献毛益的通常计算方式。读书郎单店合同的费率、退货分摊和各经销商终端动销台账本轮未取得，无法核算单店贡献。",
+        "本案缺逐台维修完工与交还回执。",
+        "预约成功的顾客是否实际完成试用，有没有排班与设备不可用导致的取消？"
+      ],
+      "reviewedFields": [
+        "flow",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m30-pick-web",
+          "title": "线上订单何时能算门店交付？沿一笔教育优惠自提单核对三份记录",
+          "facts": [
+            {
+              "claim": "购买帮助说明取货时门店核对订单号及有效身份证件。",
+              "sourceUrl": "https://www.apple.com.cn/shop/help/shipping_delivery",
+              "locator": "零售店取货和教育优惠说明"
+            }
+          ],
+          "boundary": "仅为 Apple 中国大陆公开规则，本轮未取得单店签收、退款、超时量或内部系统字段。",
+          "sources": [
+            {
+              "url": "https://www.apple.com.cn/shop/help/shipping_delivery",
+              "publisherGroup": "Apple 中国大陆",
+              "name": "Apple 中国大陆",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "dfd2da51ced89147eef599b09159026cf1384adcd6694d2cd9affaf08e80a8c2",
+              "readAt": "2026-11-30T00:43:54.483889+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m30-pick-web",
+          "url": "https://www.apple.com.cn/shop/help/shipping_delivery",
+          "checkedAt": "2026-11-30T10:39:12.932187+00:00",
+          "state": "body",
+          "note": "复核门店备妥通知和凭证取货的两个节点。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-0",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复读 Apple 亲子设置及华为上课禁用说明，保留各自机型与地区条件，遇到断网后通知迟到的问题仍需设备实测。",
+      "gaps": [
+        "FAQ 未解释设备离线时是否缓存或重发设置。",
+        "已查 Apple 亲子设置的课堂退出、通知与恢复流程；Meta、Samsung 对应资料和各厂商离线恢复实测待补。",
+        "真实任务成功率、佩戴负担及续航缺跨企业实测；雷鸟数据地点、期限和删除传播仍未知。",
+        "雷鸟最低手机系统与权限细节仍有占位；文件导入内容保真未做实机测试。",
+        "缺少在国内学习设备或同一眼镜多个版本上的对照实测。",
+        "需用具体型号的维修及服务记录验证现实使用情况。",
+        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m30-kids-web",
+          "title": "课堂模式临时退出后，儿童手表怎样恢复限制、家长看到什么？",
+          "facts": [
+            {
+              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
+              "sourceUrl": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "locator": "课堂时间首段及开始之前"
+            }
+          ],
+          "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
+          "sources": [
+            {
+              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "publisherGroup": "Apple",
+              "name": "Apple",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587",
+              "readAt": "2026-11-30T00:44:48.533970+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        },
+        {
+          "itemId": "m28-hwatch",
+          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
+          "facts": [
+            {
+              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "locator": "设置说明，机型差异及禁用期间行为段"
+            },
+            {
+              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "locator": "SOS 启动及停止条件"
+            }
+          ],
+          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
+              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
+              "readAt": "2026-11-28T00:45:12.460479+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m30-kids-web",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-11-30T10:38:32.296735+00:00",
+          "state": "body",
+          "note": "核对暂时退出、通知与恢复限制的具体动作。"
+        },
+        {
+          "itemId": "m28-hwatch",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2026-11-30T10:38:30.486305+00:00",
+          "state": "body",
+          "note": "复核华为列出的特定机型适用范围及上课禁用功能。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-3",
+      "reviewedAt": "2026-11-30T10:43:36.647592+00:00",
+      "status": "partial",
+      "assessment": "复查厂商模型卡中首次 token 和后续生成的测量边界；可复查的同机型对比已收入研发与系统，终端识别质量和完整交互表现仍待实测。",
+      "gaps": [
+        "已核 MLPerf Tiny 的单次推理质量和能耗边界；跨竞品、同任务整机功耗和时延仍缺实测。",
+        "已核瑞芯微软件栈，以及高通特定英文模型与参考设备的组件计时；其他 Qualcomm 和 NVIDIA 组合、量产学习机整机结果仍待独立验证。",
+        "模型压缩方法、BSP细节、维护成本及同任务整机测量仍缺完整依据。",
+        "量产学习机仍缺同一批儿童在不同任务下的识别与教师评分实测。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e28-hf",
+          "title": "“2 毫秒”从哪一步算起？拆开端侧听写的两段耗时",
+          "facts": [
+            {
+              "claim": "高通在该卡的示例任务中列出编码器的估算推理时间。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "Profile Job summary of WhisperEncoder / WhisperDecoder"
+            },
+            {
+              "claim": "同份示例的解码器估算时间是 2.06 毫秒。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "WhisperDecoder"
+            },
+            {
+              "claim": "该模型卡列了平均解码长度假设。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "模型说明"
+            }
+          ],
+          "boundary": "固定版本的英文模型卡及参考设备示例。未在国内学习机上实测，儿童普通话识别正确率、散热和功耗仍待验证。",
+          "sources": [
+            {
+              "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "publisherGroup": "高通 Qualcomm AI Hub",
+              "name": "高通 Qualcomm AI Hub",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e465a8252c4d27dbdd2eb243089d205e51abd8754e462f429ce4102d48659600",
+              "readAt": "2026-11-28T10:43:18.144579+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e28-hf",
+          "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+          "checkedAt": "2026-11-30T10:38:26.639926+00:00",
+          "state": "body",
+          "note": "核对编码器、解码器与逐 token 生成的时延说明以及设备、计算单元和精度条件。"
         }
       ]
     }
