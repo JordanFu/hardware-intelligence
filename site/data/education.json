@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -182,7 +182,7 @@
         }
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -245,7 +245,7 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
@@ -304,7 +304,7 @@
         }
       ],
       "updatedAt": "2026-11-19T00:51:40.404223+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "小天才"
@@ -366,7 +366,7 @@
         }
       ],
       "updatedAt": "2026-11-15T00:44:23.933338+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "华为",
@@ -431,7 +431,7 @@
         }
       ],
       "updatedAt": "2026-11-22T00:50:54.415164+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "Amazon"
@@ -503,7 +503,7 @@
         }
       ],
       "updatedAt": "2026-11-25T00:48:03.720012+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "Amazon"
@@ -560,7 +560,7 @@
         }
       ],
       "updatedAt": "2026-11-09T02:07:26.706398+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "LeapFrog"
@@ -622,7 +622,7 @@
         }
       ],
       "updatedAt": "2026-11-21T00:46:30.147094+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -795,7 +795,7 @@
         }
       ],
       "updatedAt": "2026-11-24T00:50:43.175847+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -848,7 +848,7 @@
         }
       ],
       "updatedAt": "2026-11-20T00:43:29.502492+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -929,7 +929,7 @@
         }
       ],
       "updatedAt": "2026-11-28T00:50:59.795690+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -1067,7 +1067,7 @@
         }
       ],
       "updatedAt": "2026-11-26T00:44:39.690905+00:00",
-      "reviewedAt": "2026-11-29T00:43:13.670269+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -1119,6 +1119,57 @@
       ],
       "updatedAt": "2026-11-27T00:53:06.203863+00:00",
       "reviewedAt": "2026-11-28T00:50:59.795690+00:00",
+      "lastReviewStatus": "reviewed"
+    },
+    {
+      "id": "apple-family-schooltime",
+      "company": "Apple",
+      "tier": "海外参照",
+      "categoryIds": [
+        "watch"
+      ],
+      "aliases": [
+        "Apple Watch 亲子设置"
+      ],
+      "brief": {
+        "lead": "Apple 的亲子设置指南说明，家长可在管理手表的 iPhone 上设定时间，子女可以暂时退出以查信息或呼叫紧急服务；家长收到退出通知，子女放低手腕后恢复课堂时间。",
+        "points": [
+          "产品团队验证这一流程时，要分别检查儿童端退出、家长端通知，以及表端恢复限制。逐一观察比只看“设置已保存”更接近真实使用。",
+          "指南列出兼容的蜂窝版手表和初始设置条件，亲子设置的国家、地区及运营商可用性也需确认。"
+        ]
+      },
+      "dimensions": {
+        "product": "支持的亲子设置手表可按日期和时间进入课堂模式，孩子可暂时退出。",
+        "content": "此模式约束通知和应用使用；指南没有提供学习内容或课程效果数据。",
+        "channel": "核对当地亲子设置和运营商支持，以及家庭管理端的 iPhone 条件。",
+        "delivery": "验证排程时分别观察手表退出、监护人收到通知和放低手腕后重新生效。",
+        "organization": "研究问题：客服接到“课堂限制失效”时，能否区分短暂退出、排程错误和通知延迟？"
+      },
+      "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
+      "gaps": [
+        "断网后是否补发通知、实际到达延迟及客服内部权限仍待核。"
+      ],
+      "sources": [
+        {
+          "id": "apple-child-guide",
+          "title": "在子女的 Apple Watch 上开始使用“课堂时间”",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "role": "official",
+          "publishedAt": null,
+          "readAt": "2026-11-30T00:44:48.533970+00:00",
+          "coverage": "excerpt",
+          "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587"
+        }
+      ],
+      "facts": [
+        {
+          "sourceId": "apple-child-guide",
+          "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
+          "locator": "课堂时间概述与适用条件"
+        }
+      ],
+      "updatedAt": "2026-11-30T00:46:55.947968+00:00",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
       "lastReviewStatus": "reviewed"
     }
   ],
@@ -4226,6 +4277,432 @@
           "note": "听记可从语音转写生成总结，个人与组织权益依购买时说明确定。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-11-30T00:46:55.947968+00:00",
+      "summary": "新增 Apple 儿童手表课堂时间海外参照，复核三家国内竞品岗位及现有五品类资料。",
+      "checks": [
+        {
+          "company": "猿辅导（小猿）",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "name": "2026届春招-供应链运营管培生",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:44.514193+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "recruitment",
+          "note": "同一岗位的职责正文与上次一致。正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "name": "2026届春招-硬件研发工程师",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:44.489161+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "recruitment",
+          "note": "同一岗位的职责正文与上次一致。原文明确小猿产品及学习机、学练机业务，未划分具体型号"
+        },
+        {
+          "company": "作业帮",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "name": "客服专员（D111566）",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:44.685029+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "recruitment",
+          "note": "同一岗位的职责正文与上次一致。明确学习机及学习笔售后工作；学习笔未明确为词典笔。"
+        },
+        {
+          "company": "作业帮",
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.107882+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "作业帮",
+          "name": "客服专员（D111566）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:36.404712+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "作业帮",
+          "name": "客服专员（D111566）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:44.685029+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "科大讯飞",
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.584251+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.918253+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "小天才",
+          "name": "小天才 · 常见问题",
+          "url": "https://www.okii.com/html/pc/service/service_question.html",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.176972+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "华为",
+          "name": "华为 · 平板教育空间使用指南",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:36.139408+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "Amazon",
+          "name": "Amazon · Kids Tablets介绍",
+          "url": "https://www.aboutamazon.com/news/devices/new-amazon-kids-tablets",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.840395+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "Amazon",
+          "name": "Amazon · Kindle Kids常见问题",
+          "url": "https://www.aboutamazon.com/news/devices/amazon-kindle-kids-setup-questions-answered",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:34.065256+00:00",
+          "categoryIds": [
+            "reader"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "Amazon",
+          "name": "Amazon 美国设备帮助 · 安全更新承诺",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GF3LDHSB5YM9BYF7?theme=light",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.529060+00:00",
+          "categoryIds": [
+            "reader"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "LeapFrog",
+          "name": "LeapFrog · Tablet family",
+          "url": "https://www.leapfrog.com/en-us/products/tablet-family?bmLocale=en_US",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.438863+00:00",
+          "categoryIds": [
+            "tablet"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "科大讯飞",
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.635631+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "钉钉",
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:33.221788+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "钉钉",
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "state": "index",
+          "checkedAt": "2026-11-30T00:43:54.094251+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "钉钉",
+          "name": "钉钉基本功能隐私权政策",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "state": "index",
+          "checkedAt": "2026-11-30T00:40:33.556548+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "钉钉",
+          "name": "AI 听记服务使用规则",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "state": "index",
+          "checkedAt": "2026-11-30T00:40:33.561367+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "文石 BOOX",
+          "name": "文石帮助 · 阅读数据同步和备份",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.261019+00:00",
+          "categoryIds": [
+            "reader"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "文石 BOOX",
+          "name": "文石帮助 · 手写笔记同步",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.304071+00:00",
+          "categoryIds": [
+            "reader"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "掌阅",
+          "name": "IT之家整理掌阅 SmartOS 2.4 更新说明",
+          "url": "https://m.ithome.com/html/811360.htm",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:33.844630+00:00",
+          "categoryIds": [
+            "reader"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "华为",
+          "name": "华为儿童手表上课禁用异常排查",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00734120/",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.291092+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "华为",
+          "name": "华为儿童手表设置上课禁用",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:35.664585+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "华为",
+          "name": "华为儿童手表使用 SOS 功能",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:45.886737+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "华为",
+          "name": "华为儿童手表使用 SOS 功能",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+          "state": "excerpt",
+          "checkedAt": "2026-11-30T00:43:55.957144+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "网易有道",
+          "name": "有道（公司财报）",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202611190400PR_NEWS_USPRX____CN02238-1",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:39.062175+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "网易有道",
+          "name": "网易三季度投资者演示 · 有道业务页",
+          "url": "https://ir.netease.com/static-files/4ce9997f-f8b2-4df7-a71e-a754261a5fb4",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:35.740654+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "网易有道",
+          "name": "网易三季度投资者演示 · 有道业务页",
+          "url": "https://ir.netease.com/static-files/4ce9997f-f8b2-4df7-a71e-a754261a5fb4",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:43:55.003527+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "网易有道",
+          "name": "有道 2025 年报 · 附注 2(n)(ii)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:35.798715+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "网易有道",
+          "name": "有道 2025 年报 · 附注 2(n)(ii)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm",
+          "state": "excerpt",
+          "checkedAt": "2026-11-30T00:43:53.743026+00:00",
+          "categoryIds": [
+            "pen"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "华为",
+          "name": "华为儿童手表 5 活力版 · 产品页与脚注",
+          "url": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
+          "state": "body",
+          "checkedAt": "2026-11-30T00:40:37.498287+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "本次实际读取内容覆盖既有事实及适用条件。"
+        },
+        {
+          "company": "Plaud",
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:40:36.139579+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前直接访问未读到可用正文。"
+        },
+        {
+          "company": "Plaud",
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "state": "error",
+          "checkedAt": "2026-11-30T00:43:54.162816+00:00",
+          "categoryIds": [
+            "recorder"
+          ],
+          "purpose": "practice",
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。"
+        },
+        {
+          "company": "Apple",
+          "name": "Apple 亲子设置指南",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "state": "excerpt",
+          "checkedAt": "2026-11-30T00:44:48.533970+00:00",
+          "categoryIds": [
+            "watch"
+          ],
+          "purpose": "practice",
+          "note": "核实排程、临时退出、家长通知、放低手腕后恢复及机型条件。"
+        }
+      ]
     }
   ],
   "history": [
@@ -7270,6 +7747,172 @@
         "boundary": {
           "before": "仅为官方市场披露的功能和技能说明；未执行录音或工作流、未验证兼容性与成效，不能当作默认自动执行能力。",
           "after": "适用于所引 A1、听记规则及特定技能说明。在线会议开启提醒只按对应会议场景解释，线下提醒、端到端离线能力和实际工作成效尚待实测。"
+        }
+      }
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "okii-watch",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "amazon-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "kindle-reader",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "leapfrog-tablet",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-pen",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "boox-reading-workflow",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "ireader-smartos",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-watch-classmode",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-kids-5-lite",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按现有来源核查已入档事实，正文仍支持既有表述。",
+      "changes": {}
+    },
+    {
+      "profileId": "apple-family-schooltime",
+      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "status": "reviewed",
+      "assessment": "按官方指南建立课堂模式的海外比较样本。",
+      "changes": {
+        "brief": {
+          "before": {
+            "lead": "等待本轮已核对正文建立公开资料档案，未核验的信息不填充。",
+            "points": [
+              "等待可核对的原始资料。",
+              "未知项保留，不猜测参数和结果。"
+            ]
+          },
+          "after": {
+            "lead": "Apple 的亲子设置指南说明，家长可在管理手表的 iPhone 上设定时间，子女可以暂时退出以查信息或呼叫紧急服务；家长收到退出通知，子女放低手腕后恢复课堂时间。",
+            "points": [
+              "产品团队验证这一流程时，要分别检查儿童端退出、家长端通知，以及表端恢复限制。逐一观察比只看“设置已保存”更接近真实使用。",
+              "指南列出兼容的蜂窝版手表和初始设置条件，亲子设置的国家、地区及运营商可用性也需确认。"
+            ]
+          }
+        },
+        "dimensions": {
+          "before": {
+            "organization": "待核验",
+            "product": "待核验",
+            "content": "待核验",
+            "delivery": "待核验",
+            "channel": "待核验"
+          },
+          "after": {
+            "product": "支持的亲子设置手表可按日期和时间进入课堂模式，孩子可暂时退出。",
+            "content": "此模式约束通知和应用使用；指南没有提供学习内容或课程效果数据。",
+            "channel": "核对当地亲子设置和运营商支持，以及家庭管理端的 iPhone 条件。",
+            "delivery": "验证排程时分别观察手表退出、监护人收到通知和放低手腕后重新生效。",
+            "organization": "研究问题：客服接到“课堂限制失效”时，能否区分短暂退出、排程错误和通知延迟？"
+          }
+        },
+        "boundary": {
+          "before": "待核验",
+          "after": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。"
+        },
+        "gaps": {
+          "before": [],
+          "after": [
+            "断网后是否补发通知、实际到达延迟及客服内部权限仍待核。"
+          ]
+        },
+        "sources": {
+          "before": [],
+          "after": [
+            {
+              "id": "apple-child-guide",
+              "title": "在子女的 Apple Watch 上开始使用“课堂时间”",
+              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+              "role": "official",
+              "publishedAt": null,
+              "readAt": "2026-11-30T00:44:48.533970+00:00",
+              "coverage": "excerpt",
+              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587"
+            }
+          ]
+        },
+        "facts": {
+          "before": [],
+          "after": [
+            {
+              "sourceId": "apple-child-guide",
+              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
+              "locator": "课堂时间概述与适用条件"
+            }
+          ]
         }
       }
     }
