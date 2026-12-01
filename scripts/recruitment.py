@@ -71,6 +71,8 @@ def merge(previous,batch,clock=None):
         public.update(id=jid,firstSeen=old['firstSeen'] if old else clock,lastSeen=clock,sourceHash=bodyhash)
         changed=[f for f in FIELDS if old and old.get(f)!=public.get(f)]
         kind='首次收录基线' if not old else ('职责或要求变化' if changed else '持续可见')
+        if changed and set(changed) <= {'title', 'location'}:
+            kind='岗位名称或地点变化'
         if obs['access']=='明确关闭':
             if not obs.get('closureEvidence'):raise ValueError('Explicit closure needs evidence')
             if normalize(obs['closureEvidence']) not in normalize(read['text']):raise ValueError('Closure not in source')

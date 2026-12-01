@@ -81,6 +81,13 @@ class RecruitmentTests(unittest.TestCase):
   self.obs=dict(company='DJI 大疆',postingId='1',title='测试工程师',family='质量测试',location='深圳',boundary='仅反映岗位描述，不推断招聘人数。',decisionQuestion='如何明确测试与研发的责任边界？',responsibilities=['质量测试'],interfaces=['研发团队'],requirements=['测试能力'],stages=['质量与合规'],readId='a',anchors=['负责设备质量测试'],url='https://www.dji.com/job/1',access='正文可见',postedAt=None)
   self.scan=dict(company='DJI 大疆',complete=False,state='partial',note='部分扫描')
  def tearDown(self):self.patch.stop();self.tmp.cleanup()
+ def test_changed_title_and_location_preserve_responsibilities(self):
+  first=r.merge({},dict(observations=[self.obs],scans=[self.scan]))
+  revised=dict(self.obs,title='区域测试工程师',location='广州')
+  second=r.merge(first,dict(observations=[revised],scans=[self.scan]))
+  self.assertEqual(second['changes'][-1]['kind'],'岗位名称或地点变化')
+  self.assertEqual(set(second['changes'][-1]['fields']),{'title','location'})
+  self.assertEqual(len(second['jobs'][0]['versions']),2)
  def test_baseline_changes_and_failure_retention(self):
   first=r.merge({},dict(observations=[self.obs],scans=[self.scan]));self.assertEqual(first['jobs'][0]['change'],'首次收录基线')
   second=r.merge(first,dict(observations=[self.obs],scans=[self.scan]));self.assertEqual(len(second['jobs'][0]['versions']),1)
