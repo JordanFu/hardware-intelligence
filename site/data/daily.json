@@ -1,6 +1,88 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-02",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T10:42:27.558525+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d02-tf",
+        "d02-dram",
+        "d02-mi"
+      ],
+      "developmentKeys": [
+        [
+          "d02-tf",
+          "initial"
+        ],
+        [
+          "d02-dram",
+          "initial"
+        ],
+        [
+          "d02-mi",
+          "initial"
+        ]
+      ],
+      "reviewedCount": 4,
+      "failedSources": [
+        "直接读取失败，本轮采用集邦原始研究，并保留统计范围。",
+        "未能读取该岗位正文，保留原始职责和日期。",
+        "当前直接访问未读到可用正文。",
+        "本次抓取失败：curl: (56) The requested URL returned error: 403\n",
+        "本次抓取失败：curl: (28) Failed to connect to www.ithome.com port 443 after 12010 ms: Timeout was reached\n"
+      ],
+      "coverage": "审读两份存储器原始研究、小米双臂任务评测及近期芯片与端侧设备报道；查核 DRAM 民事诉讼公开记录、华为平板寄修责任和三家核心竞品岗位。",
+      "knownGaps": [
+        "采购侧缺学习机 LPDDR 和闪存具体料号的成交价与配额；诉讼的公开索引仍需新的法院文件佐证后续进展。",
+        "平板无法开机时，哪些学习笔记已同步、由谁帮助家长验证恢复，缺产品级实测。",
+        "三家竞品部分岗位仅为共享能力，作业帮采购检索与已关闭职位不足以确认完整供应链团队或编制。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "AMD",
+            "Nothing",
+            "TrendForce 集邦咨询",
+            "小米机器人团队",
+            "英伟达",
+            "路透社"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小天才",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 46
+      }
+    },
+    {
       "id": "daily-2026-12-01",
       "date": "2026-12-01",
       "generatedAt": "2026-12-01T00:51:25.927630+00:00",
