@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T10:42:27.713734+00:00",
+  "checkedAt": "2026-12-03T01:27:10.113883+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -758,8 +758,8 @@
       "scopeNote": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
       "id": "job-dee6ed39b271d521",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "787510c10b00a5b8447bc3e0922b53eac07660e371582b585e806c720f35d47d",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "f95dcb635a7937bcd5c878857f949f172e17d55449c73c95cadf8e671caa190e",
       "change": "持续可见",
       "versions": [
         {
@@ -824,8 +824,8 @@
       ],
       "id": "job-f3f120078f21d7a5",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "7056e7e13deeab712e8b292e4078f3fcbf5495fa5db91f17b634a6486c4efcc4",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "f2c9c0e600c256dff712d44db80470277345457fe3a8c39785829548c1ec2850",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -1157,8 +1157,8 @@
       "scopeNote": "消费电子失效分析岗位，未限定学习机",
       "id": "job-797f93614cde9bde",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-01T00:51:26.078379+00:00",
-      "sourceHash": "973ba91f5c59cf5a71e401794c8109638c181179cc6cb862ebdbc62921595210",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "e367857bfc7b181fd665537a96af5c9ec85c08605b3eea26e9d094639bc75bdb",
       "change": "持续可见",
       "versions": [
         {
@@ -1284,8 +1284,8 @@
       "scopeNote": "消费者业务渠道，未指明学习机产品线",
       "id": "job-c1045357d5154cb3",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "a8177cd42a5383676c96832bf3bd112d12f7751cd46385c0dd25f331c54941a8",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "3815c59cfbe4945a2b8f22e6936f3d0feba47dfb25445f1b7845354b7d920229",
       "change": "持续可见",
       "versions": [
         {
@@ -1347,7 +1347,7 @@
       "scopeNote": "小学AIGC教育产品，正文未限定设备或学习机团队",
       "id": "job-03f79073b0d9a735",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
       "sourceHash": "75ac301ab76fbf2cd5c655310538b6d445fe538652807468febf4adbb940b559",
       "change": "持续可见",
       "versions": [
@@ -1411,8 +1411,8 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "2ad7873a673cdd159ae212051ffc79d8d2be02fad1b1467b243dcfa096efed52",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
       "change": "持续可见",
       "versions": [
         {
@@ -1478,7 +1478,7 @@
       ],
       "id": "job-6c6331e12e6b4c66",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
       "sourceHash": "2c8e92aeec8845f458bdc658e6f76ca865dda8ad852ef8c28ee8de426eea753f",
       "change": "持续可见",
       "versions": [
@@ -1548,7 +1548,7 @@
       ],
       "id": "job-547c6c04c9807a51",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
       "sourceHash": "982ecc6cff1cfeb8d1a745669098f97d72ce74b99df011b75c55a1b7aeae3821",
       "change": "持续可见",
       "versions": [
@@ -1613,7 +1613,7 @@
       "scopeNote": "海豚AI一对一教学服务，未提学习硬件销售",
       "id": "job-1aaf56ee506f9b32",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
       "sourceHash": "8aefda4323896674aa510d202168aad57e7cba4cd5e58eb1688b62e1ff678656",
       "change": "持续可见",
       "versions": [
@@ -1677,8 +1677,8 @@
       "scopeNote": "题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
       "id": "job-412d1d016a91f620",
       "firstSeen": "2026-11-12T00:50:37.226067+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "a87b5cf3afb16b43516d5eae606f0582bc2ae6e813580a1568c9865b0ebf4f5e",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "8495d255372280908f27970460f315d01e44bc59a3db752e24762b76631451be",
       "change": "持续可见",
       "versions": [
         {
@@ -1936,8 +1936,8 @@
       "scopeNote": "职责覆盖分校教学、招生、续报和教研；未披露学习设备内容责任。",
       "id": "job-f3cc7217d46c8fd9",
       "firstSeen": "2026-11-26T00:44:39.598140+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "0b06e4af227273af0c636f20b932091b2ad4f4d49ac3c1abf3baac831500a8c8",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "acd0bb392e5e2f85588f3b865ee743360b0f95d36ea9f5731c019a024144f986",
       "change": "持续可见",
       "versions": [
         {
@@ -2002,8 +2002,8 @@
       ],
       "id": "job-f3c42a5a14f88b6b",
       "firstSeen": "2026-11-26T10:50:29.565981+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "a6c12dd37221f9b7b7a62acb27d41e8acc0b2d55cfc34f9622322c44a0adeed9",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "f2c9c0e600c256dff712d44db80470277345457fe3a8c39785829548c1ec2850",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -2095,8 +2095,8 @@
       "scopeNote": "班课讲授与学员反馈迭代，正文未标学习硬件产品。",
       "id": "job-9fc5a68625390241",
       "firstSeen": "2026-11-28T00:50:59.694577+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "5bc989e9b61183e97038cc898cde272e2db128b970d99efd9ea3389e3e7ee998",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "943e81d66f9d7dfe4f74b306999d0fec70849b9f573e7a7c71a42e522716928f",
       "change": "持续可见",
       "versions": [
         {
@@ -2185,8 +2185,8 @@
       "scopeNote": "品类出现在行业经验要求中。尚不知该岗位实际负责哪款学习机或是否跨品类；具体价格、人员编制及签核权未披露。",
       "id": "job-152463035c7c03dc",
       "firstSeen": "2026-12-01T00:51:26.078379+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "9e8e04ba5986d39fe520f01ba9eaef48ed473a8b188c1b69c51d1d4b5518ef8f",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "802296c6630d453d23f49bc28284efe93962ca28a1c88d50eedb600de61a6a0c",
       "change": "持续可见",
       "versions": [
         {
@@ -2247,8 +2247,8 @@
       "scopeNote": "说明初中英语教研工作，没有证据说明交付内容用于学习机、硬件固件或指定课程产品。",
       "id": "job-3d9962e704303877",
       "firstSeen": "2026-12-01T00:51:26.078379+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "bf6b78a074437dcce08206c8691169559decda73bb00f6d3d825524abbc25f2c",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "f2e45365175f297112f0bb9794c8de5687a5e6325ca7f7919365da3efb78c1dc",
       "change": "持续可见",
       "versions": [
         {
@@ -2273,6 +2273,133 @@
           ],
           "businessScope": "教育业务参考",
           "scopeNote": "说明初中英语教研工作，没有证据说明交付内容用于学习机、硬件固件或指定课程产品。",
+          "educationCategories": null
+        }
+      ]
+    },
+    {
+      "company": "作业帮",
+      "postingId": "52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+      "title": "电商运营（D111648）",
+      "family": "渠道",
+      "location": "河南·郑州市",
+      "stages": [
+        "渠道与销售",
+        "供应链与采购",
+        "经营与组织"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+      "postedAt": "2026-12-01",
+      "access": "正文可见",
+      "responsibilities": [
+        "天猫方向独立经营指定图书店铺，拆解销售、利润、流量和退款目标。",
+        "京东自营方向对接采销、商品建档与促销，按预测建议备货并跟踪入仓及分仓可售。"
+      ],
+      "interfaces": [
+        "天猫侧协调商品、库存和推广；京东侧对接平台采销、采购与仓配。"
+      ],
+      "requirements": [
+        "天猫方向要求淘系独立运营经验以及单品和活动利润测算能力；需按业务方向核对细项。"
+      ],
+      "decisionQuestion": "货物已经收仓但尚未可售时，运营向谁拿到异常原因？",
+      "boundary": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
+      "locator": "岗位职责及任职要求",
+      "coverage": "body",
+      "educationResearch": true,
+      "businessScope": "相邻业务参考",
+      "scopeNote": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
+      "id": "job-4612c779c243b94d",
+      "firstSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "7ad1bf1f6eb521dc69af5614c0aeb25de21d3acdd9b6f9935d3291e1cd389ba6",
+      "change": "首次收录基线",
+      "versions": [
+        {
+          "observedAt": "2026-12-03T01:27:10.113883+00:00",
+          "sourceHash": "7ad1bf1f6eb521dc69af5614c0aeb25de21d3acdd9b6f9935d3291e1cd389ba6",
+          "access": "正文可见",
+          "title": "电商运营（D111648）",
+          "family": "渠道",
+          "location": "河南·郑州市",
+          "responsibilities": [
+            "天猫方向独立经营指定图书店铺，拆解销售、利润、流量和退款目标。",
+            "京东自营方向对接采销、商品建档与促销，按预测建议备货并跟踪入仓及分仓可售。"
+          ],
+          "interfaces": [
+            "天猫侧协调商品、库存和推广；京东侧对接平台采销、采购与仓配。"
+          ],
+          "requirements": [
+            "天猫方向要求淘系独立运营经验以及单品和活动利润测算能力；需按业务方向核对细项。"
+          ],
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "businessScope": "相邻业务参考",
+          "scopeNote": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
+          "educationCategories": null
+        }
+      ]
+    },
+    {
+      "company": "作业帮",
+      "postingId": "1685b14b-efca-434a-a37b-268aa8ef4aaa",
+      "title": "测试实习生（D111665）",
+      "family": "测试与质量",
+      "location": "北京市",
+      "stages": [
+        "研发与系统",
+        "质量与合规"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/1685b14b-efca-434a-a37b-268aa8ef4aaa",
+      "postedAt": "2026-12-02",
+      "access": "正文可见",
+      "responsibilities": [
+        "参与需求和技术评审，设计执行测试用例，跟踪发布验收。",
+        "基于现有框架维护自动化测试脚本并跟进测试问题。"
+      ],
+      "interfaces": [
+        "与需求、技术方案评审及项目发布验收环节协作。"
+      ],
+      "requirements": [
+        "计算机相关专业在读，熟悉至少一种列出的编程语言。"
+      ],
+      "decisionQuestion": "涉及软硬件联调时，测试人员承担哪部分验收，谁有放行权？",
+      "boundary": "公司相关产品的功能测试；具体教育业务线、硬件产品及最终放行权均未披露。",
+      "businessScope": "公司共享能力",
+      "scopeNote": "正文仅说明公司相关产品，未指定服务的软硬件产品。",
+      "locator": "岗位职责和任职要求",
+      "coverage": "body",
+      "id": "job-8dfb03d186972724",
+      "firstSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "sourceHash": "693d02c2832696bb53eb5bd006e7518c38bee60ee0bae4e1abfd789093661d85",
+      "change": "首次收录基线",
+      "versions": [
+        {
+          "observedAt": "2026-12-03T01:27:10.113883+00:00",
+          "sourceHash": "693d02c2832696bb53eb5bd006e7518c38bee60ee0bae4e1abfd789093661d85",
+          "access": "正文可见",
+          "title": "测试实习生（D111665）",
+          "family": "测试与质量",
+          "location": "北京市",
+          "responsibilities": [
+            "参与需求和技术评审，设计执行测试用例，跟踪发布验收。",
+            "基于现有框架维护自动化测试脚本并跟进测试问题。"
+          ],
+          "interfaces": [
+            "与需求、技术方案评审及项目发布验收环节协作。"
+          ],
+          "requirements": [
+            "计算机相关专业在读，熟悉至少一种列出的编程语言。"
+          ],
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "businessScope": "公司共享能力",
+          "scopeNote": "正文仅说明公司相关产品，未指定服务的软硬件产品。",
           "educationCategories": null
         }
       ]
@@ -2640,16 +2767,25 @@
       "fields": [],
       "before": {},
       "after": {}
+    },
+    {
+      "jobId": "job-4612c779c243b94d",
+      "observedAt": "2026-12-03T01:27:10.113883+00:00",
+      "kind": "首次收录基线",
+      "fields": [],
+      "before": {},
+      "after": {}
+    },
+    {
+      "jobId": "job-8dfb03d186972724",
+      "observedAt": "2026-12-03T01:27:10.113883+00:00",
+      "kind": "首次收录基线",
+      "fields": [],
+      "before": {},
+      "after": {}
     }
   ],
   "scans": [
-    {
-      "company": "DJI 大疆",
-      "state": "partial",
-      "complete": false,
-      "note": "官方页面的搜索索引取样；直连重定向失败。",
-      "checkedAt": "2026-11-05T10:39:16.176722+00:00"
-    },
     {
       "company": "安克创新",
       "state": "partial",
@@ -5565,6 +5701,173 @@
         }
       ],
       "checkedAt": "2026-12-02T10:42:27.713734+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "note": "同一岗位的职责正文与上次一致。小学AIGC教育产品，正文未限定设备或学习机团队",
+          "jobIds": [
+            "job-03f79073b0d9a735"
+          ]
+        },
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
+          "note": "同一岗位的职责正文与上次一致。海豚AI一对一教学服务，未提学习硬件销售",
+          "jobIds": [
+            "job-1aaf56ee506f9b32"
+          ]
+        },
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "同一岗位的职责正文与上次一致。基础研发部教育OCR能力，未说明专属学习机",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        },
+        {
+          "family": "供应链",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "note": "同一岗位的职责正文与上次一致。正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构",
+          "jobIds": [
+            "job-547c6c04c9807a51"
+          ]
+        },
+        {
+          "family": "硬件",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "note": "同一岗位的职责正文与上次一致。原文明确小猿产品及学习机、学练机业务，未划分具体型号",
+          "jobIds": [
+            "job-6c6331e12e6b4c66"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-03T01:27:10.113883+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "partial",
+      "complete": false,
+      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
+      "familyChecks": [
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/933c04b2-1a93-4085-9fc5-757be5c604b8",
+          "note": "同一岗位的职责正文与上次一致。品类出现在行业经验要求中。尚不知该岗位实际负责哪款学习机或是否跨品类；具体价格、人员编制及签核权未披露。",
+          "jobIds": [
+            "job-152463035c7c03dc"
+          ]
+        },
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/1a72785c-8ca4-4b9b-85e6-e28a2fdc73fb",
+          "note": "同一岗位的职责正文与上次一致。说明初中英语教研工作，没有证据说明交付内容用于学习机、硬件固件或指定课程产品。",
+          "jobIds": [
+            "job-3d9962e704303877"
+          ]
+        },
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "同一岗位的职责正文与上次一致。题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
+          "jobIds": [
+            "job-412d1d016a91f620"
+          ]
+        },
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ef6d0160-1b60-4a83-9543-ee88d2a71fe2",
+          "note": "同一岗位的职责正文与上次一致。班课讲授与学员反馈迭代，正文未标学习硬件产品。",
+          "jobIds": [
+            "job-9fc5a68625390241"
+          ]
+        },
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+          "note": "同一岗位的职责正文与上次一致。穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
+          "jobIds": [
+            "job-dee6ed39b271d521"
+          ]
+        },
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ded18605-5a4a-4a18-be4d-1c80e9868175",
+          "note": "同一岗位的职责正文与上次一致。职责覆盖分校教学、招生、续报和教研；未披露学习设备内容责任。",
+          "jobIds": [
+            "job-f3cc7217d46c8fd9"
+          ]
+        },
+        {
+          "family": "硬件",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "note": "该岗位链接明确显示停止招聘，原因未知。",
+          "jobIds": []
+        },
+        {
+          "family": "供应链",
+          "state": "index",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E9%87%87%E8%B4%AD",
+          "note": "核对企业招聘入口的检索结果，仅作线索；职责证据另以已读岗位正文为准。",
+          "jobIds": []
+        },
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "note": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
+          "jobIds": [
+            "job-4612c779c243b94d"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-03T01:27:10.113883+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
+      "familyChecks": [
+        {
+          "family": "硬件",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
+          "note": "同一岗位的职责正文与上次一致。消费电子失效分析岗位，未限定学习机",
+          "jobIds": [
+            "job-797f93614cde9bde"
+          ]
+        },
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
+          "note": "同一岗位的职责正文与上次一致。消费者业务渠道，未指明学习机产品线",
+          "jobIds": [
+            "job-c1045357d5154cb3"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-03T01:27:10.113883+00:00"
     }
   ],
   "insights": [
@@ -5862,6 +6165,21 @@
       "nextAction": "核对一份区域经销合同和一次促销审批，确认谁能签约、谁可改净售价以及由谁核算利润。",
       "boundary": "公开招聘要求仅提供角色线索，不能确认单品归属、编制、人员实际权限或销售结果。",
       "reviewedAt": "2026-12-01T00:51:26.078379+00:00",
+      "history": []
+    },
+    {
+      "id": "zyb-book-channel-inbound",
+      "title": "渠道经理在平台活动与分仓可售之间负责哪一步？",
+      "educationResearch": true,
+      "jobIds": [
+        "job-4612c779c243b94d"
+      ],
+      "finding": "作业帮图书岗位分别列出天猫店铺独立经营，以及京东自营采销对接、采购订单、预约到仓和分仓可售跟进。",
+      "interpretation": "定义渠道岗位时，可给活动负责人、采购与仓配各指定一个可核对的完成状态，再确认缺货由谁接手。",
+      "alternative": "差异可能来自平台交易方式和图书销售季节，单份招聘说明无法证明一人兼任两条渠道。",
+      "nextAction": "查学习机一个实际大促 SKU 的备货建议、平台采购单和分仓可售时间，核对各方职责。",
+      "boundary": "原始岗位明确为图书及教辅，向学习硬件迁移的部分需要独立验证。",
+      "reviewedAt": "2026-12-03T01:27:10.113883+00:00",
       "history": []
     }
   ]

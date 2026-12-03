@@ -1,8 +1,161 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2026-12-02T10:42:27.556028+00:00",
+  "lastCompletedAt": "2026-12-03T01:27:09.824934+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "d03-r0",
+      "eventId": "d03-r0",
+      "developmentId": "initial",
+      "titleZh": "小米披露相机团队规模，五年投入与当前人员口径各指什么？",
+      "originalTitle": "小米相机部 5 年影像研发总投入超 100 亿元，拿下超 3200 项专利",
+      "companies": [
+        "小米"
+      ],
+      "stages": [
+        "研发与系统",
+        "经营与组织"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-03T01:11:20+00:00",
+      "kind": "新闻",
+      "category": "经营与组织",
+      "brief": {
+        "lead": "据 IT之家现场报道，小米在影像沟通会披露，相机部五年影像研发投入超过 100 亿元，团队超过 1,100 人，其中影像高级专家 150 人，获授权专利超过 3,200 项。",
+        "points": [
+          "投入额对应五年累计，团队人数是现场披露的规模。将二者直接相除，无法得到每人每年的研发投入。",
+          "研究相机部的组织设计，还要看影像算法、传感器、镜头和整机验证之间的决策接口；该场披露没有给出这些岗位的汇报关系。"
+        ]
+      },
+      "boundary": "厂商在活动中披露的统计，人数的统计时点、外包口径和前期可比基数未列出。",
+      "meaning": "对标影像团队时，分别记录累计投入、当前团队人数及已授权专利，再用具体研发项目查各团队的交付责任。",
+      "question": "新传感器的适配、画质验收和量产异常分别由哪个团队签核？",
+      "eventReason": "小米披露相机团队规模，五年投入与当前人员口径各指什么？",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 19
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "现场报道转述小米发布的团队规模与专家人数。 厂商在活动中披露的统计，人数的统计时点、外包口径和前期可比基数未列出。"
+        }
+      },
+      "organization": [
+        {
+          "title": "小米披露相机团队规模，五年投入与当前人员口径各指什么？",
+          "kind": "研究问题",
+          "observation": "据 IT之家现场报道，小米在影像沟通会披露，相机部五年影像研发投入超过 100 亿元，团队超过 1,100 人，其中影像高级专家 150 人，获授权专利超过 3,200 项。",
+          "implication": "对标影像团队时，分别记录累计投入、当前团队人数及已授权专利，再用具体研发项目查各团队的交付责任。",
+          "boundary": "厂商在活动中披露的统计，人数的统计时点、外包口径和前期可比基数未列出。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "现场报道转述小米发布的团队规模与专家人数。",
+          "sourceUrl": "https://www.ithome.com/1/036/100.htm",
+          "locator": "影像沟通会现场报道·相机部投入段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/036/100.htm",
+          "publisherGroup": "小米",
+          "name": "IT之家（沟通会现场报道）",
+          "publishedAt": "2026-12-03T01:11:20+00:00",
+          "role": "media",
+          "textHash": "dd079b7a62999265e30f9da5ca486842dd797800a59070e68b219d0b7401a98a",
+          "readAt": "2026-12-03T01:21:55.438950+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-03T01:27:09.800486+00:00",
+      "sourceDate": "2026-12-03T01:11:20+00:00",
+      "date": "2026-12-03T01:11:20+00:00",
+      "title": "小米披露相机团队规模，五年投入与当前人员口径各指什么？",
+      "summary": "据 IT之家现场报道，小米在影像沟通会披露，相机部五年影像研发投入超过 100 亿元，团队超过 1,100 人，其中影像高级专家 150 人，获授权专利超过 3,200 项。"
+    },
+    {
+      "id": "d03-xh",
+      "eventId": "d03-xh",
+      "developmentId": "initial",
+      "titleZh": "人形机器人伦理设计国标拟立项，哪些交互决定进入了讨论？",
+      "originalTitle": "我国拟制定标准规范人形机器人伦理设计要求",
+      "companies": [
+        "工业和信息化部"
+      ],
+      "stages": [
+        "质量与合规",
+        "需求与规划",
+        "研发与系统"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-02T21:23:46+08:00",
+      "kind": "新闻",
+      "category": "质量与合规",
+      "brief": {
+        "lead": "新华社报道，工信部公示了拟申请立项的强制性国家标准项目。《人形机器人 伦理设计要求》是其中之一，涉及儿童看护等近距离交互场景，公示期为 12 月 3 日至 9 日。",
+        "points": [
+          "公示材料涉及身份提示、对情感陪伴的限制和用户主动确认。产品团队可先盘点在哪个场景告知身份、用户在哪里退出以及由谁验证。",
+          "记录项目立项、标准发布和实施三个日期，便于设计、合规和测试团队在正式文本出现时逐项复核。"
+        ]
+      },
+      "boundary": "本次读到新华社原发报道。工信部公示入口直接访问失败，尚缺附件原文与最终标准文本。",
+      "meaning": "对计划把人形设备用于家庭或儿童看护的团队，先记录拟议要求涉及的交互，再跟踪正式适用范围与日期。",
+      "question": "最终项目范围和后续公开文本是否保留这些交互要求？",
+      "eventReason": "人形机器人伦理设计国标拟立项，哪些交互决定进入了讨论？",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 19
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "新华社将本轮进展表述为公开征求制修订计划项目意见。 本次读到新华社原发报道。工信部公示入口直接访问失败，尚缺附件原文与最终标准文本。"
+        }
+      },
+      "impactLevel": "industry-wide",
+      "impactReason": "对计划把人形设备用于家庭或儿童看护的团队，先记录拟议要求涉及的交互，再跟踪正式适用范围与日期。",
+      "facts": [
+        {
+          "claim": "新华社将本轮进展表述为公开征求制修订计划项目意见。",
+          "sourceUrl": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
+          "locator": "新华社北京电·首段及末段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
+          "publisherGroup": "新华社",
+          "name": "新华社",
+          "publishedAt": "2026-12-02T21:23:46+08:00",
+          "role": "media",
+          "textHash": "ac6065034c67913a2485bc2e570c2e4a8ce80095faa0af11fc2e84c2b9c784f9",
+          "readAt": "2026-12-03T01:24:23.515297+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-03T01:27:09.799322+00:00",
+      "sourceDate": "2026-12-02T21:23:46+08:00",
+      "date": "2026-12-02T21:23:46+08:00",
+      "title": "人形机器人伦理设计国标拟立项，哪些交互决定进入了讨论？",
+      "summary": "新华社报道，工信部公示了拟申请立项的强制性国家标准项目。《人形机器人 伦理设计要求》是其中之一，涉及儿童看护等近距离交互场景，公示期为 12 月 3 日至 9 日。"
+    },
     {
       "id": "d02-mi",
       "eventId": "d02-mi",
@@ -270,6 +423,208 @@
       "date": "2026-12-01",
       "title": "DRAM 三季度产业营收季增 24.5%，北美服务器追加订单推高合约价",
       "summary": "集邦估算三季度 DRAM 产业营收逾 1,926 亿美元。北美云服务商谈妥长期协议后追加服务器内存条订单，机构将其列为常规 DRAM 合约价上涨的主要驱动。"
+    },
+    {
+      "id": "d03-ha",
+      "eventId": "d03-ha",
+      "developmentId": "initial",
+      "titleZh": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+      "originalTitle": "New integrations now go to the Home Assistant Marketplace",
+      "companies": [
+        "Home Assistant"
+      ],
+      "stages": [
+        "研发与系统",
+        "服务与生命周期",
+        "经营与组织"
+      ],
+      "domestic": false,
+      "publishedAt": "2026-12-01",
+      "kind": "新闻",
+      "category": "智能家居",
+      "brief": {
+        "lead": "Home Assistant 要求新增设备集成通过内置 Marketplace 发布。核心团队自行选择并邀请项目进入 Core；已有核心集成继续接受修复和功能更新。",
+        "points": [
+          "维护团队解释，新集成的逐项审核积压，开发者有时需要等待数周或数月。通过市场发布时，由集成作者安排自己的发布日程。",
+          "两条路径仍有体验差异。项目举例称，Core 可以在发现匹配设备时向用户推荐集成。硬件厂商测试接入流程时，需要从用户首次找到设备一路查到安装和后续更新。"
+        ]
+      },
+      "boundary": "规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。",
+      "meaning": "设备厂商与平台分清三个交付物：谁发布适配、用户如何发现设备、兼容性问题由谁修复。发布完成后还需从普通家庭账号验证发现与更新。",
+      "question": "同一设备从首次发现到下次升级，用户在哪一步仍需手工处理？",
+      "eventReason": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 19
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "项目维护方说明新集成进入核心由团队主动选择。 规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。"
+        }
+      },
+      "practices": [
+        {
+          "title": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+          "method": "设备厂商与平台分清三个交付物：谁发布适配、用户如何发现设备、兼容性问题由谁修复。发布完成后还需从普通家庭账号验证发现与更新。",
+          "conditions": "两条路径仍有体验差异。项目举例称，Core 可以在发现匹配设备时向用户推荐集成。硬件厂商测试接入流程时，需要从用户首次找到设备一路查到安装和后续更新。",
+          "outcome": "规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。",
+          "boundary": "规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。",
+          "nextCheck": "同一设备从首次发现到下次升级，用户在哪一步仍需手工处理？",
+          "stages": [
+            "研发与系统",
+            "服务与生命周期",
+            "经营与组织"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "organization": [
+        {
+          "title": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+          "kind": "已披露机制",
+          "observation": "Home Assistant 要求新增设备集成通过内置 Marketplace 发布。核心团队自行选择并邀请项目进入 Core；已有核心集成继续接受修复和功能更新。",
+          "implication": "设备厂商与平台分清三个交付物：谁发布适配、用户如何发现设备、兼容性问题由谁修复。发布完成后还需从普通家庭账号验证发现与更新。",
+          "boundary": "规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "项目维护方说明新集成进入核心由团队主动选择。",
+          "sourceUrl": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "locator": "贡献者博客·公告开头及 Discovery 段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "publisherGroup": "Home Assistant",
+          "name": "Home Assistant",
+          "publishedAt": "2026-12-01",
+          "role": "official",
+          "textHash": "16e6719a0449696268eb6585b19f8547097b057bd4c1ce37cc4823bb3b6a9a5e",
+          "readAt": "2026-12-03T01:23:42.103043+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-03T01:27:09.800013+00:00",
+      "sourceDate": "2026-12-01",
+      "date": "2026-12-01",
+      "title": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+      "summary": "Home Assistant 要求新增设备集成通过内置 Marketplace 发布。核心团队自行选择并邀请项目进入 Core；已有核心集成继续接受修复和功能更新。"
+    },
+    {
+      "id": "d03-commerce",
+      "eventId": "d03-commerce",
+      "developmentId": "initial",
+      "titleZh": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
+      "originalTitle": "电商运营（D111648）",
+      "companies": [
+        "作业帮"
+      ],
+      "stages": [
+        "渠道与销售",
+        "供应链与采购",
+        "经营与组织"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-01",
+      "kind": "岗位实践",
+      "category": "经营与组织",
+      "brief": {
+        "lead": "作业帮在同一份图书电商招聘说明中分列天猫和京东自营。天猫部分强调独立经营店铺并跟踪推广效率、退款和利润，京东部分明确对接平台采销，并跟进采购订单、预约到仓和分仓可售。",
+        "points": [
+          "看京东自营的备货流程，要区分提出备货建议、拿到采购订单、到仓和货品可售。只看活动上线时间会漏掉库存交接。",
+          "将这个案例用于学习硬件渠道设计，可以先向运营、采购及仓配各取一份同一 SKU 的记录，检查活动开始时库存在哪里、谁能处理缺货。"
+        ]
+      },
+      "boundary": "证据属于作业帮图书及教辅渠道。文中分别列出两种业务方向，无法确认同一人承担两者，也未披露学习机渠道人员或签核权限。",
+      "meaning": "对渠道岗位定责时，写明运营可以提出哪类备货建议、向谁取得订单、在哪个时点查得分仓可售，再核对库存异常的接手方。",
+      "question": "学习机渠道中，库存到仓但未可售时由谁举证、谁负责解除异常？",
+      "eventReason": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 19
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "岗位正文列出京东自营运营在货品进入可售库存前的跟进节点。 证据属于作业帮图书及教辅渠道。文中分别列出两种业务方向，无法确认同一人承担两者，也未披露学习机渠道人员或签核权限。"
+        }
+      },
+      "practices": [
+        {
+          "title": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
+          "method": "对渠道岗位定责时，写明运营可以提出哪类备货建议、向谁取得订单、在哪个时点查得分仓可售，再核对库存异常的接手方。",
+          "conditions": "将这个案例用于学习硬件渠道设计，可以先向运营、采购及仓配各取一份同一 SKU 的记录，检查活动开始时库存在哪里、谁能处理缺货。",
+          "outcome": "证据属于作业帮图书及教辅渠道。文中分别列出两种业务方向，无法确认同一人承担两者，也未披露学习机渠道人员或签核权限。",
+          "boundary": "证据属于作业帮图书及教辅渠道。文中分别列出两种业务方向，无法确认同一人承担两者，也未披露学习机渠道人员或签核权限。",
+          "nextCheck": "学习机渠道中，库存到仓但未可售时由谁举证、谁负责解除异常？",
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "organization": [
+        {
+          "title": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
+          "kind": "已披露机制",
+          "observation": "作业帮在同一份图书电商招聘说明中分列天猫和京东自营。天猫部分强调独立经营店铺并跟踪推广效率、退款和利润，京东部分明确对接平台采销，并跟进采购订单、预约到仓和分仓可售。",
+          "implication": "对渠道岗位定责时，写明运营可以提出哪类备货建议、向谁取得订单、在哪个时点查得分仓可售，再核对库存异常的接手方。",
+          "boundary": "证据属于作业帮图书及教辅渠道。文中分别列出两种业务方向，无法确认同一人承担两者，也未披露学习机渠道人员或签核权限。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "岗位正文列出京东自营运营在货品进入可售库存前的跟进节点。",
+          "sourceUrl": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "locator": "岗位正文·京东自营·采购与库存跟进"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "publisherGroup": "作业帮官方招聘",
+          "name": "作业帮官方招聘",
+          "publishedAt": "2026-12-01",
+          "role": "official",
+          "textHash": "7ad1bf1f6eb521dc69af5614c0aeb25de21d3acdd9b6f9935d3291e1cd389ba6",
+          "readAt": "2026-12-03T01:24:49.693683+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-03T01:27:09.803057+00:00",
+      "sourceDate": "2026-12-01",
+      "date": "2026-12-01",
+      "title": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
+      "summary": "作业帮在同一份图书电商招聘说明中分列天猫和京东自营。天猫部分强调独立经营店铺并跟踪推广效率、退款和利润，京东部分明确对接平台采销，并跟进采购订单、预约到仓和分仓可售。"
     },
     {
       "id": "d01-mof",
@@ -21625,9 +21980,156 @@
       "date": null,
       "title": "孩子说完一句话，为什么不能用屏幕上的第一批字判定听写完成？",
       "summary": "Android 的语音识别服务接口将中间结果与最终结果分别回调。服务实现可能返回零次、一次或多次中间结果，因此即便录音相同，界面刷字次数也可能不同。"
+    },
+    {
+      "id": "d03-sync",
+      "eventId": "d03-sync",
+      "developmentId": "initial",
+      "titleZh": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+      "originalTitle": "华为笔记 APP 云空间同步时，出现无法同步、同步失败或一直提示正在同步",
+      "companies": [
+        "华为"
+      ],
+      "stages": [
+        "服务与生命周期",
+        "质量与合规",
+        "需求与规划"
+      ],
+      "domestic": true,
+      "publishedAt": null,
+      "kind": "常青资料",
+      "category": "服务与生命周期",
+      "brief": {
+        "lead": "华为支持文档把账号、同步开关、云端剩余空间和设备电量列为检查条件。云端遇到中断或限流可能延迟。只有部分笔记异常时，文档建议在上传端修改该笔记一笔后返回首页，再尝试同步。",
+        "points": [
+          "客服可以和家长先核对两端使用的账号，再在备用设备上打开同一份测试笔记，对照末页的一个标记。是否看到了最新版要单独记录。",
+          "华为另说明，开启笔记同步的设备共用同一账号时，删除动作可传播至其他设备。送修前验证副本时，可用虚构内容的测试笔记，保留原有作业。"
+        ]
+      },
+      "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+      "meaning": "受理人员和家长用一份模拟笔记演练跨端读取，核对账号、文档和末页标记；记录实际可读版本后再决定寄出时间。",
+      "question": "设备已经无法开机时，如何从另一端辨认可恢复的最后一版？",
+      "eventReason": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 19
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "支持文档提供了单份笔记同步异常时的上传端操作。 文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。"
+        }
+      },
+      "practices": [
+        {
+          "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+          "method": "受理人员和家长用一份模拟笔记演练跨端读取，核对账号、文档和末页标记；记录实际可读版本后再决定寄出时间。",
+          "conditions": "华为另说明，开启笔记同步的设备共用同一账号时，删除动作可传播至其他设备。送修前验证副本时，可用虚构内容的测试笔记，保留原有作业。",
+          "outcome": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "nextCheck": "设备已经无法开机时，如何从另一端辨认可恢复的最后一版？",
+          "stages": [
+            "服务与生命周期",
+            "质量与合规",
+            "需求与规划"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "organization": [
+        {
+          "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+          "kind": "已披露机制",
+          "observation": "华为支持文档把账号、同步开关、云端剩余空间和设备电量列为检查条件。云端遇到中断或限流可能延迟。只有部分笔记异常时，文档建议在上传端修改该笔记一笔后返回首页，再尝试同步。",
+          "implication": "受理人员和家长用一份模拟笔记演练跨端读取，核对账号、文档和末页标记；记录实际可读版本后再决定寄出时间。",
+          "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "educationCategories": [
+        "tablet"
+      ],
+      "facts": [
+        {
+          "claim": "支持文档提供了单份笔记同步异常时的上传端操作。",
+          "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+          "locator": "第七节·部分华为笔记无法同步"
+        },
+        {
+          "claim": "华为说明同一账号开启笔记同步的设备会同步删除数据。",
+          "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+          "locator": "华为云空间·HarmonyOS 5.0及以上"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+          "publisherGroup": "华为",
+          "name": "华为",
+          "publishedAt": null,
+          "role": "official",
+          "textHash": "43846c6a25114d0d92e2dc21f2d48edec0b8a67d279f586041e538502a78ddff",
+          "readAt": "2026-12-03T01:21:56.582360+00:00",
+          "coverage": "body"
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+          "publisherGroup": "华为",
+          "name": "华为",
+          "publishedAt": null,
+          "role": "official",
+          "textHash": "939d62b6fc913e250949b78e0d6c6a6ad67ccbae572c19089ca298b71c0c6336",
+          "readAt": "2026-12-03T01:21:56.599797+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-03T01:27:09.802525+00:00",
+      "sourceDate": null,
+      "date": null,
+      "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+      "summary": "华为支持文档把账号、同步开关、云端剩余空间和设备电量列为检查条件。云端遇到中断或限流可能延迟。只有部分笔记异常时，文档建议在上传端修改该笔记一笔后返回首页，再尝试同步。"
     }
   ],
   "events": [
+    {
+      "id": "d03-r0",
+      "representativeId": "d03-r0",
+      "itemIds": [
+        "d03-r0"
+      ],
+      "publisherGroups": [
+        "小米"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d03-xh",
+      "representativeId": "d03-xh",
+      "itemIds": [
+        "d03-xh"
+      ],
+      "publisherGroups": [
+        "新华社"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
     {
       "id": "d02-mi",
       "representativeId": "d02-mi",
@@ -21664,6 +22166,34 @@
       ],
       "publisherGroups": [
         "TrendForce 集邦咨询"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d03-ha",
+      "representativeId": "d03-ha",
+      "itemIds": [
+        "d03-ha"
+      ],
+      "publisherGroups": [
+        "Home Assistant"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d03-commerce",
+      "representativeId": "d03-commerce",
+      "itemIds": [
+        "d03-commerce"
+      ],
+      "publisherGroups": [
+        "作业帮官方招聘"
       ],
       "developmentIds": [
         "initial"
@@ -24946,772 +25476,23 @@
         "initial"
       ],
       "selected": true
+    },
+    {
+      "id": "d03-sync",
+      "representativeId": "d03-sync",
+      "itemIds": [
+        "d03-sync"
+      ],
+      "publisherGroups": [
+        "华为"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
     }
   ],
   "runs": [
-    {
-      "coverage": "晚间仅补知识指标依据；沿用今日已完成的8篇新闻、4个发布方及三家公司岗位正文记录，保留其实际查阅时间，不重复生成日报。新增服务计量、渠道库存口径正文，并复核创想三维售后与华为教育空间资料。",
-      "sourceChecks": [
-        {
-          "company": "作业帮",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
-          "purpose": "recruitment",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:42:44.120Z",
-          "note": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队；同ID职责复核未见实质变化。"
-        },
-        {
-          "company": "科大讯飞",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
-          "purpose": "recruitment",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:42:44.135Z",
-          "note": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机；同ID职责复核未见实质变化。"
-        },
-        {
-          "company": "猿辅导（小猿）",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "purpose": "recruitment",
-          "stages": [
-            "研发与系统",
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:42:44.150Z",
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号；同ID职责复核未见实质变化。"
-        },
-        {
-          "company": null,
-          "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-          "purpose": "practice",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "实际阅读正文或已标明的PDF节选；未核实的实施与结果保留未知。"
-        },
-        {
-          "company": null,
-          "url": "https://formlabs.com/blog/validation-testing-product-development-poc-evt-dvt-pvt-mp/",
-          "purpose": "practice",
-          "stages": [
-            "研发与系统",
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:43:44.109079+00:00",
-          "note": "实际阅读正文或已标明的PDF节选；未核实的实施与结果保留未知。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/028/037.htm",
-          "purpose": "news",
-          "stages": [
-            "质量与合规",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:41:51.217104+00:00",
-          "note": "实际阅读正文或已标明的PDF节选；未核实的实施与结果保留未知。"
-        },
-        {
-          "company": "科大讯飞",
-          "url": "https://edu.iflytek.com/solution/family/learning-pad",
-          "purpose": "practice",
-          "stages": [
-            "需求与规划",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T00:43:13.926Z",
-          "note": "实际阅读正文或已标明的PDF节选；未核实的实施与结果保留未知。"
-        },
-        {
-          "company": null,
-          "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-18/ad4752b036b4185bd7332b7e96e67456.pdf",
-          "purpose": "practice",
-          "stages": [
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "error",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "本地直接下载PDF超时；公开网页工具已读取指定页文本，未读完整文件。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/856.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/023/622.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/992.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/963.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/574.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/292.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/288.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/026/993.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/026/757.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/026/385.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/026/367.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/025/331.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/025/152.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/025/146.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/024/828.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/024/755.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/024/535.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/024/516.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/023/995.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/023/768.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/023/767.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/023/546.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/768.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/004.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/028/022.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/964.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/954.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/949.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://www.ithome.com/1/027/815.htm",
-          "purpose": "news",
-          "stages": [],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "候选初筛，自动下载不代表本轮逐篇审读。"
-        },
-        {
-          "company": null,
-          "url": "https://ireader.jd.com/",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售"
-          ],
-          "state": "index",
-          "checkedAt": "2026-11-17T00:45:51.020581+00:00",
-          "note": "搜索仍只有店铺型号索引，未据此建立掌阅产品档案。"
-        },
-        {
-          "url": "https://www.ithome.com/1/027/856.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:12.961520+00:00",
-          "readId": "repair-payment",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "IT之家",
-          "note": "两家媒体支付工具口径不同；采用经济观察报核查机制，具体支付口径暂缓。",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "两家媒体支付工具口径不同；采用经济观察报核查机制，具体支付口径暂缓。",
-            "anchor": "采取“车企定期报送 + 样本供应商抽查”相结合的方式进行"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/027/768.htm",
-          "company": null,
-          "name": "Reuters",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "制造与交付"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:12.954442+00:00",
-          "readId": "repair-sk",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "Reuters",
-          "note": "这是路透社转载链，转读路透社署名正文，不作为独立发布方或第二事件。",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "这是路透社转载链，转读路透社署名正文，不作为独立发布方或第二事件。",
-            "anchor": "供应商扶持计划涵盖研发、测试、量产和销售四个阶段"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/027/963.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:12.964710+00:00",
-          "readId": "repair-huawei",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "IT之家",
-          "note": "正文说明原文已在11月11日分享，是历史组织叙述；不把11月16日转述当成新组织变化。",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文说明原文已在11月11日分享，是历史组织叙述；不把11月16日转述当成新组织变化。",
-            "anchor": "华为官方 X 账号 11 月 11 日分享了"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/027/964.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "制造与交付",
-            "渠道与销售",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:12.958091+00:00",
-          "readId": "repair-xpeng",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "IT之家",
-          "note": "有具体试用场景与商业发布节点；仅入选为媒体转述的未来计划，非量产结果。",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "有具体试用场景与商业发布节点；仅入选为媒体转述的未来计划，非量产结果。",
-            "anchor": "明年一季度，量产的首批机器人将进入小鹏的部分门店开启试用"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/027/949.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "需求与规划",
-            "研发与系统"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:13.069050+00:00",
-          "readId": "repair-oppo",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "IT之家",
-          "note": "已读发布内容，主要为参数与营销功能；缺少独立效果及组织机制，本轮优先更具链路价值的内容。",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "已读发布内容，主要为参数与营销功能；缺少独立效果及组织机制，本轮优先更具链路价值的内容。",
-            "anchor": "OPPO Watch 5 支持 13 项睡眠监测"
-          }
-        },
-        {
-          "url": "https://www.eeo.com.cn/2026/1116/1094497.shtml",
-          "company": null,
-          "name": "经济观察报",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:01:02.470741+00:00",
-          "readId": "repair-eeo",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "经济观察报",
-          "note": "核对采购到支付的证据链，保留与其他报道支付口径冲突；不引用争议比例。",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "核对采购到支付的证据链，保留与其他报道支付口径冲突；不引用争议比例。",
-            "anchor": "合同、验收单、对账记录、发票、支付凭证"
-          }
-        },
-        {
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/sk-hynix-to-spend-1-billion-over-five-years-to-support-chip-suppliers",
-          "company": null,
-          "name": "Reuters",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:01:08.917436+00:00",
-          "readId": "repair-reuters",
-          "publishedAt": "2026-11-16",
-          "publisherGroup": "Reuters",
-          "note": "直接阅读署名路透正文，计划、时间与机制明确；保留实施结果未知。",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "直接阅读署名路透正文，计划、时间与机制明确；保留实施结果未知。",
-            "anchor": "protect intellectual property and commercially sensitive information"
-          }
-        },
-        {
-          "url": "https://www.home-assistant.io/blog/2026/11/11/no-device-left-behind-home-assistant-connect-aux-2/",
-          "company": null,
-          "purpose": "practice",
-          "stages": [
-            "需求与规划",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:01:07.736473+00:00",
-          "note": "完整阅读11月11日原始产品说明，作为历史深读，不回填近期新闻。"
-        },
-        {
-          "url": "https://www.ebrun.com/ebrungo/zb/719981.shtml",
-          "company": null,
-          "purpose": "practice",
-          "stages": [
-            "需求与规划",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:01:02.717208+00:00",
-          "note": "阅读11月12日战报；为自动化快讯且缺少统计口径，不能当作独立份额证据或今天的新事件。"
-        },
-        {
-          "url": "https://www.ithome.com/1/027/288.htm",
-          "company": null,
-          "purpose": "practice",
-          "stages": [
-            "需求与规划",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:00:13.084293+00:00",
-          "note": "有效正文较短，内容为营销活动；未确认资金实际投入，暂不精选。"
-        },
-        {
-          "url": "https://www.cnx-software.com/2026/11/16/aaeon-boxer-8741ai-industrial-edge-ai-box-pc-nvidia-jetson-thor-t5000-with-dual-10gbe-and-four-5gbe-lan",
-          "company": null,
-          "purpose": "news",
-          "stages": [
-            "研发与系统"
-          ],
-          "state": "error",
-          "checkedAt": "2026-11-17T09:03:33.460861+00:00",
-          "note": "直接读取HTTP403；AUX-2已改读官方11月11日原文，不能按16日转载刷新事件日期。"
-        },
-        {
-          "url": "https://www.cnx-software.com/2026/11/16/69-home-assistant-connect-aux-2-offers-poe-audio-streaming-rs-232-control-bluetooth-proxy",
-          "company": null,
-          "purpose": "news",
-          "stages": [
-            "研发与系统"
-          ],
-          "state": "error",
-          "checkedAt": "2026-11-17T09:03:33.460861+00:00",
-          "note": "直接读取HTTP403；AUX-2已改读官方11月11日原文，不能按16日转载刷新事件日期。"
-        },
-        {
-          "url": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv06345/472931/68",
-          "company": null,
-          "name": "法院裁定公开镜像",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "state": "error",
-          "checkedAt": "2026-11-17T09:15:43.415230+00:00",
-          "note": "本地curl读取Justia返回HTTP403，改用公开网页工具读取相关页。"
-        },
-        {
-          "url": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv06345/472931/68",
-          "company": null,
-          "name": "法院裁定公开镜像",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:15:43.415230+00:00",
-          "note": "实际核对第1、2、20页相关段落，记录为excerpt；不计完整新闻正文门槛。"
-        },
-        {
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/judge-denies-motion-to-dismiss-dram-price-fixing-lawsuit-against-micron-samsung-and-sk-hynix-says-chipmakers-acted-like-hawks-flying-in-formation-finds-evidence-of-dram-collusion-plausible-after-500-percent-price-surge",
-          "company": null,
-          "name": "Tom's Hardware",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T09:13:07.033240+00:00",
-          "note": "阅读报道全文并回溯裁定；区分民事诉讼、撤诉动议与违法定案。",
-          "readId": "dram-toms",
-          "publishedAt": "2026-11-15",
-          "publisherGroup": "Tom's Hardware",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "全球DRAM供给与竞争争议影响硬件供应链；程序与指控边界已回溯原文核对。",
-            "anchor": "denied the companies’ motion"
-          }
-        },
-        {
-          "url": "https://support.zendesk.com/hc/en-us/articles/4408820618266-How-are-one-touch-resolutions-calculated",
-          "company": null,
-          "name": "even17-fcr",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T10:38:27.685621+00:00",
-          "note": "实际审读本次保存正文；常青资料和历史统计变更不计入近期新闻。"
-        },
-        {
-          "url": "https://help.shopify.com/en/manual/products/analytics",
-          "company": null,
-          "name": "even17-stock",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T10:38:27.686369+00:00",
-          "note": "实际审读本次保存正文；常青资料和历史统计变更不计入近期新闻。"
-        },
-        {
-          "url": "https://changelog.shopify.com/posts/inventory-reports-now-show-on-hand-quantity",
-          "company": null,
-          "name": "even17-stock-version",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T10:38:27.686547+00:00",
-          "note": "实际审读本次保存正文；常青资料和历史统计变更不计入近期新闻。"
-        },
-        {
-          "url": "https://store.creality.com/pages/return-policy",
-          "company": "创想三维",
-          "name": "even17-creality",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T10:38:27.688246+00:00",
-          "note": "实际审读本次保存正文；常青资料和历史统计变更不计入近期新闻。"
-        },
-        {
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
-          "company": "华为",
-          "name": "even17-huawei",
-          "purpose": "practice",
-          "stages": [
-            "渠道与销售",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-17T10:38:27.688631+00:00",
-          "note": "实际审读本次保存正文；常青资料和历史统计变更不计入近期新闻。"
-        },
-        {
-          "url": "https://wiki.bambulab.com/en/a1-mini/troubleshooting/print-issues-troubleshooting",
-          "company": "拓竹",
-          "name": "拓竹首层排障",
-          "purpose": "practice",
-          "stages": [
-            "质量与合规"
-          ],
-          "state": "error",
-          "checkedAt": "2026-11-17T10:39:42.998472+00:00",
-          "note": "网页读取返回402 Payment Required，未获得当前正文；未据此推断没有排障指南。"
-        }
-      ],
-      "knownGaps": [
-        "协会通知、财报电话会原始正文未取得；具体支付口径存在报道差异，未下结论。",
-        "核心学习硬件本轮未确认72小时内新事件；讯飞11月12日战报不能当今日新闻。",
-        "知识节点完整复核仍有历史欠账，本次修复不冒充全站维护完成。",
-        "知识节点尚未完整复核：本轮补服务与渠道指标定义，未取得制造工具可比结果和完整服务验收证据。"
-      ],
-      "failedSources": [
-        "CNX RSS超时后HTTP403，保留历史。",
-        "申报回复本地下载超时，已通过公开PDF文本读取指定页节选。",
-        "本地直接下载PDF超时；公开网页工具已读取指定页文本，未读完整文件。",
-        "直接读取HTTP403；AUX-2已改读官方11月11日原文，不能按16日转载刷新事件日期。",
-        "本地curl读取Justia返回HTTP403，改用公开网页工具读取相关页。",
-        "网页读取返回402 Payment Required，未获得当前正文；未据此推断没有排障指南。"
-      ],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": true,
-          "bodyCount": 8,
-          "publisherGroups": [
-            "IT之家",
-            "Reuters",
-            "Tom's Hardware",
-            "经济观察报"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": true,
-        "companies": [
-          "作业帮",
-          "华为",
-          "猿辅导（小猿）",
-          "科大讯飞"
-        ],
-        "stages": [
-          "供应链与采购",
-          "制造与交付",
-          "服务与生命周期",
-          "渠道与销售",
-          "经营与组织",
-          "质量与合规",
-          "需求与规划"
-        ],
-        "recruitmentCompanies": [
-          "作业帮",
-          "猿辅导（小猿）",
-          "科大讯飞"
-        ],
-        "gaps": [],
-        "usableSources": 24
-      },
-      "successfulScan": true,
-      "completedAt": "2026-11-17T10:39:43.295004+00:00",
-      "reviewedCount": 2,
-      "selectedCount": 2
-    },
     {
       "coverage": "本轮专项核对理想汽车两份历史采访报道及鸿海当期签约公告，补充团队协作深读。",
       "sourceChecks": [
@@ -57668,6 +57449,1214 @@
       "completedAt": "2026-12-02T10:42:27.556028+00:00",
       "reviewedCount": 4,
       "selectedCount": 4
+    },
+    {
+      "coverage": "核对人形机器人伦理设计标准立项公示的原发报道、智能家居适配发布分工、小米影像沟通会及元器件供应线索；复核学习设备笔记同步文档和三家教育企业岗位。",
+      "sourceChecks": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
+          "checkedAt": "2026-12-03T01:24:23.515297+00:00",
+          "purpose": "news",
+          "stages": [
+            "质量与合规",
+            "需求与规划",
+            "研发与系统"
+          ],
+          "note": "对计划把人形设备用于家庭或儿童看护的团队，先记录拟议要求涉及的交互，再跟踪正式适用范围与日期。",
+          "company": "工业和信息化部",
+          "state": "read",
+          "readId": "d03-xh",
+          "publishedAt": "2026-12-02T21:23:46+08:00",
+          "publisherGroup": "新华社",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "对计划把人形设备用于家庭或儿童看护的团队，先记录拟议要求涉及的交互，再跟踪正式适用范围与日期。",
+            "anchor": "工业和信息化部12月2日发布公示"
+          }
+        },
+        {
+          "name": "Home Assistant",
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "checkedAt": "2026-12-03T01:23:42.103043+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "服务与生命周期",
+            "经营与组织"
+          ],
+          "note": "设备厂商与平台分清三个交付物：谁发布适配、用户如何发现设备、兼容性问题由谁修复。发布完成后还需从普通家庭账号验证发现与更新。",
+          "company": "Home Assistant",
+          "state": "read",
+          "readId": "d03-ha",
+          "publishedAt": "2026-12-01",
+          "publisherGroup": "Home Assistant",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "设备厂商与平台分清三个交付物：谁发布适配、用户如何发现设备、兼容性问题由谁修复。发布完成后还需从普通家庭账号验证发现与更新。",
+            "anchor": "New integrations only come into Core through our own curation."
+          }
+        },
+        {
+          "name": "小米",
+          "url": "https://www.ithome.com/1/036/100.htm",
+          "checkedAt": "2026-12-03T01:21:55.438950+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "经营与组织"
+          ],
+          "note": "对标影像团队时，分别记录累计投入、当前团队人数及已授权专利，再用具体研发项目查各团队的交付责任。",
+          "company": "小米",
+          "state": "read",
+          "readId": "d03-r0",
+          "publishedAt": "2026-12-03T01:11:20+00:00",
+          "publisherGroup": "小米",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "对标影像团队时，分别记录累计投入、当前团队人数及已授权专利，再用具体研发项目查各团队的交付责任。",
+            "anchor": "团队人数超 1,100 人，影像高级专家 150 人"
+          }
+        },
+        {
+          "name": "华为",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+          "checkedAt": "2026-12-03T01:21:56.582360+00:00",
+          "purpose": "practice",
+          "stages": [
+            "服务与生命周期",
+            "质量与合规",
+            "需求与规划"
+          ],
+          "note": "受理人员和家长用一份模拟笔记演练跨端读取，核对账号、文档和末页标记；记录实际可读版本后再决定寄出时间。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "作业帮官方招聘",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "checkedAt": "2026-12-03T01:24:49.693683+00:00",
+          "purpose": "practice",
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "note": "对渠道岗位定责时，写明运营可以提出哪类备货建议、向谁取得订单、在哪个时点查得分仓可售，再核对库存异常的接手方。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "苹果",
+          "url": "https://www.ithome.com/1/035/995.htm",
+          "checkedAt": "2026-12-03T01:21:55.365350+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "供应链与采购"
+          ],
+          "note": "报道只确认版本变化，没有原厂修复说明和同机对照测试，暂缓作为质量改进事件。",
+          "company": null,
+          "state": "read",
+          "readId": "d03-r7",
+          "publishedAt": "2026-12-02T13:22:28+00:00",
+          "publisherGroup": "苹果",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "报道只确认版本变化，没有原厂修复说明和同机对照测试，暂缓作为质量改进事件。",
+            "anchor": "苹果官方并未公布此次更新的日志"
+          }
+        },
+        {
+          "name": "高通",
+          "url": "https://www.ithome.com/1/035/977.htm",
+          "checkedAt": "2026-12-03T01:21:55.357516+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "供应链与采购"
+          ],
+          "note": "会议预告涉及未来发布，量产规格、机型和出货时间待厂商正式文件。",
+          "company": null,
+          "state": "read",
+          "readId": "d03-r9",
+          "publishedAt": "2026-12-02T12:31:26+00:00",
+          "publisherGroup": "高通",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "会议预告涉及未来发布，量产规格、机型和出货时间待厂商正式文件。",
+            "anchor": "其集成了 HBC 单元和主机 CPU"
+          }
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.ithome.com/1/035/829.htm",
+          "checkedAt": "2026-12-03T01:21:55.369025+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "供应链与采购"
+          ],
+          "note": "预算方向来自知情人士，尚缺正式资金分配和供应订单。",
+          "company": null,
+          "state": "read",
+          "readId": "d03-r11",
+          "publishedAt": "2026-12-02T10:07:19+00:00",
+          "publisherGroup": "路透社",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "预算方向来自知情人士，尚缺正式资金分配和供应订单。",
+            "anchor": "这三家科技巨头尚未决定如何重新分配资金"
+          }
+        },
+        {
+          "name": "Tesla Robotaxi Tracker",
+          "url": "https://www.ithome.com/1/036/064.htm",
+          "checkedAt": "2026-12-03T01:21:55.349447+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "供应链与采购"
+          ],
+          "note": "服务区和总里程的统计范围各异，缺新区域内实际订单和安全数据。",
+          "company": null,
+          "state": "read",
+          "readId": "d03-r4",
+          "publishedAt": "2026-12-02T23:19:59+00:00",
+          "publisherGroup": "Tesla Robotaxi Tracker",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "服务区和总里程的统计范围各异，缺新区域内实际订单和安全数据。",
+            "anchor": "本次奥斯汀的特斯拉自动驾驶出租车服务范围新增"
+          }
+        },
+        {
+          "name": "The Information",
+          "url": "https://www.ithome.com/1/036/099.htm",
+          "checkedAt": "2026-12-03T01:21:55.294032+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "供应链与采购"
+          ],
+          "note": "媒体援引消息人士；未获车厂工程变更或产品路线图证实，暂缓推断项目取消。",
+          "company": null,
+          "state": "read",
+          "readId": "d03-r1",
+          "publishedAt": "2026-12-03T01:10:54+00:00",
+          "publisherGroup": "The Information",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "媒体援引消息人士；未获车厂工程变更或产品路线图证实，暂缓推断项目取消。",
+            "anchor": "该芯片在开发过程中遭遇了内存带宽瓶颈"
+          }
+        },
+        {
+          "name": "TrendForce 12 月 2 日 DRAM 简报",
+          "url": "https://www.trendforce.com/research/download/RP261202OI",
+          "checkedAt": "2026-12-03T01:23:41.790224+00:00",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购"
+          ],
+          "note": "读到公开摘要的制程路线及位元供给判断；未读取付费全文，缺终端 LPDDR 订单。",
+          "company": null,
+          "state": "read"
+        },
+        {
+          "name": "美国法院案件公开索引",
+          "url": "https://casemagic.ai/case/cand/5-26-cv-06345",
+          "checkedAt": "2026-12-03T01:22:04.321435+00:00",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购",
+            "质量与合规"
+          ],
+          "note": "索引最新列出 11 月 30 日电子提交错误，未取得新的实体裁判。",
+          "company": null,
+          "state": "index"
+        },
+        {
+          "name": "美国加州北区法院",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_26-cv-06345/pdf/USCOURTS-cand-5_26-cv-06345-0.pdf",
+          "checkedAt": "2026-12-03T01:22:00.840048+00:00",
+          "purpose": "practice",
+          "stages": [
+            "质量与合规",
+            "供应链与采购"
+          ],
+          "note": "复核第 68 号文书关于驳回动议的裁定，时间为 11 月 14 日。",
+          "company": null,
+          "state": "read"
+        },
+        {
+          "name": "美国消费品安全委员会",
+          "url": "https://www.cpsc.gov/Recalls",
+          "checkedAt": "2026-12-03T01:22:00.349093+00:00",
+          "purpose": "practice",
+          "stages": [
+            "质量与合规",
+            "服务与生命周期"
+          ],
+          "note": "复查召回目录与日期，目录变化须回到具体产品及补救措施。",
+          "company": null,
+          "state": "index"
+        },
+        {
+          "name": "工信部意见征集入口",
+          "url": "https://www.miit.gov.cn/gzcy/yjzj/index.html",
+          "checkedAt": "2026-12-03T01:23:36.326320+00:00",
+          "purpose": "practice",
+          "stages": [
+            "质量与合规"
+          ],
+          "note": "访问失败，另核新华社原发报道。",
+          "company": null,
+          "state": "error"
+        },
+        {
+          "name": "作业帮智能硬件入口",
+          "url": "https://smart.zuoyebang.com/eduIpad",
+          "checkedAt": "2026-12-03T01:23:36.193048+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "此链接本轮访问失败，其他可读岗位及档案另记。",
+          "company": null,
+          "state": "error"
+        },
+        {
+          "name": "作业帮测试实习生 D111665",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/1685b14b-efca-434a-a37b-268aa8ef4aaa",
+          "checkedAt": "2026-12-03T01:24:53.236576+00:00",
+          "purpose": "practice",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "正文写明参与需求、技术评审与发布验收，未说明品类或硬件业务归属。列为公司共享测试能力线索。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "华为寄修服务用户协议",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+          "checkedAt": "2026-12-03T01:21:55.633761+00:00",
+          "purpose": "practice",
+          "stages": [
+            "服务与生命周期"
+          ],
+          "note": "核对寄修前的用户备份责任，本期补充到文档级同步验证。",
+          "company": null,
+          "state": "read"
+        },
+        {
+          "name": "东方财富转载的立项公示报道",
+          "url": "https://finance.eastmoney.com/a/202612023945417153.html",
+          "checkedAt": "2026-12-03T01:24:23.643809+00:00",
+          "purpose": "practice",
+          "stages": [
+            "质量与合规"
+          ],
+          "note": "交叉核查项目公示数量与时间，主要事实引用新华社。",
+          "company": null,
+          "state": "read"
+        },
+        {
+          "name": "2026届校招-AI产品教研",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "checkedAt": "2026-12-03T01:22:31.236751+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。小学AIGC教育产品，正文未限定设备或学习机团队",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "战区负责人（D111620）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/933c04b2-1a93-4085-9fc5-757be5c604b8",
+          "checkedAt": "2026-12-03T01:22:20.003114+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "经营与组织"
+          ],
+          "note": "同一岗位的职责正文与上次一致。品类出现在行业经验要求中。尚不知该岗位实际负责哪款学习机或是否跨品类；具体价格、人员编制及签核权未披露。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "直播运营负责人",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
+          "checkedAt": "2026-12-03T01:22:21.833643+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "服务与生命周期"
+          ],
+          "note": "同一岗位的职责正文与上次一致。海豚AI一对一教学服务，未提学习硬件销售",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "算法实习生-多模态文档理解",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "checkedAt": "2026-12-03T01:22:19.663885+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。基础研发部教育OCR能力，未说明专属学习机",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "教研实习生（D111629）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/1a72785c-8ca4-4b9b-85e6-e28a2fdc73fb",
+          "checkedAt": "2026-12-03T01:22:14.054044+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统"
+          ],
+          "note": "同一岗位的职责正文与上次一致。说明初中英语教研工作，没有证据说明交付内容用于学习机、硬件固件或指定课程产品。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "题库教研（D111300）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "checkedAt": "2026-12-03T01:22:29.410093+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "2026届春招-供应链运营管培生",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "checkedAt": "2026-12-03T01:22:20.070003+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "服务与生命周期"
+          ],
+          "note": "同一岗位的职责正文与上次一致。正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "供应商管理工程师-硬件方向",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
+          "checkedAt": "2026-12-03T01:22:19.496051+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "服务与生命周期"
+          ],
+          "note": "未能读取该岗位正文，保留原始职责和日期。",
+          "company": "科大讯飞",
+          "state": "error"
+        },
+        {
+          "name": "AI研究院-算法工程师-OCR方向(J14869)",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
+          "checkedAt": "2026-12-03T01:22:19.591122+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "未能读取该岗位正文，保留原始职责和日期。",
+          "company": "科大讯飞",
+          "state": "error"
+        },
+        {
+          "name": "2026届春招-硬件研发工程师",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "checkedAt": "2026-12-03T01:22:22.582476+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。原文明确小猿产品及学习机、学练机业务，未划分具体型号",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "AI研究院-数学教研员（小初）-合肥",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "checkedAt": "2026-12-03T01:22:19.944989+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "未能读取该岗位正文，保留原始职责和日期。",
+          "company": "科大讯飞",
+          "state": "error"
+        },
+        {
+          "name": "中级硬件工程师",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
+          "checkedAt": "2026-12-03T01:22:30.380498+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。消费电子失效分析岗位，未限定学习机",
+          "company": "科大讯飞",
+          "state": "read"
+        },
+        {
+          "name": "深圳-雪球-数学主讲",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ef6d0160-1b60-4a83-9543-ee88d2a71fe2",
+          "checkedAt": "2026-12-03T01:22:31.067319+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期",
+            "经营与组织"
+          ],
+          "note": "同一岗位的职责正文与上次一致。班课讲授与学员反馈迭代，正文未标学习硬件产品。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "渠道运营（D110568）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/5c016df5-2a57-4758-b3e3-4a58eb276ffe",
+          "checkedAt": "2026-12-03T01:22:35.346947+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "服务与生命周期"
+          ],
+          "note": "未能读取该岗位正文，保留原始职责和日期。",
+          "company": "作业帮",
+          "state": "error"
+        },
+        {
+          "name": "消费者BG-中级渠道经理-北京/上海/合肥",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
+          "checkedAt": "2026-12-03T01:22:17.721406+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "服务与生命周期"
+          ],
+          "note": "同一岗位的职责正文与上次一致。消费者业务渠道，未指明学习机产品线",
+          "company": "科大讯飞",
+          "state": "read"
+        },
+        {
+          "name": "算法工程师（D110740）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+          "checkedAt": "2026-12-03T01:22:20.966852+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "note": "同一岗位的职责正文与上次一致。穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "客服专员（D111566）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "checkedAt": "2026-12-03T01:22:19.134093+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "服务与生命周期",
+            "质量与合规"
+          ],
+          "note": "岗位显示停止招聘，关闭原因未知。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "教学负责人（D111532）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ded18605-5a4a-4a18-be4d-1c80e9868175",
+          "checkedAt": "2026-12-03T01:22:16.011157+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "经营与组织",
+            "渠道与销售"
+          ],
+          "note": "同一岗位的职责正文与上次一致。职责覆盖分校教学、招生、续报和教研；未披露学习设备内容责任。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "硬件结构工程师（D110856）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "checkedAt": "2026-12-03T01:22:15.256326+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "质量与合规"
+          ],
+          "note": "岗位显示停止招聘，关闭原因未知。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "作业帮官方招聘",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E9%87%87%E8%B4%AD",
+          "checkedAt": "2026-12-03T01:22:03.831072+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "渠道与销售"
+          ],
+          "note": "核对企业招聘入口的检索结果，仅作线索；职责证据另以已读岗位正文为准。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "作业帮官方招聘",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E5%AD%A6%E4%B9%A0%E6%9C%BA",
+          "checkedAt": "2026-12-03T01:22:05.660823+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "渠道与销售"
+          ],
+          "note": "核对企业招聘入口的检索结果，仅作线索；职责证据另以已读岗位正文为准。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "作业帮官方招聘",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E5%93%81%E7%B1%BB",
+          "checkedAt": "2026-12-03T01:22:07.486881+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "渠道与销售"
+          ],
+          "note": "核对企业招聘入口的检索结果，仅作线索；职责证据另以已读岗位正文为准。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "作业帮官方招聘",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E6%95%99%E7%A0%94",
+          "checkedAt": "2026-12-03T01:22:09.316176+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "渠道与销售"
+          ],
+          "note": "核对企业招聘入口的检索结果，仅作线索；职责证据另以已读岗位正文为准。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "电商运营（D111648）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "checkedAt": "2026-12-03T01:24:49.693683+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "note": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-03T01:21:55.527176+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "作业帮",
+          "state": "read"
+        },
+        {
+          "name": "客服专员（D111566）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "checkedAt": "2026-12-03T01:21:58.184764+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "作业帮",
+          "state": "error"
+        },
+        {
+          "name": "客服专员（D111566）",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/b6a78004-e648-48c8-96fa-6c30c3e6ef83",
+          "checkedAt": "2026-12-03T01:22:19.134093+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。",
+          "company": "作业帮",
+          "state": "index"
+        },
+        {
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-03T01:21:55.970592+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "科大讯飞",
+          "state": "read"
+        },
+        {
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-03T01:21:56.461148+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "猿辅导（小猿）",
+          "state": "read"
+        },
+        {
+          "name": "小天才 · 常见问题",
+          "url": "https://www.okii.com/html/pc/service/service_question.html",
+          "checkedAt": "2026-12-03T01:21:55.592120+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "小天才",
+          "state": "read"
+        },
+        {
+          "name": "华为 · 平板教育空间使用指南",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
+          "checkedAt": "2026-12-03T01:21:56.852927+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "Amazon · Kids Tablets介绍",
+          "url": "https://www.aboutamazon.com/news/devices/new-amazon-kids-tablets",
+          "checkedAt": "2026-12-03T01:21:56.863460+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "Amazon",
+          "state": "read"
+        },
+        {
+          "name": "Amazon · Kindle Kids常见问题",
+          "url": "https://www.aboutamazon.com/news/devices/amazon-kindle-kids-setup-questions-answered",
+          "checkedAt": "2026-12-03T01:21:56.509596+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "Amazon",
+          "state": "read"
+        },
+        {
+          "name": "Amazon 美国设备帮助 · 安全更新承诺",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GF3LDHSB5YM9BYF7?theme=light",
+          "checkedAt": "2026-12-03T01:21:57.455683+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "Amazon",
+          "state": "read"
+        },
+        {
+          "name": "LeapFrog · Tablet family",
+          "url": "https://www.leapfrog.com/en-us/products/tablet-family?bmLocale=en_US",
+          "checkedAt": "2026-12-03T01:22:11.370347+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "LeapFrog",
+          "state": "read"
+        },
+        {
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "checkedAt": "2026-12-03T01:21:56.075383+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "科大讯飞",
+          "state": "read"
+        },
+        {
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-12-03T01:21:55.631873+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "钉钉",
+          "state": "error"
+        },
+        {
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-12-03T01:22:46.500135+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。",
+          "company": "钉钉",
+          "state": "index"
+        },
+        {
+          "name": "钉钉基本功能隐私权政策",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-12-03T01:21:55.736550+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。",
+          "company": "钉钉",
+          "state": "index"
+        },
+        {
+          "name": "AI 听记服务使用规则",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+          "checkedAt": "2026-12-03T01:21:55.917232+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。",
+          "company": "钉钉",
+          "state": "index"
+        },
+        {
+          "name": "文石帮助 · 阅读数据同步和备份",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2026-12-03T01:22:11.402685+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "文石 BOOX",
+          "state": "read"
+        },
+        {
+          "name": "文石帮助 · 手写笔记同步",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "checkedAt": "2026-12-03T01:22:10.791806+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "文石 BOOX",
+          "state": "read"
+        },
+        {
+          "name": "IT之家整理掌阅 SmartOS 2.4 更新说明",
+          "url": "https://m.ithome.com/html/811360.htm",
+          "checkedAt": "2026-12-03T01:21:56.079997+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "掌阅",
+          "state": "read"
+        },
+        {
+          "name": "华为儿童手表上课禁用异常排查",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00734120/",
+          "checkedAt": "2026-12-03T01:21:57.385826+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为儿童手表设置上课禁用",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2026-12-03T01:21:57.399345+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为儿童手表使用 SOS 功能",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+          "checkedAt": "2026-12-03T01:22:08.751276+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "有道（公司财报）",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202611190400PR_NEWS_USPRX____CN02238-1",
+          "checkedAt": "2026-12-03T01:22:11.462215+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "网易有道",
+          "state": "read"
+        },
+        {
+          "name": "网易三季度投资者演示 · 有道业务页",
+          "url": "https://ir.netease.com/static-files/4ce9997f-f8b2-4df7-a71e-a754261a5fb4",
+          "checkedAt": "2026-12-03T01:22:01.895331+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "网易有道",
+          "state": "error"
+        },
+        {
+          "name": "有道 2025 年报 · 附注 2(n)(ii)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm",
+          "checkedAt": "2026-12-03T01:22:05.191363+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "网易有道",
+          "state": "error"
+        },
+        {
+          "name": "有道 2025 年报 · 附注 2(n)(ii)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm",
+          "checkedAt": "2026-12-03T01:22:51.649819+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前读取不足以复核全部有效锚点，保留此前有效日期。",
+          "company": "网易有道",
+          "state": "index"
+        },
+        {
+          "name": "华为儿童手表 5 活力版 · 产品页与脚注",
+          "url": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
+          "checkedAt": "2026-12-03T01:21:59.393875+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "checkedAt": "2026-12-03T01:22:06.528667+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "Plaud",
+          "state": "error"
+        },
+        {
+          "name": "在子女的 Apple Watch 上开始使用“课堂时间”",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-12-03T01:21:58.165298+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "当前直接访问未读到可用正文。",
+          "company": "Apple",
+          "state": "error"
+        },
+        {
+          "name": "在子女的 Apple Watch 上开始使用“课堂时间”",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-12-03T01:22:46.394509+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "Apple",
+          "state": "read"
+        },
+        {
+          "name": "全景智记辅助笔记记录",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
+          "checkedAt": "2026-12-03T01:21:59.748583+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为 · 寄修服务用户协议",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+          "checkedAt": "2026-12-03T01:21:58.282013+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为 · 平板产品维修指引",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
+          "checkedAt": "2026-12-03T01:22:00.036482+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "本次实际读取内容覆盖既有事实及适用条件。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+          "checkedAt": "2026-12-03T01:21:56.582360+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "支持文档提供了单份笔记同步异常时的上传端操作。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "name": "华为",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+          "checkedAt": "2026-12-03T01:21:56.599797+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "华为说明同一账号开启笔记同步的设备会同步删除数据。",
+          "company": "华为",
+          "state": "read"
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos",
+          "name": "RSS 正文抓取",
+          "purpose": "news",
+          "stages": [
+            "研发与系统"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-03T01:22:11.490095+00:00",
+          "note": "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/12/02/windows-10-11-arm-on-rockchip-rk3576-boards-with-open-uefi-firmware-gpu-and-npu-drivers-maskrom-installer",
+          "name": "RSS 正文抓取",
+          "purpose": "news",
+          "stages": [
+            "研发与系统"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-03T01:22:11.490095+00:00",
+          "note": "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/12/01/geniatech-apc3588-v2-edge-ai-box-combines-rockchip-rk3588-soc-and-rk1828-llm-accelerator-card",
+          "name": "RSS 正文抓取",
+          "purpose": "news",
+          "stages": [
+            "研发与系统"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-03T01:22:11.490095+00:00",
+          "note": "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0",
+          "name": "RSS 正文抓取",
+          "purpose": "news",
+          "stages": [
+            "研发与系统"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-03T01:22:11.490095+00:00",
+          "note": "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04",
+          "name": "RSS 正文抓取",
+          "purpose": "news",
+          "stages": [
+            "研发与系统"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-03T01:22:11.490095+00:00",
+          "note": "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+        }
+      ],
+      "failedSources": [
+        "访问失败，另核新华社原发报道。",
+        "此链接本轮访问失败，其他可读岗位及档案另记。",
+        "未能读取该岗位正文，保留原始职责和日期。",
+        "当前直接访问未读到可用正文。",
+        "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+      ],
+      "knownGaps": [
+        "工信部公示入口直连失败；最终标准内容、生效范围及实施日期待正式文件。",
+        "已复核内存研究机构公开简报摘要和美国 DRAM 案公开记录；终端 LPDDR 料号报价、配额及新的实体裁判仍缺直接依据。",
+        "华为笔记文档提出逐篇排查方法，关机前最后一笔是否同步仍需获授权的实机模拟；作业帮图书分仓机制在学习机业务上的适用范围尚待核对。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 8,
+          "publisherGroups": [
+            "Home Assistant",
+            "Tesla Robotaxi Tracker",
+            "The Information",
+            "小米",
+            "新华社",
+            "苹果",
+            "路透社",
+            "高通"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小天才",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 53
+      },
+      "successfulScan": true,
+      "completedAt": "2026-12-03T01:27:09.824934+00:00",
+      "reviewedCount": 5,
+      "selectedCount": 5
     }
   ]
 }

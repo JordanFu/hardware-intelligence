@@ -1,6 +1,90 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-03",
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-03T01:27:09.826762+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d03-xh",
+        "d03-r0",
+        "d03-ha"
+      ],
+      "developmentKeys": [
+        [
+          "d03-xh",
+          "initial"
+        ],
+        [
+          "d03-r0",
+          "initial"
+        ],
+        [
+          "d03-ha",
+          "initial"
+        ]
+      ],
+      "reviewedCount": 5,
+      "failedSources": [
+        "访问失败，另核新华社原发报道。",
+        "此链接本轮访问失败，其他可读岗位及档案另记。",
+        "未能读取该岗位正文，保留原始职责和日期。",
+        "当前直接访问未读到可用正文。",
+        "本次抓取失败：curl: (56) The requested URL returned error: 403\n"
+      ],
+      "coverage": "核对人形机器人伦理设计标准立项公示的原发报道、智能家居适配发布分工、小米影像沟通会及元器件供应线索；复核学习设备笔记同步文档和三家教育企业岗位。",
+      "knownGaps": [
+        "工信部公示入口直连失败；最终标准内容、生效范围及实施日期待正式文件。",
+        "已复核内存研究机构公开简报摘要和美国 DRAM 案公开记录；终端 LPDDR 料号报价、配额及新的实体裁判仍缺直接依据。",
+        "华为笔记文档提出逐篇排查方法，关机前最后一笔是否同步仍需获授权的实机模拟；作业帮图书分仓机制在学习机业务上的适用范围尚待核对。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 8,
+          "publisherGroups": [
+            "Home Assistant",
+            "Tesla Robotaxi Tracker",
+            "The Information",
+            "小米",
+            "新华社",
+            "苹果",
+            "路透社",
+            "高通"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小天才",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 53
+      }
+    },
+    {
       "id": "daily-2026-12-02",
       "date": "2026-12-02",
       "generatedAt": "2026-12-02T10:42:27.558525+00:00",
