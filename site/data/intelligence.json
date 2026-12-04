@@ -1,8 +1,208 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2026-12-03T01:27:09.824934+00:00",
+  "lastCompletedAt": "2026-12-04T11:37:48.536705+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "d04-r2",
+      "eventId": "d04-r2",
+      "developmentId": "initial",
+      "titleZh": "人形机器人从展厅走向服务现场，出货量与“能交付的工位”要分开看",
+      "originalTitle": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+      "companies": [
+        "智元机器人",
+        "宇树科技",
+        "优必选",
+        "龙旗科技",
+        "均胜电子"
+      ],
+      "stages": [
+        "研发与系统",
+        "制造与交付",
+        "经营与组织",
+        "渠道与销售"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-03T22:45:39+08:00",
+      "kind": "新闻",
+      "category": "机器人与无人机",
+      "brief": {
+        "lead": "IT之家转述 Counterpoint 追踪数据，2026 年第三季度全球人形机器人出货突破 1.6 万台，全年累计超过 3.8 万台。报道将智元、宇树和优必选列为前三，并提到公园导览、门店服务及工业上下料等场景。",
+        "points": [
+          "出货份额是市场统计口径，不能直接当作已稳定运行的工位数。智元长隆部署和工业合作仍需要分别看交付、上线和生产率证据。",
+          "对学习硬件团队，观察机器人组织时可以把场景方案、现场交付、售后维护和客户验收拆开，避免把发布会数量当作商业化结果。"
+        ]
+      },
+      "boundary": "原文是媒体对研究机构数据的转述，未提供 Counterpoint 原始表格、合同、上线率或单工位生产率。",
+      "meaning": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+      "question": "长隆或工业客户的机器人在交付后由谁负责异常闭环，验收指标是什么？",
+      "eventReason": "人形机器人从展厅走向服务现场，出货量与“能交付的工位”要分开看",
+      "selection": {
+        "scores": {
+          "相关性": 20,
+          "增量信息": 19,
+          "证据质量": 19,
+          "机制清晰": 18,
+          "可行动性": 18
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "IT之家转述 Counterpoint Research 追踪数据。 原文是媒体对研究机构数据的转述，未提供 Counterpoint 原始表格、合同、上线率或单工位生产率。"
+        }
+      },
+      "impactLevel": "industry-wide",
+      "impactReason": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+      "practices": [
+        {
+          "title": "人形机器人从展厅走向服务现场，出货量与“能交付的工位”要分开看",
+          "method": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+          "conditions": "对学习硬件团队，观察机器人组织时可以把场景方案、现场交付、售后维护和客户验收拆开，避免把发布会数量当作商业化结果。",
+          "outcome": "原文是媒体对研究机构数据的转述，未提供 Counterpoint 原始表格、合同、上线率或单工位生产率。",
+          "boundary": "原文是媒体对研究机构数据的转述，未提供 Counterpoint 原始表格、合同、上线率或单工位生产率。",
+          "nextCheck": "长隆或工业客户的机器人在交付后由谁负责异常闭环，验收指标是什么？",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "经营与组织",
+            "渠道与销售"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "organization": [
+        {
+          "title": "人形机器人从展厅走向服务现场，出货量与“能交付的工位”要分开看",
+          "kind": "研究问题",
+          "observation": "IT之家转述 Counterpoint 追踪数据，2026 年第三季度全球人形机器人出货突破 1.6 万台，全年累计超过 3.8 万台。报道将智元、宇树和优必选列为前三，并提到公园导览、门店服务及工业上下料等场景。",
+          "implication": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+          "boundary": "原文是媒体对研究机构数据的转述，未提供 Counterpoint 原始表格、合同、上线率或单工位生产率。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "IT之家转述 Counterpoint Research 追踪数据。",
+          "sourceUrl": "https://www.ithome.com/1/036/682.htm",
+          "locator": "正文首段、厂商份额及场景段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/036/682.htm",
+          "publisherGroup": "IT之家",
+          "name": "IT之家",
+          "publishedAt": "2026-12-03T22:45:39+08:00",
+          "role": "media",
+          "textHash": "b10c2f1dbe32ad96e25ed8d377129cc475e1e20aba9e3aa3a1d5f24e57550617",
+          "readAt": "2026-12-04T01:47:00.278382+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 94,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-04T11:37:48.513874+00:00",
+      "sourceDate": "2026-12-03T22:45:39+08:00",
+      "date": "2026-12-03T22:45:39+08:00",
+      "title": "人形机器人从展厅走向服务现场，出货量与“能交付的工位”要分开看",
+      "summary": "IT之家转述 Counterpoint 追踪数据，2026 年第三季度全球人形机器人出货突破 1.6 万台，全年累计超过 3.8 万台。报道将智元、宇树和优必选列为前三，并提到公园导览、门店服务及工业上下料等场景。"
+    },
+    {
+      "id": "d04-r3",
+      "eventId": "d04-r3",
+      "developmentId": "initial",
+      "titleZh": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+      "originalTitle": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
+      "companies": [
+        "华为"
+      ],
+      "stages": [
+        "研发与系统",
+        "质量与合规",
+        "需求与规划",
+        "服务与生命周期"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-03T15:23:44+08:00",
+      "kind": "新闻",
+      "category": "可穿戴与眼镜",
+      "brief": {
+        "lead": "IT之家读取到 WATCH 6 系列 HarmonyOS 7.0.0.115 SP15 推送，版本约 704.88MB。微信来电、实况窗、高德地图和应用搜索等功能均带有手机系统或运动健康应用版本条件。",
+        "points": [
+          "这类功能实际交付跨越手表、配对手机和运动健康服务。测试单应记录三端版本，而不是只写手表固件已升级。",
+          "学习手表或录音设备若依赖手机端服务，售后要先判断是固件、配套 App 还是账号与云端条件，分别保留复现步骤。"
+        ]
+      },
+      "boundary": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
+      "meaning": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
+      "question": "同一功能失败时，客服能否从设备、手机、App 三端版本日志定位责任环节？",
+      "eventReason": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 18,
+          "可行动性": 18
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "IT之家更新正文列出配对条件。 媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。"
+        }
+      },
+      "practices": [
+        {
+          "title": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+          "method": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
+          "conditions": "学习手表或录音设备若依赖手机端服务，售后要先判断是固件、配套 App 还是账号与云端条件，分别保留复现步骤。",
+          "outcome": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
+          "boundary": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
+          "nextCheck": "同一功能失败时，客服能否从设备、手机、App 三端版本日志定位责任环节？",
+          "stages": [
+            "研发与系统",
+            "质量与合规",
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "IT之家更新正文列出配对条件。",
+          "sourceUrl": "https://www.ithome.com/1/036/646.htm",
+          "locator": "更新内容列表"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/036/646.htm",
+          "publisherGroup": "华为 WATCH 6",
+          "name": "华为 WATCH 6",
+          "publishedAt": "2026-12-03T15:23:44+08:00",
+          "role": "media",
+          "textHash": "e5e3478265effc4741daf95ccf1566785f88cb4711bd4d60465e93eda030af09",
+          "readAt": "2026-12-04T01:47:00.286097+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 91,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-04T11:37:48.514348+00:00",
+      "sourceDate": "2026-12-03T15:23:44+08:00",
+      "date": "2026-12-03T15:23:44+08:00",
+      "title": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+      "summary": "IT之家读取到 WATCH 6 系列 HarmonyOS 7.0.0.115 SP15 推送，版本约 704.88MB。微信来电、实况窗、高德地图和应用搜索等功能均带有手机系统或运动健康应用版本条件。"
+    },
     {
       "id": "d03-r0",
       "eventId": "d03-r0",
@@ -352,6 +552,100 @@
       "summary": "集邦统计，三季度五家上市 NAND 厂商的合计营收超过 862.5 亿美元，较上季度增长 25.2%。机构把主要动力归于企业级固态硬盘需求，同时观察到部分消费应用走弱。"
     },
     {
+      "id": "d04-memory",
+      "eventId": "d04-memory",
+      "developmentId": "initial",
+      "titleZh": "DRAM 制程路线在变，短期学习硬件采购先盯可交付位元与料号",
+      "originalTitle": "DRAM Industry Transformation: PUA and 3D DRAM",
+      "companies": [
+        "TrendForce",
+        "DRAM 供应商"
+      ],
+      "stages": [
+        "供应链与采购",
+        "制造与交付",
+        "质量与合规",
+        "经营与组织"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-02",
+      "kind": "新闻",
+      "category": "供应链与采购",
+      "brief": {
+        "lead": "TrendForce 12 月公开简报指出，DRAM 产业持续推进 PUA 与 3D DRAM 等技术路线，但新制程形成可用位元供给需要较长周期，短期供给仍受产能爬坡和资本投入节奏影响。",
+        "points": [
+          "技术路线图不能直接替代采购承诺。学习机、词典笔或录音设备要把内存类型、容量、封装、替代料号和交期逐项核对。",
+          "经营复盘时将供应商路线、已验证样品和量产批次分开记录，避免把“准备扩产”写成当前可供货。"
+        ]
+      },
+      "boundary": "本轮读取的是公开摘要，不含付费全文、具体 LPDDR 订单、客户配额和终端报价，不能据此判断单一产品成本变化。",
+      "meaning": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
+      "question": "哪一个替代料号已经完成样品、可靠性和量产验证？",
+      "eventReason": "DRAM 制程路线在变，短期学习硬件采购先盯可交付位元与料号",
+      "selection": {
+        "scores": {
+          "相关性": 20,
+          "增量信息": 18,
+          "证据质量": 18,
+          "机制清晰": 19,
+          "可行动性": 18
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "TrendForce 公开页面对 PU A 与 3D DRAM 的长期方向作出判断。 本轮读取的是公开摘要，不含付费全文、具体 LPDDR 订单、客户配额和终端报价，不能据此判断单一产品成本变化。"
+        }
+      },
+      "impactLevel": "industry-wide",
+      "impactReason": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
+      "practices": [
+        {
+          "title": "DRAM 制程路线在变，短期学习硬件采购先盯可交付位元与料号",
+          "method": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
+          "conditions": "经营复盘时将供应商路线、已验证样品和量产批次分开记录，避免把“准备扩产”写成当前可供货。",
+          "outcome": "本轮读取的是公开摘要，不含付费全文、具体 LPDDR 订单、客户配额和终端报价，不能据此判断单一产品成本变化。",
+          "boundary": "本轮读取的是公开摘要，不含付费全文、具体 LPDDR 订单、客户配额和终端报价，不能据此判断单一产品成本变化。",
+          "nextCheck": "哪一个替代料号已经完成样品、可靠性和量产验证？",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "质量与合规",
+            "经营与组织"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "TrendForce 公开页面对 PU A 与 3D DRAM 的长期方向作出判断。",
+          "sourceUrl": "https://www.trendforce.com/research/download/RP261202OI",
+          "locator": "公开摘要与制程路线段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.trendforce.com/research/download/RP261202OI",
+          "publisherGroup": "TrendForce",
+          "name": "TrendForce",
+          "publishedAt": "2026-12-02",
+          "role": "official",
+          "textHash": "b1e11f94191fcd994f3cbb78572e2d58fde4925e0ecd98c9b908d32c770ab9ef",
+          "readAt": "2026-12-04T01:23:25.849368+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 93,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-04T11:37:48.515558+00:00",
+      "sourceDate": "2026-12-02",
+      "date": "2026-12-02",
+      "title": "DRAM 制程路线在变，短期学习硬件采购先盯可交付位元与料号",
+      "summary": "TrendForce 12 月公开简报指出，DRAM 产业持续推进 PUA 与 3D DRAM 等技术路线，但新制程形成可用位元供给需要较长周期，短期供给仍受产能爬坡和资本投入节奏影响。"
+    },
+    {
       "id": "d02-dram",
       "eventId": "d02-dram",
       "developmentId": "initial",
@@ -625,6 +919,109 @@
       "date": "2026-12-01",
       "title": "做天猫店和做京东自营，渠道运营交付的是同一件事吗？",
       "summary": "作业帮在同一份图书电商招聘说明中分列天猫和京东自营。天猫部分强调独立经营店铺并跟踪推广效率、退款和利润，京东部分明确对接平台采销，并跟进采购订单、预约到仓和分仓可售。"
+    },
+    {
+      "id": "d04-ha",
+      "eventId": "d04-ha",
+      "developmentId": "initial",
+      "titleZh": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+      "originalTitle": "New integrations now go to the Home Assistant Marketplace",
+      "companies": [
+        "Home Assistant"
+      ],
+      "stages": [
+        "研发与系统",
+        "服务与生命周期",
+        "经营与组织",
+        "质量与合规"
+      ],
+      "domestic": true,
+      "publishedAt": "2026-12-01",
+      "kind": "新闻",
+      "category": "智能家居",
+      "brief": {
+        "lead": "Home Assistant 说明新集成默认进入内置 Marketplace，Core 由团队主动策展与邀请。官方解释原有审核积压，作者可以自行安排 Marketplace 的发布日程。",
+        "points": [
+          "这不是把兼容性责任消失，而是把发布、发现和维护拆成不同交付物。平台仍需说明用户如何发现集成、更新是否顺畅、出现故障时谁修复。",
+          "硬件厂商接入平台时，至少要跑一条普通用户路径：首次发现、安装、首次使用、升级和异常回退。每一步都要有责任方和证据。"
+        ]
+      },
+      "boundary": "官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。",
+      "meaning": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
+      "question": "用户搜不到设备时，是发布者元数据、平台索引还是设备发现协议出了问题？",
+      "eventReason": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+      "selection": {
+        "scores": {
+          "相关性": 20,
+          "增量信息": 19,
+          "证据质量": 19,
+          "机制清晰": 19,
+          "可行动性": 18
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "Home Assistant 贡献者博客明确说明新集成进入 Marketplace 的规则。 官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。"
+        }
+      },
+      "practices": [
+        {
+          "title": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+          "method": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
+          "conditions": "硬件厂商接入平台时，至少要跑一条普通用户路径：首次发现、安装、首次使用、升级和异常回退。每一步都要有责任方和证据。",
+          "outcome": "官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。",
+          "boundary": "官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。",
+          "nextCheck": "用户搜不到设备时，是发布者元数据、平台索引还是设备发现协议出了问题？",
+          "stages": [
+            "研发与系统",
+            "服务与生命周期",
+            "经营与组织",
+            "质量与合规"
+          ],
+          "evidenceLevel": "实践线索",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "organization": [
+        {
+          "title": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+          "kind": "已披露机制",
+          "observation": "Home Assistant 说明新集成默认进入内置 Marketplace，Core 由团队主动策展与邀请。官方解释原有审核积压，作者可以自行安排 Marketplace 的发布日程。",
+          "implication": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
+          "boundary": "官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Home Assistant 贡献者博客明确说明新集成进入 Marketplace 的规则。",
+          "sourceUrl": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "locator": "公告开头及 Why 段"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "publisherGroup": "Home Assistant",
+          "name": "Home Assistant",
+          "publishedAt": "2026-12-01",
+          "role": "official",
+          "textHash": "9d6908847f206e9e788b7716d265e788adbc3fc471c3d026d204482e77caba0e",
+          "readAt": "2026-12-04T01:23:25.779193+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 95,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-04T11:37:48.515029+00:00",
+      "sourceDate": "2026-12-01",
+      "date": "2026-12-01",
+      "title": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+      "summary": "Home Assistant 说明新集成默认进入内置 Marketplace，Core 由团队主动策展与邀请。官方解释原有审核积压，作者可以自行安排 Marketplace 的发布日程。"
     },
     {
       "id": "d01-mof",
@@ -22103,6 +22500,34 @@
   ],
   "events": [
     {
+      "id": "d04-r2",
+      "representativeId": "d04-r2",
+      "itemIds": [
+        "d04-r2"
+      ],
+      "publisherGroups": [
+        "IT之家"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d04-r3",
+      "representativeId": "d04-r3",
+      "itemIds": [
+        "d04-r3"
+      ],
+      "publisherGroups": [
+        "华为 WATCH 6"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
       "id": "d03-r0",
       "representativeId": "d03-r0",
       "itemIds": [
@@ -22159,6 +22584,20 @@
       "selected": true
     },
     {
+      "id": "d04-memory",
+      "representativeId": "d04-memory",
+      "itemIds": [
+        "d04-memory"
+      ],
+      "publisherGroups": [
+        "TrendForce"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
       "id": "d02-dram",
       "representativeId": "d02-dram",
       "itemIds": [
@@ -22194,6 +22633,20 @@
       ],
       "publisherGroups": [
         "作业帮官方招聘"
+      ],
+      "developmentIds": [
+        "initial"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d04-ha",
+      "representativeId": "d04-ha",
+      "itemIds": [
+        "d04-ha"
+      ],
+      "publisherGroups": [
+        "Home Assistant"
       ],
       "developmentIds": [
         "initial"
@@ -25493,105 +25946,6 @@
     }
   ],
   "runs": [
-    {
-      "coverage": "本轮专项核对理想汽车两份历史采访报道及鸿海当期签约公告，补充团队协作深读。",
-      "sourceChecks": [
-        {
-          "url": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
-          "company": "理想汽车",
-          "name": "晚点 Auto 原创报道（新浪刊载）",
-          "purpose": "practice",
-          "stages": [
-            "经营与组织",
-            "需求与规划",
-            "研发与系统",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-18T01:49:56.533562+00:00",
-          "note": "核对正文的责任接口、适用时期与已披露范围。"
-        },
-        {
-          "url": "https://www.36kr.com/p/3877919172047111",
-          "company": "理想汽车",
-          "name": "36氪汽车 · 肖漫",
-          "purpose": "practice",
-          "stages": [
-            "经营与组织",
-            "需求与规划",
-            "研发与系统",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-18T01:49:56.533562+00:00",
-          "note": "核对正文的责任接口、适用时期与已披露范围。"
-        },
-        {
-          "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2157",
-          "company": "鸿海",
-          "name": "鸿海科技集团新闻稿",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "经营与组织",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-11-18T01:49:56.533562+00:00",
-          "note": "核对正文的责任接口、适用时期与已披露范围。",
-          "readId": "day18-foxconn",
-          "publishedAt": "2026-11-17",
-          "publisherGroup": "鸿海",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "公告明确区分签约、交割条件及双方要移交的客户服务范围。",
-            "anchor": "確保客戶服務不中斷及團隊穩定"
-          }
-        }
-      ],
-      "knownGaps": [
-        "本轮为组织专题更新，日报完整新闻与招聘覆盖仍待补查。",
-        "国内公司 0/3",
-        "官方招聘公司 0/2",
-        "近期新闻正文审读 1/6",
-        "新闻发布方 1/3"
-      ],
-      "failedSources": [],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": false,
-          "bodyCount": 1,
-          "publisherGroups": [
-            "鸿海"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": false,
-        "companies": [],
-        "stages": [
-          "供应链与采购",
-          "制造与交付",
-          "服务与生命周期",
-          "渠道与销售",
-          "经营与组织",
-          "需求与规划"
-        ],
-        "recruitmentCompanies": [],
-        "gaps": [
-          "国内公司 0/3",
-          "官方招聘公司 0/2",
-          "近期新闻正文审读 1/6",
-          "新闻发布方 1/3"
-        ],
-        "usableSources": 3
-      },
-      "successfulScan": true,
-      "completedAt": "2026-11-18T01:49:56.828314+00:00",
-      "reviewedCount": 2,
-      "selectedCount": 2
-    },
     {
       "sourceChecks": [
         {
@@ -58657,6 +59011,207 @@
       "completedAt": "2026-12-03T01:27:09.824934+00:00",
       "reviewedCount": 5,
       "selectedCount": 5
+    },
+    {
+      "coverage": "本轮实际读取 4 篇新正文，覆盖人形机器人服务与工业交付、可穿戴跨端升级、智能家居集成治理、DRAM 供应链路线；同时保留既有扫描失败和未决案件记录。",
+      "sourceChecks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/682.htm",
+          "checkedAt": "2026-12-04T01:47:00.278382+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "经营与组织",
+            "渠道与销售"
+          ],
+          "note": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+          "company": null,
+          "state": "read",
+          "readId": "d04-r2",
+          "publishedAt": "2026-12-03T22:45:39+08:00",
+          "publisherGroup": "IT之家",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
+            "anchor": "全球人形机器人市场在 2026 年第三季度延续扩张态势"
+          }
+        },
+        {
+          "name": "华为 WATCH 6",
+          "url": "https://www.ithome.com/1/036/646.htm",
+          "checkedAt": "2026-12-04T01:47:00.286097+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "质量与合规",
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "note": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
+          "company": null,
+          "state": "read",
+          "readId": "d04-r3",
+          "publishedAt": "2026-12-03T15:23:44+08:00",
+          "publisherGroup": "华为 WATCH 6",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
+            "anchor": "支持微信来电接听和挂断"
+          }
+        },
+        {
+          "name": "Home Assistant",
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "checkedAt": "2026-12-04T01:23:25.779193+00:00",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "服务与生命周期",
+            "经营与组织",
+            "质量与合规"
+          ],
+          "note": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
+          "company": null,
+          "state": "read",
+          "readId": "d04-ha",
+          "publishedAt": "2026-12-01",
+          "publisherGroup": "Home Assistant",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
+            "anchor": "Marketplace"
+          }
+        },
+        {
+          "name": "TrendForce",
+          "url": "https://www.trendforce.com/research/download/RP261202OI",
+          "checkedAt": "2026-12-04T01:23:25.849368+00:00",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "质量与合规",
+            "经营与组织"
+          ],
+          "note": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
+          "company": null,
+          "state": "read",
+          "readId": "d04-memory",
+          "publishedAt": "2026-12-02",
+          "publisherGroup": "TrendForce",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
+            "anchor": "3D DRAM"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/036/682.htm",
+          "name": "IT之家·Counterpoint 人形机器人",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "经营与组织",
+            "渠道与销售"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-04T08:40:00+08:00",
+          "note": "已读取正文，保留研究机构转述与出货、部署、工位证据边界。",
+          "company": "IT之家·Counterpoint 人形机器人"
+        },
+        {
+          "url": "https://www.ithome.com/1/036/646.htm",
+          "name": "IT之家·华为 WATCH 6 更新",
+          "purpose": "news",
+          "stages": [
+            "研发与系统",
+            "质量与合规",
+            "需求与规划",
+            "服务与生命周期"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-04T08:40:00+08:00",
+          "note": "已读取更新正文，记录配对手机和运动健康服务版本条件。",
+          "company": "IT之家·华为 WATCH 6 更新"
+        },
+        {
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "name": "Home Assistant Contributors",
+          "purpose": "practice",
+          "stages": [
+            "研发与系统",
+            "服务与生命周期",
+            "经营与组织",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-04T08:40:00+08:00",
+          "note": "已读取官方说明，记录 Marketplace、Core 策展和发现路径边界。",
+          "company": "Home Assistant Contributors"
+        },
+        {
+          "url": "https://www.trendforce.com/research/download/RP261202OI",
+          "name": "TrendForce DRAM brief",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "质量与合规",
+            "经营与组织"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-04T08:40:00+08:00",
+          "note": "已读取公开摘要，未将付费全文和终端订单写成已知事实。",
+          "company": "TrendForce DRAM brief"
+        }
+      ],
+      "failedSources": [],
+      "knownGaps": [
+        "Counterpoint 数据由 IT之家转述，尚缺原始表格、合同、上线率和工位生产率。",
+        "华为 WATCH 6 兼容条件来自媒体更新正文，尚缺官方全量推送与异常率。",
+        "TrendForce 本轮读取公开摘要，LPDDR 料号、客户配额和终端报价仍未知。",
+        "国内公司 0/3",
+        "官方招聘公司 0/2",
+        "近期新闻正文审读 1/6",
+        "新闻发布方 1/3"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": false,
+          "bodyCount": 1,
+          "publisherGroups": [
+            "IT之家"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [],
+        "gaps": [
+          "国内公司 0/3",
+          "官方招聘公司 0/2",
+          "近期新闻正文审读 1/6",
+          "新闻发布方 1/3"
+        ],
+        "usableSources": 8
+      },
+      "successfulScan": true,
+      "completedAt": "2026-12-04T11:37:48.536705+00:00",
+      "reviewedCount": 4,
+      "selectedCount": 4
     }
   ]
 }
