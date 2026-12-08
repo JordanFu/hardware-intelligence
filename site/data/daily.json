@@ -1,6 +1,64 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-08",
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T00:42:53.009378+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d08-news-14"
+      ],
+      "developmentKeys": [
+        [
+          "d08-news-14",
+          "initial"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [],
+      "coverage": "实际审读6篇近72小时新闻正文，跨小米、Bambu Lab、Tom’s Hardware、Android Authority、Chosun Biz、汇顶等发布组；招聘与知识复核尚待完成。",
+      "knownGaps": [
+        "GSE30 官方规格书、认证与量产机型待核。",
+        "三家国内公司与两家招聘正文覆盖仍不足。",
+        "知识实践与学习硬件复核仍待处理。",
+        "国内公司 1/3",
+        "官方招聘公司 0/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 6,
+          "publisherGroups": [
+            "Android Authority",
+            "Bambu Lab",
+            "Chosun Biz",
+            "IT之家",
+            "Tom’s Hardware",
+            "小米"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "小米"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "质量与合规"
+        ],
+        "recruitmentCompanies": [],
+        "gaps": [
+          "国内公司 1/3",
+          "官方招聘公司 0/2"
+        ],
+        "usableSources": 7
+      }
+    },
+    {
       "id": "daily-2026-12-07",
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T10:42:26.859169+00:00",
