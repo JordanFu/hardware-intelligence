@@ -6172,6 +6172,42 @@
           "note": "华为说明同一账号开启笔记同步的设备会同步删除数据。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-08T00:45:44.888532+00:00",
+      "summary": "复查作业帮、科大讯飞和猿辅导三家学习硬件资料的一个公开来源，保留未覆盖来源与岗位职责缺口。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-08T00:45:31.065383+00:00",
+          "state": "body",
+          "note": "实际读取该档案一项来源正文；其他来源和岗位归属仍待核。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-08T00:45:31.630861+00:00",
+          "state": "body",
+          "note": "实际读取该档案一项来源正文；其他来源和岗位归属仍待核。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-08T00:45:32.323335+00:00",
+          "state": "body",
+          "note": "实际读取该档案一项来源正文；其他来源和岗位归属仍待核。"
+        }
+      ]
     }
   ],
   "history": [
