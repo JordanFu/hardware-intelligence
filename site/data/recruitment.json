@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T01:27:10.113883+00:00",
+  "checkedAt": "2026-12-10T10:39:55.236769+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -824,8 +824,8 @@
       ],
       "id": "job-f3f120078f21d7a5",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
-      "sourceHash": "f2c9c0e600c256dff712d44db80470277345457fe3a8c39785829548c1ec2850",
+      "lastSeen": "2026-12-10T10:39:55.236769+00:00",
+      "sourceHash": "7056e7e13deeab712e8b292e4078f3fcbf5495fa5db91f17b634a6486c4efcc4",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -1221,7 +1221,7 @@
       "scopeNote": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机",
       "id": "job-64eaead4b243a34c",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-10T10:39:55.236769+00:00",
       "sourceHash": "d367fee8f52072da2786051fc233e03f2d8bd9886ef73c5619bfbf8fe35f8c33",
       "change": "持续可见",
       "versions": [
@@ -1613,8 +1613,8 @@
       "scopeNote": "海豚AI一对一教学服务，未提学习硬件销售",
       "id": "job-1aaf56ee506f9b32",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
-      "sourceHash": "8aefda4323896674aa510d202168aad57e7cba4cd5e58eb1688b62e1ff678656",
+      "lastSeen": "2026-12-10T10:39:55.236769+00:00",
+      "sourceHash": "4f1d89e4810dd78a4e8450d3722510959ed7f7e7a1467d0a7df0f5019056b357",
       "change": "持续可见",
       "versions": [
         {
@@ -2310,9 +2310,9 @@
       "scopeNote": "职责明确为教辅和图书渠道，岗位中分列天猫和京东两个方向。单人是否兼任、学习机渠道职责及价格签核权限均未知。",
       "id": "job-4612c779c243b94d",
       "firstSeen": "2026-12-03T01:27:10.113883+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
-      "sourceHash": "7ad1bf1f6eb521dc69af5614c0aeb25de21d3acdd9b6f9935d3291e1cd389ba6",
-      "change": "首次收录基线",
+      "lastSeen": "2026-12-10T10:39:55.236769+00:00",
+      "sourceHash": "d4a274f2ea03056f9c3a30f314d055e7f69686f0c557ebd20c7ea961a634645d",
+      "change": "持续可见",
       "versions": [
         {
           "observedAt": "2026-12-03T01:27:10.113883+00:00",
@@ -2786,27 +2786,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "安克创新",
-      "state": "partial",
-      "complete": false,
-      "note": "搜索索引有职责，动态页面无列表；不能判断关闭。",
-      "checkedAt": "2026-11-05T10:39:16.176722+00:00"
-    },
-    {
-      "company": "小米",
-      "state": "partial",
-      "complete": false,
-      "note": "旧版官网无日期岗位样本，不代表当前需求。",
-      "checkedAt": "2026-11-05T10:39:16.176722+00:00"
-    },
-    {
-      "company": "DJI 大疆",
-      "state": "partial",
-      "complete": false,
-      "note": "本次索引复核两条既有岗位，未见职责实质改变，非完整目录。",
-      "checkedAt": "2026-11-06T05:43:46.753578+00:00"
-    },
     {
       "company": "安克创新",
       "state": "partial",
@@ -5868,6 +5847,67 @@
         }
       ],
       "checkedAt": "2026-12-03T01:27:10.113883+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "partial",
+      "complete": false,
+      "note": "已复查所列单岗，未获取完整职位目录。",
+      "familyChecks": [
+        {
+          "family": "硬件",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "note": "官网明确显示该职位已停止招聘，原因与其他职位状态未知。",
+          "jobIds": []
+        },
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "note": "图书教辅电商岗位对接采销与供应链，学习机业务归属未披露。",
+          "jobIds": [
+            "job-4612c779c243b94d"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-10T10:39:55.236769+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "已复查所列单岗，未获取完整职位目录。",
+      "familyChecks": [
+        {
+          "family": "供应链",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
+          "note": "正文覆盖消费电子供应商开发与样品交付，具体学习机归属及供应商签核权限未披露。",
+          "jobIds": [
+            "job-64eaead4b243a34c"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-10T10:39:55.236769+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "已复查所列单岗，未获取完整职位目录。",
+      "familyChecks": [
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
+          "note": "课程直播岗位跟踪退款、到课及履约成本，硬件渠道归属未披露。",
+          "jobIds": [
+            "job-1aaf56ee506f9b32"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-10T10:39:55.236769+00:00"
     }
   ],
   "insights": [

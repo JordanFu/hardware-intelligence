@@ -1,6 +1,147 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-10",
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T10:39:55.372746+00:00",
+      "state": "complete",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d10-e3488e907eb1f634",
+        "d10-1861705548c7b6c3"
+      ],
+      "developmentKeys": [
+        [
+          "d10-e3488e907eb1f634",
+          "d10-e3488e907eb1f634"
+        ],
+        [
+          "d10-1861705548c7b6c3",
+          "d10-1861705548c7b6c3"
+        ]
+      ],
+      "reviewedCount": 2,
+      "failedSources": [],
+      "coverage": "审读七篇近期新闻正文，并通过浏览器核查三家公司官方岗位职责及作业帮一条已关闭岗位。",
+      "knownGaps": [
+        "讯飞供应商管理、猿辅导课程直播、作业帮图书教辅渠道的职责可读，具体学习硬件团队归属和决策权限仍需验证。",
+        "DRAM 与 NAND 研究机构统计口径不同，缺 LPDDR 和嵌入式存储的料号报价及交期。",
+        "公开检索未见 26-cv-06345-NW 新的实体裁判。MATCH Act 需核立法进度；CPSC 可见条目需核产品级公告。",
+        "量产质量案例缺异常处置和复验记录，待进一步核对团队实际交付物。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 6,
+          "publisherGroups": [
+            "Bambu Lab",
+            "Counterpoint",
+            "TrendForce",
+            "华为",
+            "小米汽车"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "DJI 大疆",
+          "作业帮",
+          "华为",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 10
+      },
+      "revisions": [
+        {
+          "reason": "晚间浏览器补取三家公司官方岗位正文，更新覆盖检查并保留补跑前版本。",
+          "replacedAt": "2026-12-10T10:39:55.372746+00:00",
+          "edition": {
+            "id": "daily-2026-12-10",
+            "date": "2026-12-10",
+            "generatedAt": "2026-12-10T10:38:37.923311+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d10-e3488e907eb1f634",
+              "d10-1861705548c7b6c3"
+            ],
+            "developmentKeys": [
+              [
+                "d10-e3488e907eb1f634",
+                "d10-e3488e907eb1f634"
+              ],
+              [
+                "d10-1861705548c7b6c3",
+                "d10-1861705548c7b6c3"
+              ]
+            ],
+            "reviewedCount": 2,
+            "failedSources": [],
+            "coverage": "审读七篇近期正文，覆盖库存供给、量产质量、渠道以及产品交付。官方招聘正文待补。",
+            "knownGaps": [
+              "DRAM 与 NAND 研究机构统计口径不同，缺 LPDDR 和嵌入式存储的料号报价及交期。",
+              "公开检索未见 26-cv-06345-NW 新的实体裁判。MATCH Act 需核立法进度；CPSC 可见条目需核产品级公告。",
+              "量产质量案例缺异常处置和复验记录，待进一步核对团队实际交付物。",
+              "官方招聘公司 0/2"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": true,
+                "bodyCount": 6,
+                "publisherGroups": [
+                  "Bambu Lab",
+                  "Counterpoint",
+                  "TrendForce",
+                  "华为",
+                  "小米汽车"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "DJI 大疆",
+                "华为",
+                "小米"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "渠道与销售",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [],
+              "gaps": [
+                "官方招聘公司 0/2"
+              ],
+              "usableSources": 7
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "daily-2026-12-08",
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T00:42:53.009378+00:00",

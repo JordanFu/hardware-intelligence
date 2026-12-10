@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2026-11-30T00:46:55.947968+00:00",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -182,7 +182,7 @@
         }
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -246,7 +246,7 @@
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "猿辅导",
         "小猿",
@@ -711,7 +711,7 @@
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
       "reviewedAt": "2026-11-29T10:46:57.655164+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "钉钉",
         "DingTalk"
@@ -1011,7 +1011,7 @@
         }
       ],
       "updatedAt": "2026-11-27T10:46:43.753209+00:00",
-      "reviewedAt": "2026-11-28T00:50:59.795690+00:00",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -1119,7 +1119,7 @@
       ],
       "updatedAt": "2026-11-27T00:53:06.203863+00:00",
       "reviewedAt": "2026-11-28T00:50:59.795690+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     },
     {
       "id": "apple-family-schooltime",
@@ -6208,6 +6208,78 @@
           "note": "实际读取该档案一项来源正文；其他来源和岗位归属仍待核。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-10T10:39:29.256032+00:00",
+      "summary": "复核作业帮与科大讯飞资料，记录猿辅导和录音设备部分来源读取缺口。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-10T10:38:52.851370+00:00",
+          "state": "body",
+          "note": "品牌页核对了内容、学情数据及硬件研发的组合，实际教学结果和团队决策权未披露。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-10T10:38:53.331649+00:00",
+          "state": "body",
+          "note": "产品页核对了诊断、答疑和互动课入口，实际反馈时延及同条件教学成效未披露。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-10T10:38:53.111007+00:00",
+          "state": "error",
+          "note": "访问失败：curl: (56) The requested URL returned error: 429"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-12-10T10:38:52.843775+00:00",
+          "state": "error",
+          "note": "访问失败：No usable article text; browser/source verification needed"
+        },
+        {
+          "company": "网易有道",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "有道（公司财报）",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202611190400PR_NEWS_USPRX____CN02238-1",
+          "checkedAt": "2026-12-10T10:39:00.699037+00:00",
+          "state": "body",
+          "note": "已读取公司财报转载页，集团财报不能证实单型号词典笔的学习成效。"
+        },
+        {
+          "company": "Plaud",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "checkedAt": "2026-12-10T10:38:58.127829+00:00",
+          "state": "error",
+          "note": "访问失败：curl: (56) The requested URL returned error: 403"
+        }
+      ]
     }
   ],
   "history": [
@@ -10012,6 +10084,48 @@
           ]
         }
       }
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "reviewed",
+      "assessment": "品牌页核对了内容、学情数据及硬件研发的组合，实际教学结果和团队决策权未披露。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "reviewed",
+      "assessment": "产品页核对了诊断、答疑和互动课入口，实际反馈时延及同条件教学成效未披露。",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "error",
+      "assessment": "访问失败：curl: (56) The requested URL returned error: 429",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "error",
+      "assessment": "访问失败：No usable article text; browser/source verification needed",
+      "changes": {}
+    },
+    {
+      "profileId": "youdao-pen",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "reviewed",
+      "assessment": "已读取公司财报转载页，集团财报不能证实单型号词典笔的学习成效。",
+      "changes": {}
+    },
+    {
+      "profileId": "plaud-notepin-s",
+      "reviewedAt": "2026-12-10T10:39:29.256032+00:00",
+      "status": "error",
+      "assessment": "访问失败：curl: (56) The requested URL returned error: 403",
+      "changes": {}
     }
   ],
   "reference": {
