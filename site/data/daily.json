@@ -1,6 +1,142 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-11",
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T00:43:10.331039+00:00",
+      "state": "complete",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d11-d11-spot",
+        "d11-d180ec16a3007d6b"
+      ],
+      "developmentKeys": [
+        [
+          "d11-d11-spot",
+          "d11-d11-spot"
+        ],
+        [
+          "d11-d180ec16a3007d6b",
+          "d11-d180ec16a3007d6b"
+        ]
+      ],
+      "reviewedCount": 2,
+      "failedSources": [],
+      "coverage": "审读近期供需、终端发布、渠道与制造正文，并记录岗位查阅范围。",
+      "knownGaps": [
+        "NAND 晶圆现货与 LPDDR、嵌入式存储合约之间缺少逐料号可比报价。",
+        "DRAM 民事案公开索引提示答辩动向，待核原始文件，未见可验证的实体判决。",
+        "跨团队原型案例缺生产工时、使用周期及复用率的实测。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 6,
+          "publisherGroups": [
+            "Bambu Lab",
+            "IT之家",
+            "TrendForce",
+            "小米"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 10
+      },
+      "revisions": [
+        {
+          "reason": "当天覆盖不足，补跑通过后更新；保留原版。",
+          "replacedAt": "2026-12-11T00:43:10.331039+00:00",
+          "edition": {
+            "id": "daily-2026-12-11",
+            "date": "2026-12-11",
+            "generatedAt": "2026-12-11T00:42:48.365147+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d11-d11-spot",
+              "d11-d180ec16a3007d6b"
+            ],
+            "developmentKeys": [
+              [
+                "d11-d11-spot",
+                "d11-d11-spot"
+              ],
+              [
+                "d11-d180ec16a3007d6b",
+                "d11-d180ec16a3007d6b"
+              ]
+            ],
+            "reviewedCount": 2,
+            "failedSources": [],
+            "coverage": "审读近期供需、终端发布、渠道与制造正文，并记录岗位查阅范围。",
+            "knownGaps": [
+              "NAND 晶圆现货与 LPDDR、嵌入式存储合约之间缺少逐料号可比报价。",
+              "DRAM 民事案公开索引提示答辩动向，待核原始文件，未见可验证的实体判决。",
+              "跨团队原型案例缺生产工时、使用周期及复用率的实测。",
+              "国内公司 2/3",
+              "官方招聘公司 0/2"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": true,
+                "bodyCount": 6,
+                "publisherGroups": [
+                  "Bambu Lab",
+                  "IT之家",
+                  "TrendForce",
+                  "小米"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "华为",
+                "小米"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "渠道与销售",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [],
+              "gaps": [
+                "国内公司 2/3",
+                "官方招聘公司 0/2"
+              ],
+              "usableSources": 7
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "daily-2026-12-10",
       "date": "2026-12-10",
       "generatedAt": "2026-12-10T10:39:55.372746+00:00",
