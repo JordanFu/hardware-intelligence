@@ -304,7 +304,7 @@
         }
       ],
       "updatedAt": "2026-11-19T00:51:40.404223+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "小天才"
@@ -504,7 +504,7 @@
       ],
       "updatedAt": "2026-11-25T00:48:03.720012+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "Amazon"
       ]
@@ -710,8 +710,8 @@
         }
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
-      "reviewedAt": "2026-11-29T10:46:57.655164+00:00",
-      "lastReviewStatus": "error",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "lastReviewStatus": "reviewed",
       "aliases": [
         "钉钉",
         "DingTalk"
@@ -795,7 +795,7 @@
         }
       ],
       "updatedAt": "2026-11-24T00:50:43.175847+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -848,7 +848,7 @@
         }
       ],
       "updatedAt": "2026-11-20T00:43:29.502492+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -929,7 +929,7 @@
         }
       ],
       "updatedAt": "2026-11-28T00:50:59.795690+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -1067,7 +1067,7 @@
         }
       ],
       "updatedAt": "2026-11-26T00:44:39.690905+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -1170,7 +1170,7 @@
       ],
       "updatedAt": "2026-11-30T00:46:55.947968+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     },
     {
       "id": "huawei-mini-class-notes",
@@ -6352,6 +6352,122 @@
           "note": "访问失败：curl: (56) The requested URL returned error: 403"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-11T10:43:40.640649+00:00",
+      "summary": "补查儿童手表、阅读器和录音设备的公开资料及访问失败。",
+      "checks": [
+        {
+          "company": "小天才",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "小天才 · 常见问题",
+          "url": "https://www.okii.com/html/pc/service/service_question.html",
+          "checkedAt": "2026-12-11T10:42:43.542042+00:00",
+          "state": "body",
+          "note": "官方指引要求手表处于开机联网状态，并在表端显示设置成功后确认生效。"
+        },
+        {
+          "company": "Amazon",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "Amazon · Kindle Kids常见问题",
+          "url": "https://www.aboutamazon.com/news/devices/amazon-kindle-kids-setup-questions-answered",
+          "checkedAt": "2026-12-11T10:42:55.449381+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to www.aboutamazon.com port 443 after 12009 ms: Timeout was reached"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-12-11T10:42:43.505288+00:00",
+          "state": "error",
+          "note": "读取受阻：No usable article text; browser/source verification needed"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉基本功能隐私权政策",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-12-11T10:43:17.277310+00:00",
+          "state": "body",
+          "note": "官方政策用于复核设备与应用之间的录音传输，应用内智能处理、默认共享及离线表现仍要分开验证。"
+        },
+        {
+          "company": "文石 BOOX",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "文石帮助 · 阅读数据同步和备份",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2026-12-11T10:42:45.038337+00:00",
+          "state": "body",
+          "note": "文石支持文档要求核对账号、服务器及文件目录，阅读进度和手写笔记的同步需按这些前提检查。"
+        },
+        {
+          "company": "掌阅",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "IT之家整理掌阅 SmartOS 2.4 更新说明",
+          "url": "https://m.ithome.com/html/811360.htm",
+          "checkedAt": "2026-12-11T10:42:43.677457+00:00",
+          "state": "body",
+          "note": "复核历史版本的账号维度同步及私密书籍不上传的条件，现售机型适用范围仍待确认。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "华为儿童手表上课禁用异常排查",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00734120/",
+          "checkedAt": "2026-12-11T10:42:47.220967+00:00",
+          "state": "body",
+          "note": "官方排查区分配套应用版本与禁用排程，实际生效时间仍需指定版本联调。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "华为儿童手表 5 活力版 · 产品页与脚注",
+          "url": "https://consumer.huawei.com/cn/wearables/kids-watch-5-lite/",
+          "checkedAt": "2026-12-11T10:42:45.733846+00:00",
+          "state": "body",
+          "note": "复核开机离线定位条件，更新速度和精度取决于周边参与查找的设备密度。"
+        },
+        {
+          "company": "Plaud",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "checkedAt": "2026-12-11T10:42:44.371778+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (56) The requested URL returned error: 403"
+        },
+        {
+          "company": "Apple",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "在子女的 Apple Watch 上开始使用“课堂时间”",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-12-11T10:42:44.470280+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (56) The requested URL returned error: 429"
+        }
+      ]
     }
   ],
   "history": [
@@ -10239,6 +10355,69 @@
       "reviewedAt": "2026-12-11T00:43:23.201862+00:00",
       "status": "error",
       "assessment": "访问失败：curl: (56) The requested URL returned error: 403",
+      "changes": {}
+    },
+    {
+      "profileId": "okii-watch",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "官方指引要求手表处于开机联网状态，并在表端显示设置成功后确认生效。",
+      "changes": {}
+    },
+    {
+      "profileId": "kindle-reader",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to www.aboutamazon.com port 443 after 12009 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "读取受阻：No usable article text; browser/source verification needed。官方政策用于复核设备与应用之间的录音传输，应用内智能处理、默认共享及离线表现仍要分开验证。",
+      "changes": {}
+    },
+    {
+      "profileId": "boox-reading-workflow",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "文石支持文档要求核对账号、服务器及文件目录，阅读进度和手写笔记的同步需按这些前提检查。",
+      "changes": {}
+    },
+    {
+      "profileId": "ireader-smartos",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "复核历史版本的账号维度同步及私密书籍不上传的条件，现售机型适用范围仍待确认。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-watch-classmode",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "官方排查区分配套应用版本与禁用排程，实际生效时间仍需指定版本联调。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-kids-5-lite",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "reviewed",
+      "assessment": "复核开机离线定位条件，更新速度和精度取决于周边参与查找的设备密度。",
+      "changes": {}
+    },
+    {
+      "profileId": "plaud-notepin-s",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (56) The requested URL returned error: 403",
+      "changes": {}
+    },
+    {
+      "profileId": "apple-family-schooltime",
+      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (56) The requested URL returned error: 429",
       "changes": {}
     }
   ],

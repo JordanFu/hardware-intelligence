@@ -206,37 +206,51 @@
       "updatedAt": "2026-12-02T10:43:42.663793+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2026-12-11T00:43:23.061372+00:00",
+      "attemptedAt": "2026-12-11T10:43:40.752535+00:00",
       "status": "partial",
-      "assessment": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。",
+      "assessment": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。",
       "gaps": [
-        "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
+        "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
       ],
       "reviewedFields": [
-        "flow",
-        "team"
+        "flow"
       ],
       "evidence": [
         {
-          "itemId": "d04-r3",
-          "title": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+          "itemId": "m24-boox",
+          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
           "facts": [
             {
-              "claim": "IT之家更新正文列出配对条件。",
-              "sourceUrl": "https://www.ithome.com/1/036/646.htm",
-              "locator": "更新内容列表"
+              "claim": "官方指南说明多账号设备的笔记可见范围。",
+              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
+              "locator": "Note Syncing · Account and Server"
+            },
+            {
+              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
+              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
+              "locator": "Account, Server, and Directory"
             }
           ],
-          "boundary": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
+          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
           "sources": [
             {
-              "url": "https://www.ithome.com/1/036/646.htm",
-              "publisherGroup": "华为 WATCH 6",
-              "name": "华为 WATCH 6",
-              "publishedAt": "2026-12-03T15:23:44+08:00",
-              "role": "media",
-              "textHash": "e5e3478265effc4741daf95ccf1566785f88cb4711bd4d60465e93eda030af09",
-              "readAt": "2026-12-04T01:47:00.286097+00:00",
+              "url": "https://help.boox.com/653d4/f3f2e/affe8",
+              "publisherGroup": "文石官方帮助",
+              "name": "文石官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
+              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://help.boox.com/fa5fa/f733d/56960",
+              "publisherGroup": "文石官方帮助",
+              "name": "Reading Data Syncing and Backup",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
+              "readAt": "2026-11-24T00:44:56.959741+00:00",
               "coverage": "body"
             }
           ]
@@ -244,14 +258,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "d04-r3",
-          "url": "https://www.ithome.com/1/036/646.htm",
-          "checkedAt": "2026-12-11T00:42:49.049068+00:00",
+          "itemId": "m24-boox",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2026-12-11T10:42:45.038337+00:00",
           "state": "body",
-          "note": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
+          "note": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
         }
       ],
-      "reviewedAt": "2026-12-11T00:43:23.061372+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。 选一份模拟笔记，写入可区分版本的末页标记，核对两端账号、同步开关、云空间容量，再在另一台设备打开这份笔记记录可见版本。保留原始笔记。",
@@ -691,17 +705,13 @@
       "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "chain-1": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-11T10:43:40.752535+00:00",
       "status": "partial",
-      "assessment": "复查录音文件与元数据的本地传输范围，用户能否课后找回特定文件仍需任务测试。",
+      "assessment": "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。",
       "gaps": [
-        "已核对阅读笔对照测验方法；国内学习硬件的原始立项签核及量产后同条件任务数据仍缺。",
-        "不同班额下的等待、参与和独立完成记录未获公开。",
-        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？",
-        "钉钉已公开 A1 本地传输和会议技能接收对象；仍缺具体线下场景中参与者获知、实际接收与任务完成的受控测试。"
+        "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。"
       ],
       "reviewedFields": [
-        "exercise",
         "flow"
       ],
       "evidence": [
@@ -758,56 +768,18 @@
               "coverage": "body"
             }
           ]
-        },
-        {
-          "itemId": "m30-kids-web",
-          "title": "课堂模式临时退出后，儿童手表怎样恢复限制、家长看到什么？",
-          "facts": [
-            {
-              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
-              "sourceUrl": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-              "locator": "课堂时间首段及开始之前"
-            }
-          ],
-          "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
-          "sources": [
-            {
-              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-              "publisherGroup": "Apple",
-              "name": "Apple",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587",
-              "readAt": "2026-11-30T00:44:48.533970+00:00",
-              "coverage": "excerpt"
-            }
-          ]
         }
       ],
       "sourceChecks": [
         {
           "itemId": "e29-a1",
           "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-          "checkedAt": "2026-12-03T01:21:55.388719+00:00",
+          "checkedAt": "2026-12-11T10:43:17.277310+00:00",
           "state": "body",
-          "note": "核对 A1 录音与移动端之间的传输范围。"
-        },
-        {
-          "itemId": "m30-kids-web",
-          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-          "checkedAt": "2026-12-03T01:21:55.745584+00:00",
-          "state": "error",
-          "note": "本次访问未取得支持既有依据的对应正文。"
-        },
-        {
-          "itemId": "m30-kids-web",
-          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-          "checkedAt": "2026-12-03T01:22:20.415790+00:00",
-          "state": "body",
-          "note": "核对监护管理场景中的儿童端例外。"
+          "note": "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
       "patch": {
         "team": "用户研究、产品、销售、服务一起区分使用者、购买者与渠道反馈。 平台型硬件还需区分内容创作者、最终使用者与实体履约伙伴；活动意见是需求线索，不能替代使用验证。",
         "exercise": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。 在得到参与者同意的模拟会议中分别核对应用收到音频、语音服务返回文字、绑定账号收到纪要。测试账号的访问权限与纪要质量各自验收。 在指定 MatePad Mini 的全景智记流程中，分别检查图片已到跨端面板、已添加至笔记、能在另一端重新打开三个状态。面板有效期为 15 天，学生需要知道哪一步完成了长期保存。",
@@ -2387,47 +2359,16 @@
       "updatedAt": "2026-12-03T01:28:18.156140+00:00"
     },
     "track-0": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-11T10:43:40.752535+00:00",
       "status": "partial",
-      "assessment": "核对上课模式文档适用的机型、例外和退出路径，离线通知的到达率仍缺实测。",
+      "assessment": "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。",
       "gaps": [
-        "FAQ 未解释设备离线时是否缓存或重发设置。",
-        "已查 Apple 亲子设置的课堂退出、通知与恢复流程；Meta、Samsung 对应资料和各厂商离线恢复实测待补。",
-        "真实任务成功率、佩戴负担及续航缺跨企业实测；雷鸟数据地点、期限和删除传播仍未知。",
-        "雷鸟最低手机系统与权限细节仍有占位；文件导入内容保真未做实机测试。",
-        "缺少在国内学习设备或同一眼镜多个版本上的对照实测。",
-        "需用具体型号的维修及服务记录验证现实使用情况。",
-        "监护人能够区分设备已呼叫、家人已接听和帮助已到达吗？"
+        "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
       ],
       "reviewedFields": [
-        "constraint",
-        "team"
+        "constraint"
       ],
       "evidence": [
-        {
-          "itemId": "m30-kids-web",
-          "title": "课堂模式临时退出后，儿童手表怎样恢复限制、家长看到什么？",
-          "facts": [
-            {
-              "claim": "亲子设置指南区分排程、临时退出通知与自动恢复。",
-              "sourceUrl": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-              "locator": "课堂时间首段及开始之前"
-            }
-          ],
-          "boundary": "适用所列亲子设置和机型。未核验通知实际延迟、断网补报，也未取得学习效果或紧急救助到达数据。",
-          "sources": [
-            {
-              "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-              "publisherGroup": "Apple",
-              "name": "Apple",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "42237f993c4e193b76d960bd700dd73023c4b14cf3883479b95c09e35ccd3587",
-              "readAt": "2026-11-30T00:44:48.533970+00:00",
-              "coverage": "excerpt"
-            }
-          ]
-        },
         {
           "itemId": "m28-hwatch",
           "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
@@ -2470,28 +2411,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m30-kids-web",
-          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-          "checkedAt": "2026-12-03T01:21:55.745584+00:00",
-          "state": "error",
-          "note": "本次访问未取得支持既有依据的对应正文。"
-        },
-        {
-          "itemId": "m30-kids-web",
-          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
-          "checkedAt": "2026-12-03T01:22:20.415790+00:00",
-          "state": "body",
-          "note": "核对暂时退出、通知与恢复限制的具体动作。"
-        },
-        {
           "itemId": "m28-hwatch",
           "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-          "checkedAt": "2026-12-03T01:21:57.366404+00:00",
+          "checkedAt": "2026-12-11T10:43:19.072552+00:00",
           "state": "body",
-          "note": "复核华为列出的特定机型适用范围及上课禁用功能。"
+          "note": "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
       "patch": {
         "examples": "Meta、Apple、Samsung、雷鸟；本轮新增 XREAL 作为渠道与服务研究对象，不构成排名。",
         "constraint": "佩戴舒适度、续航、隐私和持续使用 离线能力需按字幕、翻译等具体任务核验手机依赖、App 版本和预下载资源；不能仅凭“离线”断言数据不出端。 记录功能还应分别核对音频、转写、摘要与标签：雷鸟Life Log声明不存原始音频，但仍保留文字，不能据此推断没有个人数据留存。 儿童手表的远程规则需观察表端状态。华为上课禁用排查先核对时段与节假日，再核网络并可更换管理员。 穿戴产品的热风险会随应用负载和使用时长变化。影目 AIR3 召回公告限定了受影响批次，并将长时间运行部分第三方应用与左镜腿可能过热联系起来。 对带摄像头和语音回复的眼镜，抽查模拟任务中所说的动作是否有外部执行回执，并检查旁人摄录和场景警示是否能被正确处理。 儿童手表的防护指标要回到具体机型和使用说明。记录厂商测试条件、排除的活动及磨损影响，分别回答实验室通过与家长能否在泳池使用。 按型号列明上课时保留的联系能力。SOS 呼叫结束有多种可能，支持人员还须核对接听状态。 Apple 亲子设置允许子女暂时退出课堂时间，家长会收到通知，孩子放低手腕后恢复限制。要验证例外处理，可分开检查手表状态、管理端提示和恢复时点。",
@@ -4859,6 +4786,15 @@
         "chain-3",
         "chain-7",
         "track-2"
+      ],
+      "decisions": []
+    },
+    {
+      "completedAt": "2026-12-11T10:43:40.752535+00:00",
+      "reviewedNodes": [
+        "chain-1",
+        "chain-7",
+        "track-0"
       ],
       "decisions": []
     }
@@ -24955,6 +24891,213 @@
           "checkedAt": "2026-12-11T00:42:49.970519+00:00",
           "state": "body",
           "note": "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-1",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
+      "status": "partial",
+      "assessment": "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。",
+      "gaps": [
+        "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。"
+      ],
+      "reviewedFields": [
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e29-a1",
+          "title": "录音传到手机后，谁会收到纪要？沿钉钉 A1 查三次交付",
+          "facts": [
+            {
+              "claim": "钉钉将本地传输限定在录音设备与应用之间。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "locator": "AI 听记及智能录音设备段"
+            },
+            {
+              "claim": "技能介绍说明纪要的默认推送对象。",
+              "sourceUrl": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "locator": "会议自动驾驶 · 功能说明"
+            },
+            {
+              "claim": "听记服务规则列明转写及智能总结。",
+              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "locator": "服务定义"
+            }
+          ],
+          "boundary": "这是官方披露的服务与技能设计；未实测 A1 的断网转写、现场告知、共享设置或接收者是否实际打开纪要。Xnote 的对应行为仍待独立核验。",
+          "sources": [
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-18",
+              "role": "official",
+              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf",
+              "readAt": "2026-11-29T10:41:45.068350+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-05-19",
+              "role": "official",
+              "textHash": "92a7500f6b651db770b6edb72f9b5a8a90ac0c8da4345647972fe9fcb26faa4e",
+              "readAt": "2026-11-29T10:43:03.202199+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20250708204314192/20250708204314192.html",
+              "publisherGroup": "钉钉",
+              "name": "钉钉",
+              "publishedAt": "2026-09-11",
+              "role": "official",
+              "textHash": "7f05b48aab3dead293648ece8beeda23a74a00c765592f1dfe0f1731a2290eb0",
+              "readAt": "2026-11-29T10:41:44.878935+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e29-a1",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-12-11T10:43:17.277310+00:00",
+          "state": "body",
+          "note": "录音在设备与应用之间的传输与后续云端生成和分发属于不同交付步骤，实际断网行为待验证。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
+      "status": "partial",
+      "assessment": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。",
+      "gaps": [
+        "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+      ],
+      "reviewedFields": [
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m24-boox",
+          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
+          "facts": [
+            {
+              "claim": "官方指南说明多账号设备的笔记可见范围。",
+              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
+              "locator": "Note Syncing · Account and Server"
+            },
+            {
+              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
+              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
+              "locator": "Account, Server, and Directory"
+            }
+          ],
+          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
+          "sources": [
+            {
+              "url": "https://help.boox.com/653d4/f3f2e/affe8",
+              "publisherGroup": "文石官方帮助",
+              "name": "文石官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
+              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://help.boox.com/fa5fa/f733d/56960",
+              "publisherGroup": "文石官方帮助",
+              "name": "Reading Data Syncing and Backup",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
+              "readAt": "2026-11-24T00:44:56.959741+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m24-boox",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2026-12-11T10:42:45.038337+00:00",
+          "state": "body",
+          "note": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-0",
+      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
+      "status": "partial",
+      "assessment": "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。",
+      "gaps": [
+        "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
+      ],
+      "reviewedFields": [
+        "constraint"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m28-hwatch",
+          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
+          "facts": [
+            {
+              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "locator": "设置说明，机型差异及禁用期间行为段"
+            },
+            {
+              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "locator": "SOS 启动及停止条件"
+            }
+          ],
+          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
+              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
+              "readAt": "2026-11-28T00:45:12.460479+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m28-hwatch",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2026-12-11T10:43:19.072552+00:00",
+          "state": "body",
+          "note": "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
         }
       ]
     }
