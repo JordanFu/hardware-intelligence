@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T10:44:17.559834+00:00",
+  "checkedAt": "2026-12-12T00:36:16.153291+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1005,7 +1005,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-11T10:44:17.559834+00:00",
+      "lastSeen": "2026-12-12T00:36:16.153291+00:00",
       "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
@@ -1411,7 +1411,7 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-11T10:44:17.559834+00:00",
+      "lastSeen": "2026-12-12T00:36:16.153291+00:00",
       "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
       "change": "持续可见",
       "versions": [
@@ -1677,7 +1677,7 @@
       "scopeNote": "题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
       "id": "job-412d1d016a91f620",
       "firstSeen": "2026-11-12T00:50:37.226067+00:00",
-      "lastSeen": "2026-12-11T10:44:17.559834+00:00",
+      "lastSeen": "2026-12-12T00:36:16.153291+00:00",
       "sourceHash": "0b42562729ac72415071365aa8463b09144318f67a7dbd3de4e1380f682d963c",
       "change": "持续可见",
       "versions": [
@@ -2786,27 +2786,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "科沃斯",
-      "state": "partial",
-      "complete": false,
-      "note": "复查已收录产品线经理正文，未见职责实质变化；日期地点仍未知。",
-      "checkedAt": "2026-11-09T00:50:02.355002+00:00"
-    },
-    {
-      "company": "石头科技",
-      "state": "partial",
-      "complete": false,
-      "note": "读取官方搜索索引采购工程师职责与要求，建立基线，非新增编制。",
-      "checkedAt": "2026-11-09T00:50:02.355002+00:00"
-    },
-    {
-      "company": "影石创新",
-      "state": "error",
-      "complete": false,
-      "note": "官网验证 ATS 后，浏览器页面仅为空列表框架，不能确认岗位数。",
-      "checkedAt": "2026-11-09T00:50:02.355002+00:00"
-    },
     {
       "company": "雷鸟创新",
       "state": "error",
@@ -5974,6 +5953,60 @@
         }
       ],
       "checkedAt": "2026-12-11T10:44:17.559834+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-12T00:36:16.153291+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-12T00:36:16.153291+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "partial",
+      "complete": false,
+      "note": "题库审核与错题反馈，未指名硬件产品。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "题库审核与错题反馈，未指名硬件产品。",
+          "jobIds": [
+            "job-412d1d016a91f620"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-12T00:36:16.153291+00:00"
     }
   ],
   "insights": [

@@ -3,7 +3,7 @@
   "startedAt": "2026-11-06T07:45:08.434151+00:00",
   "nodes": {
     "chain-3": {
-      "attemptedAt": "2026-12-11T00:43:23.061372+00:00",
+      "attemptedAt": "2026-12-12T00:36:30.525758+00:00",
       "status": "partial",
       "assessment": "公开摘要可核对制程和位元供给的区别，缺终端料号报价和替代验证数据。",
       "gaps": [
@@ -43,12 +43,12 @@
         {
           "itemId": "d04-memory",
           "url": "https://www.trendforce.com/research/download/RP261202OI",
-          "checkedAt": "2026-12-11T00:42:49.301616+00:00",
+          "checkedAt": "2026-12-12T00:36:17.971096+00:00",
           "state": "index",
           "note": "公开摘要可核对制程和位元供给的区别，缺终端料号报价和替代验证数据。"
         }
       ],
-      "reviewedAt": "2026-12-11T00:43:23.061372+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
       "patch": {
         "basics": "MOQ 是最小订购量；交期包含采购、生产和运输，不能只看供应商承诺。 供应商登记仅是提交资料的入口，不能自动等同于资格审核通过或获得采购订单。 Oracle 26C 计划模块中，净需求 100 件且最小订购量设为 150 件，会产生 150 件的建议单；建议量与实际签约量要用单据另行核对。",
         "exercise": "选一颗关键器件，写出交期风险、替代验证要求和缺料升级路径。 再区分供应商资料登记、资格核验、质量验收和订单获取；无公开依据的门槛标为待核验。 预算评审时将 DRAM 和 NAND 拆成两行，各自列出应用、料号、报价有效期与交货批次。把机构预测写入情景假设，收到供应商报价后再调整成本表。 当现货库存转瞬即逝时，把获得报价、资金可用、供应商确认数量、已锁定交期与最终收货分别记录。缺少确认的数量先保留为采购机会。",
@@ -206,51 +206,37 @@
       "updatedAt": "2026-12-02T10:43:42.663793+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2026-12-11T10:43:40.752535+00:00",
+      "attemptedAt": "2026-12-12T00:36:30.525758+00:00",
       "status": "partial",
-      "assessment": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。",
+      "assessment": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。",
       "gaps": [
-        "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+        "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
       ],
       "reviewedFields": [
-        "flow"
+        "flow",
+        "team"
       ],
       "evidence": [
         {
-          "itemId": "m24-boox",
-          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
+          "itemId": "d04-r3",
+          "title": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
           "facts": [
             {
-              "claim": "官方指南说明多账号设备的笔记可见范围。",
-              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
-              "locator": "Note Syncing · Account and Server"
-            },
-            {
-              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
-              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
-              "locator": "Account, Server, and Directory"
+              "claim": "IT之家更新正文列出配对条件。",
+              "sourceUrl": "https://www.ithome.com/1/036/646.htm",
+              "locator": "更新内容列表"
             }
           ],
-          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
+          "boundary": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
           "sources": [
             {
-              "url": "https://help.boox.com/653d4/f3f2e/affe8",
-              "publisherGroup": "文石官方帮助",
-              "name": "文石官方帮助",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
-              "readAt": "2026-11-24T00:43:09.063879+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://help.boox.com/fa5fa/f733d/56960",
-              "publisherGroup": "文石官方帮助",
-              "name": "Reading Data Syncing and Backup",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
-              "readAt": "2026-11-24T00:44:56.959741+00:00",
+              "url": "https://www.ithome.com/1/036/646.htm",
+              "publisherGroup": "华为 WATCH 6",
+              "name": "华为 WATCH 6",
+              "publishedAt": "2026-12-03T15:23:44+08:00",
+              "role": "media",
+              "textHash": "e5e3478265effc4741daf95ccf1566785f88cb4711bd4d60465e93eda030af09",
+              "readAt": "2026-12-04T01:47:00.286097+00:00",
               "coverage": "body"
             }
           ]
@@ -258,14 +244,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m24-boox",
-          "url": "https://help.boox.com/fa5fa/f733d/56960",
-          "checkedAt": "2026-12-11T10:42:45.038337+00:00",
+          "itemId": "d04-r3",
+          "url": "https://www.ithome.com/1/036/646.htm",
+          "checkedAt": "2026-12-12T00:36:17.682463+00:00",
           "state": "body",
-          "note": "复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+          "note": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
         }
       ],
-      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。 选一份模拟笔记，写入可区分版本的末页标记，核对两端账号、同步开关、云空间容量，再在另一台设备打开这份笔记记录可见版本。保留原始笔记。",
@@ -1190,7 +1176,7 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "track-2": {
-      "attemptedAt": "2026-12-11T00:43:23.061372+00:00",
+      "attemptedAt": "2026-12-12T00:36:30.525758+00:00",
       "status": "partial",
       "assessment": "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。",
       "gaps": [
@@ -1230,12 +1216,12 @@
         {
           "itemId": "d04-ha",
           "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
-          "checkedAt": "2026-12-11T00:42:49.970519+00:00",
+          "checkedAt": "2026-12-12T00:36:18.711562+00:00",
           "state": "body",
           "note": "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。"
         }
       ],
-      "reviewedAt": "2026-12-11T00:43:23.061372+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
       "patch": {
         "constraint": "兼容性、配网成本、稳定性与家庭成员协同。离线范围须按触发、动作和反馈分别核对：Aqara M200说明部分自动化本地执行，但云推送仍需要云连接；不能据“本地自动化”承诺全部提醒和远程控制可用。 适配平台和中枢是前置条件。丢失标签超出近距离链路时，三星的远距离发现依赖附近参与离线查找的设备，历史记录的时间不等于当前位置。 测试智能门锁的离线体验时，将常规授权、限时授权和远程通知分别列项。按对应型号记录离线时仍可执行的操作、失败提示与恢复条件。 回收访客权限时也要区分应用受理与门锁同步。按邀请人、目标设备和连接方式留存回执；DOOR 对未联网设备给出的近端同步要求仅适用于其产品。",
         "team": "嵌入式、连接协议、云平台、客户端、认证与售后 售后交给协议、固件或平台团队的信息应包含型号/版本、连接路径、受影响范围和复现步骤；诊断日志按支持范围自愿启用，并保留本地保存选择。 产品、客户端与售后可用临时照护者借用一台设备的情境，逐项核对邀约界面、可操作的设备、可执行的动作及回收权限的角色。 在 Home Assistant 新集成的市场发布路径上，适配作者安排版本与修复，核心团队选择邀请进入 Core 的项目。检验首次发现设备和升级已有设备两条流程。",
@@ -4795,6 +4781,15 @@
         "chain-1",
         "chain-7",
         "track-0"
+      ],
+      "decisions": []
+    },
+    {
+      "completedAt": "2026-12-12T00:36:30.525758+00:00",
+      "reviewedNodes": [
+        "chain-3",
+        "chain-7",
+        "track-2"
       ],
       "decisions": []
     }
@@ -25098,6 +25093,156 @@
           "checkedAt": "2026-12-11T10:43:19.072552+00:00",
           "state": "body",
           "note": "上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-3",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
+      "status": "partial",
+      "assessment": "公开摘要可核对制程和位元供给的区别，缺终端料号报价和替代验证数据。",
+      "gaps": [
+        "公开摘要可核对制程和位元供给的区别，缺终端料号报价和替代验证数据。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d04-memory",
+          "title": "DRAM 制程路线在变，短期学习硬件采购先盯可交付位元与料号",
+          "facts": [
+            {
+              "claim": "TrendForce 公开页面对 PU A 与 3D DRAM 的长期方向作出判断。",
+              "sourceUrl": "https://www.trendforce.com/research/download/RP261202OI",
+              "locator": "公开摘要与制程路线段"
+            }
+          ],
+          "boundary": "本轮读取的是公开摘要，不含付费全文、具体 LPDDR 订单、客户配额和终端报价，不能据此判断单一产品成本变化。",
+          "sources": [
+            {
+              "url": "https://www.trendforce.com/research/download/RP261202OI",
+              "publisherGroup": "TrendForce",
+              "name": "TrendForce",
+              "publishedAt": "2026-12-02",
+              "role": "official",
+              "textHash": "b1e11f94191fcd994f3cbb78572e2d58fde4925e0ecd98c9b908d32c770ab9ef",
+              "readAt": "2026-12-04T01:23:25.849368+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d04-memory",
+          "url": "https://www.trendforce.com/research/download/RP261202OI",
+          "checkedAt": "2026-12-12T00:36:17.971096+00:00",
+          "state": "index",
+          "note": "公开摘要可核对制程和位元供给的区别，缺终端料号报价和替代验证数据。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
+      "status": "partial",
+      "assessment": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。",
+      "gaps": [
+        "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d04-r3",
+          "title": "手表功能升级不是单一 OTA，配对手机与运动健康服务也要一起验收",
+          "facts": [
+            {
+              "claim": "IT之家更新正文列出配对条件。",
+              "sourceUrl": "https://www.ithome.com/1/036/646.htm",
+              "locator": "更新内容列表"
+            }
+          ],
+          "boundary": "媒体正文未附华为官方更新日志和兼容机型全表，具体推送范围、分批策略和异常率未知。",
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/036/646.htm",
+              "publisherGroup": "华为 WATCH 6",
+              "name": "华为 WATCH 6",
+              "publishedAt": "2026-12-03T15:23:44+08:00",
+              "role": "media",
+              "textHash": "e5e3478265effc4741daf95ccf1566785f88cb4711bd4d60465e93eda030af09",
+              "readAt": "2026-12-04T01:47:00.286097+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d04-r3",
+          "url": "https://www.ithome.com/1/036/646.htm",
+          "checkedAt": "2026-12-12T00:36:17.682463+00:00",
+          "state": "body",
+          "note": "版本依赖涉及手机、手表及配套服务，缺全量兼容表和实际异常分派记录。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-2",
+      "reviewedAt": "2026-12-12T00:36:30.525758+00:00",
+      "status": "partial",
+      "assessment": "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。",
+      "gaps": [
+        "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。"
+      ],
+      "reviewedFields": [
+        "chain",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d04-ha",
+          "title": "新设备集成进入 Marketplace 后，平台还要对发现、更新和故障负责到哪一步？",
+          "facts": [
+            {
+              "claim": "Home Assistant 贡献者博客明确说明新集成进入 Marketplace 的规则。",
+              "sourceUrl": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "locator": "公告开头及 Why 段"
+            }
+          ],
+          "boundary": "官方未给出审核积压的具体时长、设备发现率或厂商支持投入，也不能据此证明 Marketplace 一定优于 Core。",
+          "sources": [
+            {
+              "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "publisherGroup": "Home Assistant",
+              "name": "Home Assistant",
+              "publishedAt": "2026-12-01",
+              "role": "official",
+              "textHash": "9d6908847f206e9e788b7716d265e788adbc3fc471c3d026d204482e77caba0e",
+              "readAt": "2026-12-04T01:23:25.779193+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d04-ha",
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "checkedAt": "2026-12-12T00:36:18.711562+00:00",
+          "state": "body",
+          "note": "核对平台与适配维护者的发布接口，缺用户发现成功率和故障修复时长。"
         }
       ]
     }

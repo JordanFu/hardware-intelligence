@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2026-12-11T00:43:23.201862+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -182,7 +182,7 @@
         }
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
-      "reviewedAt": "2026-12-11T00:43:23.201862+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -245,7 +245,7 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2026-12-11T00:43:23.201862+00:00",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
@@ -711,7 +711,7 @@
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
       "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "钉钉",
         "DingTalk"
@@ -1012,7 +1012,7 @@
       ],
       "updatedAt": "2026-11-27T10:46:43.753209+00:00",
       "reviewedAt": "2026-12-11T00:43:23.201862+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     },
     {
       "id": "huawei-kids-5-lite",
@@ -6468,6 +6468,78 @@
           "note": "读取受阻：curl: (56) The requested URL returned error: 429"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-12T00:36:30.671501+00:00",
+      "summary": "复核作业帮与科大讯飞资料，记录猿辅导和录音设备部分来源读取缺口。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-12T00:36:17.642935+00:00",
+          "state": "body",
+          "note": "品牌页核对了内容、学情数据及硬件研发的组合，实际教学结果和团队决策权未披露。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-12T00:36:18.073359+00:00",
+          "state": "body",
+          "note": "产品页核对了诊断、答疑和互动课入口，实际反馈时延及同条件教学成效未披露。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-12T00:36:18.160439+00:00",
+          "state": "body",
+          "note": "开发者说明列出使用时间、答案解析、学习轨迹和多设备管理，具体设备版本与家庭实测效果仍待核对。"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉官方技能 · 会议自动驾驶",
+          "url": "https://aihub.dingtalk.com/#/mcp-market/detail/skill?skillId=wXBeEZcwzToe",
+          "checkedAt": "2026-12-12T00:36:17.634228+00:00",
+          "state": "error",
+          "note": "访问失败：No usable article text; browser/source verification needed"
+        },
+        {
+          "company": "网易有道",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "有道（公司财报）",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202611190400PR_NEWS_USPRX____CN02238-1",
+          "checkedAt": "2026-12-12T00:36:29.584771+00:00",
+          "state": "error",
+          "note": "访问失败：curl: (28) Failed to connect to markets.ft.markitdigital.com port 443 after 12008 ms: Timeout was reached"
+        },
+        {
+          "company": "Plaud",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "checkedAt": "2026-12-12T00:36:17.767612+00:00",
+          "state": "error",
+          "note": "访问失败：curl: (56) The requested URL returned error: 403"
+        }
+      ]
     }
   ],
   "history": [
@@ -10418,6 +10490,48 @@
       "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
       "status": "error",
       "assessment": "读取受阻：curl: (56) The requested URL returned error: 429",
+      "changes": {}
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "reviewed",
+      "assessment": "品牌页核对了内容、学情数据及硬件研发的组合，实际教学结果和团队决策权未披露。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "reviewed",
+      "assessment": "产品页核对了诊断、答疑和互动课入口，实际反馈时延及同条件教学成效未披露。",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "reviewed",
+      "assessment": "开发者说明列出使用时间、答案解析、学习轨迹和多设备管理，具体设备版本与家庭实测效果仍待核对。",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "error",
+      "assessment": "访问失败：No usable article text; browser/source verification needed",
+      "changes": {}
+    },
+    {
+      "profileId": "youdao-pen",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "error",
+      "assessment": "访问失败：curl: (28) Failed to connect to markets.ft.markitdigital.com port 443 after 12008 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "plaud-notepin-s",
+      "reviewedAt": "2026-12-12T00:36:30.671501+00:00",
+      "status": "error",
+      "assessment": "访问失败：curl: (56) The requested URL returned error: 403",
       "changes": {}
     }
   ],

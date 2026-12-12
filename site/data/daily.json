@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-12",
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T00:36:22.362570+00:00",
+      "state": "complete",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d12-9844ccdfa7a7cec2"
+      ],
+      "developmentKeys": [
+        [
+          "d12-9844ccdfa7a7cec2",
+          "d12-9844ccdfa7a7cec2"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [],
+      "coverage": "查阅配镜交付、器件成本、品牌渠道和制造案例，按原始来源归组。",
+      "knownGaps": [
+        "已看到 NAND 资本开支线索，尚缺企业正式资本开支文件和可比现货、合约报价。",
+        "配镜跨品牌适配清单、返工比例与责任接口未披露。",
+        "民事反垄断案件仍需以新的法院文件核验阶段。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "Bambu Lab",
+            "Counterpoint",
+            "IT之家",
+            "Samsung Newsroom",
+            "小米",
+            "恒玄科技",
+            "雷鸟创新"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞",
+          "雷鸟创新"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 10
+      }
+    },
+    {
       "id": "daily-2026-12-11",
       "date": "2026-12-11",
       "generatedAt": "2026-12-11T00:43:10.331039+00:00",
