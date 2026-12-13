@@ -366,7 +366,7 @@
         }
       ],
       "updatedAt": "2026-11-15T00:44:23.933338+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "华为",
@@ -432,7 +432,7 @@
       ],
       "updatedAt": "2026-11-22T00:50:54.415164+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "Amazon"
       ]
@@ -503,8 +503,8 @@
         }
       ],
       "updatedAt": "2026-11-25T00:48:03.720012+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "error",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "lastReviewStatus": "reviewed",
       "aliases": [
         "Amazon"
       ]
@@ -561,7 +561,7 @@
       ],
       "updatedAt": "2026-11-09T02:07:26.706398+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "LeapFrog"
       ]
@@ -622,7 +622,7 @@
         }
       ],
       "updatedAt": "2026-11-21T00:46:30.147094+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -710,8 +710,8 @@
         }
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
-      "reviewedAt": "2026-12-11T10:43:40.640649+00:00",
-      "lastReviewStatus": "error",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "lastReviewStatus": "reviewed",
       "aliases": [
         "钉钉",
         "DingTalk"
@@ -1227,7 +1227,7 @@
       ],
       "updatedAt": "2026-12-01T00:51:26.182166+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     },
     {
       "id": "huawei-tablet-repair",
@@ -1325,7 +1325,7 @@
       ],
       "updatedAt": "2026-12-03T01:27:10.226347+00:00",
       "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     }
   ],
   "runs": [
@@ -6612,6 +6612,122 @@
           "note": "访问失败：curl: (56) The requested URL returned error: 403"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-13T10:39:29.967406+00:00",
+      "summary": "补查儿童手表、阅读器和录音设备的公开资料及访问失败。",
+      "checks": [
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "华为 · 平板教育空间使用指南",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16108337/",
+          "checkedAt": "2026-12-13T10:38:50.969279+00:00",
+          "state": "body",
+          "note": "教育空间说明明确适用 MatePad Edge 和 HarmonyOS 6.1，家长可设置安装、访问和使用时长限制。"
+        },
+        {
+          "company": "Amazon",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "Amazon · Kids Tablets介绍",
+          "url": "https://www.aboutamazon.com/news/devices/new-amazon-kids-tablets",
+          "checkedAt": "2026-12-13T10:39:01.662591+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to www.aboutamazon.com port 443 after 12006 ms: Timeout was reached"
+        },
+        {
+          "company": "Amazon",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "Amazon · Kindle Kids常见问题",
+          "url": "https://www.aboutamazon.com/news/devices/amazon-kindle-kids-setup-questions-answered",
+          "checkedAt": "2026-12-13T10:38:50.991866+00:00",
+          "state": "body",
+          "note": "品牌指南区分儿童专版与既有 Kindle 儿童档案，Kids+ 权益期依产品而异。"
+        },
+        {
+          "company": "LeapFrog",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "LeapFrog · Tablet family",
+          "url": "https://www.leapfrog.com/en-us/products/tablet-family?bmLocale=en_US",
+          "checkedAt": "2026-12-13T10:39:01.669307+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to www.leapfrog.com port 443 after 12007 ms: Timeout was reached"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "checkedAt": "2026-12-13T10:38:50.152648+00:00",
+          "state": "body",
+          "note": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉基本功能隐私权政策",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
+          "checkedAt": "2026-12-13T10:39:20.587977+00:00",
+          "state": "body",
+          "note": "官方政策用于复核设备与应用之间的录音传输，应用内智能处理、默认共享及离线表现仍要分开验证。"
+        },
+        {
+          "company": "Plaud",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "Does Plaud NotePin S work offline?",
+          "url": "https://support.plaud.ai/hc/en-us/articles/53771056805785-Does-Plaud-NotePin-S-work-offline",
+          "checkedAt": "2026-12-13T10:38:50.050060+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (56) The requested URL returned error: 403"
+        },
+        {
+          "company": "Apple",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "在子女的 Apple Watch 上开始使用“课堂时间”",
+          "url": "https://support.apple.com/zh-cn/guide/child-safety/b25y9g4llfln/27/web/1.0",
+          "checkedAt": "2026-12-13T10:38:50.049332+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (56) The requested URL returned error: 429"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "全景智记辅助笔记记录",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
+          "checkedAt": "2026-12-13T10:38:52.832457+00:00",
+          "state": "index",
+          "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "华为 · 寄修服务用户协议",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+          "checkedAt": "2026-12-13T10:39:01.684457+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to consumer.huawei.com port 443 after 12009 ms: Timeout was reached"
+        }
+      ]
     }
   ],
   "history": [
@@ -10646,6 +10762,76 @@
       "reviewedAt": "2026-12-13T08:05:51.271867+00:00",
       "status": "error",
       "assessment": "访问失败：curl: (56) The requested URL returned error: 403",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-tablet",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "reviewed",
+      "assessment": "教育空间说明明确适用 MatePad Edge 和 HarmonyOS 6.1，家长可设置安装、访问和使用时长限制。",
+      "changes": {}
+    },
+    {
+      "profileId": "amazon-tablet",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to www.aboutamazon.com port 443 after 12006 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "kindle-reader",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "reviewed",
+      "assessment": "品牌指南区分儿童专版与既有 Kindle 儿童档案，Kids+ 权益期依产品而异。",
+      "changes": {}
+    },
+    {
+      "profileId": "leapfrog-tablet",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to www.leapfrog.com port 443 after 12007 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-pen",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "reviewed",
+      "assessment": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "reviewed",
+      "assessment": "官方政策用于复核设备与应用之间的录音传输，应用内智能处理、默认共享及离线表现仍要分开验证。",
+      "changes": {}
+    },
+    {
+      "profileId": "plaud-notepin-s",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (56) The requested URL returned error: 403",
+      "changes": {}
+    },
+    {
+      "profileId": "apple-family-schooltime",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (56) The requested URL returned error: 429",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-mini-class-notes",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-tablet-repair",
+      "reviewedAt": "2026-12-13T10:39:29.967406+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to consumer.huawei.com port 443 after 12009 ms: Timeout was reached",
       "changes": {}
     }
   ],

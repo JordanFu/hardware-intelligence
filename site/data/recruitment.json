@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T08:05:50.191462+00:00",
+  "checkedAt": "2026-12-13T10:40:20.388726+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -739,7 +739,7 @@
       ],
       "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
       "postedAt": "2026-10-12",
-      "access": "正文可见",
+      "access": "明确关闭",
       "responsibilities": [
         "开发多传感器健康算法，处理信号干扰并推进低功耗设备量产验证"
       ],
@@ -758,14 +758,38 @@
       "scopeNote": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
       "id": "job-dee6ed39b271d521",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
-      "sourceHash": "f95dcb635a7937bcd5c878857f949f172e17d55449c73c95cadf8e671caa190e",
-      "change": "持续可见",
+      "lastSeen": "2026-12-13T10:40:20.388726+00:00",
+      "sourceHash": "7056e7e13deeab712e8b292e4078f3fcbf5495fa5db91f17b634a6486c4efcc4",
+      "change": "来源明确关闭",
       "versions": [
         {
           "observedAt": "2026-11-09T02:30:42.120805+00:00",
           "sourceHash": "ec774ff059948139f334d111c0ebdf5f037bb9e1394bd22b232ede6039286c27",
           "access": "正文可见",
+          "title": "算法工程师（D110740）",
+          "family": "算法",
+          "location": "北京市",
+          "responsibilities": [
+            "开发多传感器健康算法，处理信号干扰并推进低功耗设备量产验证"
+          ],
+          "interfaces": [
+            "原文：协同硬件、固件、产品、测试及医学/生理研究；研究判断：需分清传感质量与模型效果责任"
+          ],
+          "requirements": [
+            "传感算法、信号处理、嵌入式量产经验"
+          ],
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "businessScope": "相邻业务参考",
+          "scopeNote": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
+          "educationCategories": null
+        },
+        {
+          "observedAt": "2026-12-13T10:40:20.388726+00:00",
+          "sourceHash": "7056e7e13deeab712e8b292e4078f3fcbf5495fa5db91f17b634a6486c4efcc4",
+          "access": "明确关闭",
           "title": "算法工程师（D110740）",
           "family": "算法",
           "location": "北京市",
@@ -1157,7 +1181,7 @@
       "scopeNote": "消费电子失效分析岗位，未限定学习机",
       "id": "job-797f93614cde9bde",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-13T10:40:20.388726+00:00",
       "sourceHash": "e367857bfc7b181fd665537a96af5c9ec85c08605b3eea26e9d094639bc75bdb",
       "change": "持续可见",
       "versions": [
@@ -1284,7 +1308,7 @@
       "scopeNote": "消费者业务渠道，未指明学习机产品线",
       "id": "job-c1045357d5154cb3",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-13T10:40:20.388726+00:00",
       "sourceHash": "3815c59cfbe4945a2b8f22e6936f3d0feba47dfb25445f1b7845354b7d920229",
       "change": "持续可见",
       "versions": [
@@ -2783,79 +2807,17 @@
       "fields": [],
       "before": {},
       "after": {}
+    },
+    {
+      "jobId": "job-dee6ed39b271d521",
+      "observedAt": "2026-12-13T10:40:20.388726+00:00",
+      "kind": "来源明确关闭",
+      "fields": [],
+      "before": {},
+      "after": {}
     }
   ],
   "scans": [
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "完成五岗位族定向检索和正文样本核验；非完整招聘目录。业务归属逐岗位标注，硬件专属覆盖仍不完整。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-          "jobIds": [
-            "job-03f79073b0d9a735"
-          ],
-          "note": "小学AIGC教育产品，正文未限定设备或学习机团队"
-        },
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
-          "jobIds": [
-            "job-36588c371ea71881"
-          ],
-          "note": "基础研发部教育OCR能力，未说明专属学习机"
-        },
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ],
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号"
-        },
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
-          "jobIds": [
-            "job-547c6c04c9807a51"
-          ],
-          "note": "正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构"
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
-          "jobIds": [
-            "job-1aaf56ee506f9b32"
-          ],
-          "note": "海豚AI一对一教学服务，未提学习硬件销售"
-        }
-      ],
-      "checkedAt": "2026-11-09T02:30:42.120805+00:00"
-    },
-    {
-      "company": "作业帮",
-      "state": "error",
-      "complete": false,
-      "url": "https://app.mokahr.com/apply/zuoyebang/6346",
-      "note": "历史Moka入口返回HTTP错误；已改查当前品牌社会招聘租户。旧入口失败不等于停止招聘。",
-      "checkedAt": "2026-11-09T02:30:42.120805+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=3a9b2e5c-f007-4359-b744-5309e628f73d",
-      "state": "partial",
-      "complete": false,
-      "checkedAt": "2026-11-09T02:24:32.962Z",
-      "note": "企业客户与大模型渠道，非学习硬件零售，未纳入专题职责样本。"
-    },
     {
       "company": "作业帮",
       "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/647a6fc6-f421-4a96-ad9a-788b5650c142",
@@ -5948,6 +5910,86 @@
         }
       ],
       "checkedAt": "2026-12-13T08:05:50.191462+00:00"
+    },
+    {
+      "company": "作业帮",
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+          "note": "官方详情明确显示该岗位停止招聘，教育业务其他算法岗位待查。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-13T10:40:20.388726+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "error",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
+          "note": "官方岗位详情载入超时，当前职责及可见状态待核实。",
+          "jobIds": []
+        },
+        {
+          "family": "硬件",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
+          "note": "消费电子失效分析岗位，未限定学习机",
+          "jobIds": [
+            "job-797f93614cde9bde"
+          ]
+        },
+        {
+          "family": "渠道",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
+          "note": "消费者业务渠道，未指明学习机产品线",
+          "jobIds": [
+            "job-c1045357d5154cb3"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-13T10:40:20.388726+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+      "complete": false,
+      "state": "error",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "note": "官方岗位详情载入超时，当前职责及可见状态待核实。",
+          "jobIds": []
+        },
+        {
+          "family": "硬件",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "note": "官方岗位详情载入超时，当前职责及可见状态待核实。",
+          "jobIds": []
+        },
+        {
+          "family": "供应链",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "note": "官方岗位详情载入超时，当前职责及可见状态待核实。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-13T10:40:20.388726+00:00"
     }
   ],
   "insights": [
