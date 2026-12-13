@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-  "lastSuccessfulAt": "2026-12-13T10:40:45.488946+00:00",
+  "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+  "lastSuccessfulAt": "2026-12-13T13:28:01.712730+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 32,
       "matched": 16,
       "excluded": 16,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 60,
-      "matched": 7,
-      "excluded": 53,
+      "matched": 8,
+      "excluded": 52,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-13T10:40:45.488946+00:00",
-      "lastSuccessAt": "2026-12-13T10:40:45.488946+00:00",
+      "checkedAt": "2026-12-13T13:28:01.712730+00:00",
+      "lastSuccessAt": "2026-12-13T13:28:01.712730+00:00",
       "received": 50,
       "matched": 3,
       "excluded": 47,
@@ -74,6 +74,42 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-e4936b1f3787865f",
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "date": "2026-12-13T13:05:00+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-13T13:28:01.712730+00:00"
+    },
+    {
+      "id": "rss-9cf9bd3da61c5f65",
+      "title": "联想来酷 Lecoo Watch SE 智能手表开售，首发 299 元",
+      "url": "https://www.ithome.com/1/041/239.htm",
+      "date": "2026-12-13T12:23:21+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-13T13:28:01.712730+00:00"
+    },
+    {
+      "id": "rss-fd1a1c1cb1c9bd9d",
+      "title": "索尼 2027 年相机传感器路线图曝光：含 33MP 全画幅堆栈、180MP 中画幅部分堆栈等",
+      "url": "https://www.ithome.com/1/041/234.htm",
+      "date": "2026-12-13T11:49:04+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-13T13:28:01.712730+00:00"
+    },
     {
       "id": "rss-c82489149e48c2e4",
       "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
@@ -4837,42 +4873,6 @@
       "category": "可穿戴与眼镜",
       "status": "待核验",
       "discoveredAt": "2026-11-21T10:49:49.727749+00:00"
-    },
-    {
-      "id": "rss-eb781c36acd08892",
-      "title": "1299 元飞傲 UTWS17 无线蓝牙耳机功率放大器发售：搭载双 AK4333，配 OLED 显示屏与无触点无线充电仓",
-      "url": "https://www.ithome.com/1/029/828.htm",
-      "date": "2026-11-20T03:20:00+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-20T07:14:47.123356+00:00"
-    },
-    {
-      "id": "rss-33f945417ce5deeb",
-      "title": "商务部：1-10 月重点平台智能眼镜销售额增长 1 倍，具身智能机器人销售额增长 25.2%",
-      "url": "https://www.ithome.com/1/029/762.htm",
-      "date": "2026-11-20T00:00:26+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-20T00:46:35.935691+00:00"
-    },
-    {
-      "id": "rss-93018ac16ad10208",
-      "title": "快手 CEO 程一笑：Kling 4.0 模型已经进入游戏和具身智能等场景",
-      "url": "https://www.ithome.com/1/029/686.htm",
-      "date": "2026-11-19T13:36:29+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-11-19T18:58:55.733634+00:00"
     }
   ]
 }
