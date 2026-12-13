@@ -1,6 +1,69 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-13",
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T08:05:50.345197+00:00",
+      "state": "complete",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d13-66b7c21864ddb4e3"
+      ],
+      "developmentKeys": [
+        [
+          "d13-66b7c21864ddb4e3",
+          "d13-66b7c21864ddb4e3"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [],
+      "coverage": "审读制造组织、渠道和存储供应相关正文，复查核心竞品官方岗位。",
+      "knownGaps": [
+        "闪迪对消费 NAND 的需求预测来自会议转述，下游嵌入式料号的合约和交期仍缺。",
+        "民事案件和出口措施需以原始文件核实，本轮未取得可入选的新材料。",
+        "端侧识别流程的人工复核接口可见，跨门店错误与修正成本仍待查。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 6,
+          "publisherGroups": [
+            "Counterpoint",
+            "IT之家",
+            "Samsung Newsroom",
+            "恒玄科技",
+            "海康威视",
+            "闪迪"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 10
+      }
+    },
+    {
       "id": "daily-2026-12-12",
       "date": "2026-12-12",
       "generatedAt": "2026-12-12T00:36:22.362570+00:00",
