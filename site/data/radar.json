@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-  "lastSuccessfulAt": "2026-12-14T10:37:29.117749+00:00",
+  "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+  "lastSuccessfulAt": "2026-12-14T14:03:51.774130+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,35 +45,71 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 32,
-      "matched": 15,
-      "excluded": 17,
+      "matched": 14,
+      "excluded": 18,
       "error": null
     },
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 60,
-      "matched": 12,
-      "excluded": 48,
+      "matched": 8,
+      "excluded": 52,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-14T10:37:29.117749+00:00",
-      "lastSuccessAt": "2026-12-14T10:37:29.117749+00:00",
+      "checkedAt": "2026-12-14T14:03:51.774130+00:00",
+      "lastSuccessAt": "2026-12-14T14:03:51.774130+00:00",
       "received": 50,
-      "matched": 8,
-      "excluded": 42,
+      "matched": 9,
+      "excluded": 41,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "rss-3bc5dd1ae0c4730b",
+      "title": "vivo 头戴降噪耳机推出“暮夜黑”版本：重 238g、至高 75 小时续航，439 元起",
+      "url": "https://www.ithome.com/1/041/769.htm",
+      "date": "2026-12-14T12:35:04+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
+    },
+    {
+      "id": "rss-78e112112e8922bf",
+      "title": "安克睡眠耳机 Sleep 4 开售：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+      "url": "https://www.ithome.com/1/041/749.htm",
+      "date": "2026-12-14T11:00:07+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
+    },
+    {
+      "id": "rss-8b39ec5ba4548bb4",
+      "title": "Grab 32GB DDR5 at its lowest price since July and save $160, now $369",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/grab-32gb-ddr5-at-its-lowest-price-since-july-and-save-usd160-now-usd369-this-fast-v-color-ram-is-the-perfect-upgrade-for-your-gaming-pc-with-rgb-lighting-and-6-000-mt-s-speeds",
+      "date": "2026-12-14T10:39:28+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
+    },
     {
       "id": "rss-85908ea36a8e4dfc",
       "title": "Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs",
@@ -4837,42 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-11-21T10:49:49.727749+00:00"
-    },
-    {
-      "id": "rss-b755a3de5ed8dd2f",
-      "title": "荣耀 3D 打印机曝光，主打“快速”“智能”两大特性",
-      "url": "https://www.ithome.com/1/030/376.htm",
-      "date": "2026-11-21T07:21:03+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "制造与创作",
-      "status": "待核验",
-      "discoveredAt": "2026-11-21T10:49:49.727749+00:00"
-    },
-    {
-      "id": "rss-71eb964eca0c8fb7",
-      "title": "HMD 预热影像定位新机：配四摄模组，将与施耐德合作带回 PureView 品牌",
-      "url": "https://www.ithome.com/1/030/372.htm",
-      "date": "2026-11-21T07:14:53+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-21T10:49:49.727749+00:00"
-    },
-    {
-      "id": "rss-6c60a5b8d16e5821",
-      "title": "手机测试产线部署智元精灵 G2 机器人，智元与蓝思科技达成战略合作",
-      "url": "https://www.ithome.com/1/030/364.htm",
-      "date": "2026-11-21T06:39:35+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-11-21T07:06:41.698027+00:00"
     }
   ]
 }
