@@ -3,7 +3,7 @@
     {
       "id": "daily-2026-12-14",
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T00:38:29.830370+00:00",
+      "generatedAt": "2026-12-14T00:38:56.949655+00:00",
       "state": "partial",
       "bootstrap": false,
       "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
@@ -25,30 +25,33 @@
       "knownGaps": [
         "消费级 NAND 预测缺同料号合同价格、验证周期和交付数据。",
         "机器人部署资料尚缺客户验收门槛、停线退出条件和责任归属。",
-        "暂未核实内存案新裁判或出口限制的实质变化。",
-        "近期新闻正文审读 3/6"
+        "暂未核实内存案新裁判或出口限制的实质变化。"
       ],
       "coverageCheck": {
         "newsResearch": {
-          "passed": false,
-          "bodyCount": 3,
+          "passed": true,
+          "bodyCount": 6,
           "publisherGroups": [
             "BusinessKorea",
+            "IT之家",
+            "Tom's Hardware",
             "仙工智能",
             "闪迪"
           ],
           "requiredBodies": 6,
           "requiredPublisherGroups": 3
         },
-        "passed": false,
+        "passed": true,
         "companies": [
           "作业帮",
+          "华为",
           "猿辅导（小猿）",
           "科大讯飞"
         ],
         "stages": [
           "供应链与采购",
           "制造与交付",
+          "渠道与销售",
           "质量与合规",
           "需求与规划"
         ],
@@ -57,11 +60,78 @@
           "猿辅导（小猿）",
           "科大讯飞"
         ],
-        "gaps": [
-          "近期新闻正文审读 3/6"
-        ],
-        "usableSources": 7
-      }
+        "gaps": [],
+        "usableSources": 10
+      },
+      "revisions": [
+        {
+          "reason": "重试后读到华为定制 HBM、联想手表和传音平板正文，补记筛选和证据边界。",
+          "replacedAt": "2026-12-14T00:38:56.949655+00:00",
+          "edition": {
+            "id": "daily-2026-12-14",
+            "date": "2026-12-14",
+            "generatedAt": "2026-12-14T00:38:29.830370+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d13-e3758927cc7306c7"
+            ],
+            "developmentKeys": [
+              [
+                "d13-e3758927cc7306c7",
+                "d13-e3758927cc7306c7"
+              ]
+            ],
+            "reviewedCount": 1,
+            "failedSources": [
+              "https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04",
+              "公开正文连接超时，本轮未纳入审读。"
+            ],
+            "coverage": "审读存储需求、机器人现场部署及显示组件，复查三家核心竞品官方招聘。",
+            "knownGaps": [
+              "消费级 NAND 预测缺同料号合同价格、验证周期和交付数据。",
+              "机器人部署资料尚缺客户验收门槛、停线退出条件和责任归属。",
+              "暂未核实内存案新裁判或出口限制的实质变化。",
+              "近期新闻正文审读 3/6"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": false,
+                "bodyCount": 3,
+                "publisherGroups": [
+                  "BusinessKorea",
+                  "仙工智能",
+                  "闪迪"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "作业帮",
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [
+                "作业帮",
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "gaps": [
+                "近期新闻正文审读 3/6"
+              ],
+              "usableSources": 7
+            }
+          }
+        }
+      ]
     },
     {
       "id": "daily-2026-12-13",
