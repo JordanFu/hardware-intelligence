@@ -3,8 +3,8 @@
     {
       "id": "daily-2026-12-15",
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T00:51:10.884124+00:00",
-      "state": "partial",
+      "generatedAt": "2026-12-15T00:51:33.544215+00:00",
+      "state": "complete",
       "bootstrap": false,
       "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
       "itemIds": [
@@ -22,23 +22,25 @@
       "knownGaps": [
         "消费设备未见同料号实际合约价与交期。",
         "未查到已核实的新法院实质进展。",
-        "睡眠音频方案缺实际整夜功耗、舒适性及异常场景验收。",
-        "近期新闻正文审读 4/6"
+        "睡眠音频方案缺实际整夜功耗、舒适性及异常场景验收。"
       ],
       "coverageCheck": {
         "newsResearch": {
-          "passed": false,
-          "bodyCount": 4,
+          "passed": true,
+          "bodyCount": 7,
           "publisherGroups": [
             "IT之家",
             "The Elec",
             "Tom's Hardware",
-            "央视新闻"
+            "ZDNET Korea",
+            "央视新闻",
+            "海光信息",
+            "黑鲨"
           ],
           "requiredBodies": 6,
           "requiredPublisherGroups": 3
         },
-        "passed": false,
+        "passed": true,
         "companies": [
           "作业帮",
           "安克创新",
@@ -57,11 +59,78 @@
           "猿辅导（小猿）",
           "科大讯飞"
         ],
-        "gaps": [
-          "近期新闻正文审读 4/6"
-        ],
+        "gaps": [],
         "usableSources": 10
-      }
+      },
+      "revisions": [
+        {
+          "reason": "补全三星、黑鲨和海光的连续正文锚点并重新校验。",
+          "replacedAt": "2026-12-15T00:51:33.544215+00:00",
+          "edition": {
+            "id": "daily-2026-12-15",
+            "date": "2026-12-15",
+            "generatedAt": "2026-12-15T00:51:10.884124+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d15-78e112112e8922bf"
+            ],
+            "developmentKeys": [
+              [
+                "d15-78e112112e8922bf",
+                "d15-78e112112e8922bf"
+              ]
+            ],
+            "reviewedCount": 1,
+            "failedSources": [],
+            "coverage": "复核渠道发售、机器人赛制和存储上游，并核查官方招聘。",
+            "knownGaps": [
+              "消费设备未见同料号实际合约价与交期。",
+              "未查到已核实的新法院实质进展。",
+              "睡眠音频方案缺实际整夜功耗、舒适性及异常场景验收。",
+              "近期新闻正文审读 4/6"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": false,
+                "bodyCount": 4,
+                "publisherGroups": [
+                  "IT之家",
+                  "The Elec",
+                  "Tom's Hardware",
+                  "央视新闻"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "作业帮",
+                "安克创新",
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "渠道与销售",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [
+                "作业帮",
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "gaps": [
+                "近期新闻正文审读 4/6"
+              ],
+              "usableSources": 10
+            }
+          }
+        }
+      ]
     },
     {
       "id": "daily-2026-12-14",
