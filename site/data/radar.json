@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-  "lastSuccessfulAt": "2026-12-15T00:51:47.497616+00:00",
+  "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+  "lastSuccessfulAt": "2026-12-15T00:52:17.047898+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 32,
       "matched": 14,
       "excluded": 18,
@@ -55,8 +55,8 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 60,
       "matched": 2,
       "excluded": 58,
@@ -65,8 +65,8 @@
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-15T00:51:47.497616+00:00",
-      "lastSuccessAt": "2026-12-15T00:51:47.497616+00:00",
+      "checkedAt": "2026-12-15T00:52:17.047898+00:00",
+      "lastSuccessAt": "2026-12-15T00:52:17.047898+00:00",
       "received": 50,
       "matched": 10,
       "excluded": 40,
