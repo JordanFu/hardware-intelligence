@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T00:51:11.020718+00:00",
+  "checkedAt": "2026-12-15T10:39:47.922639+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1119,7 +1119,7 @@
       "scopeNote": "集团统一招聘的OCR能力，未指定学习机或词典笔项目",
       "id": "job-6ad13572c435cde0",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
+      "lastSeen": "2026-12-15T10:39:47.922639+00:00",
       "sourceHash": "46428c6fef15a49e07d70af7d8d0f94c1cd36347c94ff1a8705d6e3c8ba28011",
       "change": "持续可见",
       "versions": [
@@ -1371,8 +1371,8 @@
       "scopeNote": "小学AIGC教育产品，正文未限定设备或学习机团队",
       "id": "job-03f79073b0d9a735",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
-      "sourceHash": "75ac301ab76fbf2cd5c655310538b6d445fe538652807468febf4adbb940b559",
+      "lastSeen": "2026-12-15T10:39:47.922639+00:00",
+      "sourceHash": "953eb0bf948a4a7c944b2d2625f1a353d746f786edddc1dd5f7af034c030e3f6",
       "change": "持续可见",
       "versions": [
         {
@@ -1502,7 +1502,7 @@
       ],
       "id": "job-6c6331e12e6b4c66",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-15T10:39:47.922639+00:00",
       "sourceHash": "2c8e92aeec8845f458bdc658e6f76ca865dda8ad852ef8c28ee8de426eea753f",
       "change": "持续可见",
       "versions": [
@@ -1572,7 +1572,7 @@
       ],
       "id": "job-547c6c04c9807a51",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-03T01:27:10.113883+00:00",
+      "lastSeen": "2026-12-15T10:39:47.922639+00:00",
       "sourceHash": "982ecc6cff1cfeb8d1a745669098f97d72ce74b99df011b75c55a1b7aeae3821",
       "change": "持续可见",
       "versions": [
@@ -2818,49 +2818,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "本轮仅复读既有硬件岗位职责、要求、接口及业务范围；未见实质变化，非完整目录。",
-      "familyChecks": [
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ],
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号"
-        }
-      ],
-      "checkedAt": "2026-11-11T00:44:01.794961+00:00"
-    },
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "当前教研岗位定向复核；不是完整目录，不能从岗位增减推断编制。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
-          "jobIds": [
-            "job-412d1d016a91f620"
-          ],
-          "note": "题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。"
-        },
-        {
-          "family": "供应链",
-          "state": "index",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E9%87%87%E8%B4%AD&page=1&anchorName=jobsList",
-          "note": "当前关键词采购无匹配；未覆盖全目录，不能视为无岗或缺口消失。",
-          "jobIds": []
-        }
-      ],
-      "checkedAt": "2026-11-12T00:50:37.226067+00:00"
-    },
     {
       "company": "科大讯飞",
       "state": "partial",
@@ -6020,6 +5977,60 @@
         }
       ],
       "checkedAt": "2026-12-15T00:51:11.020718+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
+          "note": "集团统一招聘的OCR能力，未指定学习机或词典笔项目",
+          "jobIds": [
+            "job-6ad13572c435cde0"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-15T10:39:47.922639+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "note": "小学AIGC教育产品，正文未限定设备或学习机团队",
+          "jobIds": [
+            "job-03f79073b0d9a735"
+          ]
+        },
+        {
+          "family": "硬件",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号",
+          "jobIds": [
+            "job-6c6331e12e6b4c66"
+          ]
+        },
+        {
+          "family": "供应链",
+          "state": "body",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "note": "正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构",
+          "jobIds": [
+            "job-547c6c04c9807a51"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-15T10:39:47.922639+00:00"
     }
   ],
   "insights": [

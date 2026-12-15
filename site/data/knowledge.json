@@ -1537,17 +1537,15 @@
       "updatedAt": "2026-12-01T00:51:26.698867+00:00"
     },
     "chain-5": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-15T10:39:48.157085+00:00",
       "status": "partial",
-      "assessment": "将同步异常核查对象定位到被测文件版本与账户条件；原有召回完成率问题缺少产品端新的可用回执。",
+      "assessment": "支持文档要求同账号、前台联网和足够云空间，低电量和服务限流均可能延迟同步。",
       "gaps": [
-        "已核美澳两份不同范围的资料；其他市场、具体产品判定和实际包装抽检结果仍待查。",
-        "现场故障与部署成效没有可比当前结果；本次仅核验制造指标的定义和追溯线索。",
-        "Yoto 已说明安装后登记及核验流程，仍缺符合条件、已寄、已报装、核验通过及恢复使用的分阶段实绩。"
+        "送修前最后一页跨端可读的确认结果待实测。"
       ],
       "reviewedFields": [
-        "exercise",
-        "metrics"
+        "flow",
+        "pitfall"
       ],
       "evidence": [
         {
@@ -1594,12 +1592,12 @@
         {
           "itemId": "d03-sync",
           "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-          "checkedAt": "2026-12-03T01:21:56.582360+00:00",
+          "checkedAt": "2026-12-15T10:39:07.120789+00:00",
           "state": "body",
-          "note": "本轮读取正文。将同步异常核查对象定位到被测文件版本与账户条件；原有召回完成率问题缺少产品端新的可用回执。"
+          "note": "支持文档要求同账号、前台联网和足够云空间，低电量和服务限流均可能延迟同步。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
       "patch": {
         "flow": "风险识别与需求 → 验证证据、过程控制与上市条件 对有明确使用限制的设备，还要检查现场条件、训练和责任人员是否满足该型号说明，不能仅凭设备合格就认为现场可用。 对适用美国纽扣电池要求的产品，出货评审同时核对电池仓样件、使用与滥用测试、实物及包装警示和随附说明；不同版本的包材分别检查。 儿童可拆部件发生风险时，记录部件怎样脱落、包装识别码、销售渠道和售后处置凭证。分别记录涉及数量与已办理数量。 固件升级作为召回措施时，登记涉及的序列或批次、设备实际版本、通知和升级回执，再验证修复后的风险。 召回方案更改后，以设备批次和补救版本核对通知范围，分开记录已通知、领取套件及完成更换；在上一版登记为完成的用户仍可能需要第二次联系。",
         "team": "质量、安全、研发、制造与服务协同定义缺陷等级、放行权和整改验证。 MetalFab 官方资料要求指定激光安全负责人并限制进入受控区域的人员；这是特定产品的部署职责样本，不能替代其他产品的法规与风险评估。",
@@ -1723,15 +1721,11 @@
       "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-8": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-15T10:39:48.157085+00:00",
       "status": "partial",
-      "assessment": "核对保外维修的报价、支付与退回接口；内部授权金额和放行人员待查。",
+      "assessment": "寄修条款区分受理、到件和保内确认的时点，维修时间与往返物流应分别记录。",
       "gaps": [
-        "本轮未取得供应商逐笔到账样本及新一轮评估结果。",
-        "原始签核授权、量产结果及其他字段仍需独立资料。",
-        "具体单品的实际订单、售价与成本归集待验证。",
-        "作业帮该岗位的返修批准权及设备恢复记录未知。",
-        "下一份可验证材料是测试授权、阶段验收，还是正式载客许可？"
+        "未见保外授权处理的实测周期或不同服务点履约统计。"
       ],
       "reviewedFields": [
         "flow",
@@ -1782,19 +1776,12 @@
         {
           "itemId": "m30-repair",
           "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
-          "checkedAt": "2026-12-03T01:21:56.476964+00:00",
+          "checkedAt": "2026-12-15T10:39:05.301840+00:00",
           "state": "body",
-          "note": "服务中心检测报价与用户同意分开。"
-        },
-        {
-          "itemId": "m30-repair",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
-          "checkedAt": "2026-12-03T01:22:00.142754+00:00",
-          "state": "body",
-          "note": "复核线上支付时限及超时处理。"
+          "note": "寄修条款区分受理、到件和保内确认的时点，维修时间与往返物流应分别记录。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
       "patch": {
         "team": "经营、产品线与专业职能明确谁决策、谁提供证据、谁对交付负责。 科沃斯岗位样本把退市纳入产品线职责，追觅索引把团队建设、资源协调与经营指标并列；研究时需进一步查明这些责任对应的预算、授权和跨部门接口。 按一次具体物料变更区分寻源、核价、研发样品签收、样品验证和降本核算。供应商管理岗承担样品交付，最终验证与量产放行权需要单独查项目记录。 新品牌可以独立运营产品与社区、逐步建立研发预算，同时沿用母公司技术及售后。核实分工时把已经单列、正在调整和继续共用的能力分开标记。 客服负责检测、跟进和远程指导，并不足以确认其拥有换机、返修或质量放行权。应核对授权和交接记录。 试点分开记录设备提供方、当地运营方、准入评估方，以及每一阶段的放行文件。 华为寄修由服务中心检测和报价，用户决定是否接受。线上限时支付、拒修回寄和收货回执分别对应不同参与方；核查同一工单的记录。",
         "exercise": "为一个跨团队取舍写清最终负责人、异议处理、所需证据和复盘窗口。 从一个新品上线或老产品退出案例，分别列出产品、制造、渠道与服务的交付物，核实谁能调配资源，谁承担未解决的用户问题。 选一个共用固件缺陷，沿品牌反馈、技术排期、用户通知和售后关闭追踪一遍；取一张真实问题单核对有权改优先级的人。 拆解一款学习设备的毛利变化，先固定型号和比较期间。让采购核实器件成本进入哪一批产品，让渠道核实实际净售价，再由经营核对机型组合。 用一张学习机故障工单，分别填写谁接单、谁检测、谁能批准换件、谁确认恢复使用。对照职责正文，在缺失处保留待确认。",
@@ -2277,13 +2264,15 @@
       "updatedAt": "2026-12-03T01:28:18.156140+00:00"
     },
     "track-0": {
-      "attemptedAt": "2026-12-13T10:40:30.492738+00:00",
-      "status": "error",
-      "assessment": "官方正文连接超时。上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。",
+      "attemptedAt": "2026-12-15T10:39:48.157085+00:00",
+      "status": "partial",
+      "assessment": "上课模式保留 SOS 和管理员外呼，X1 系列支持运营商管理员来电，验收要按机型拆开。",
       "gaps": [
-        "官方正文连接超时。上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
+        "未实测跨版本设置生效和紧急联络。"
       ],
-      "reviewedFields": [],
+      "reviewedFields": [
+        "constraint"
+      ],
       "evidence": [
         {
           "itemId": "m28-hwatch",
@@ -2329,12 +2318,12 @@
         {
           "itemId": "m28-hwatch",
           "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
-          "checkedAt": "2026-12-13T10:39:44.633380+00:00",
-          "state": "error",
-          "note": "官方正文连接超时。上课禁用保留部分联系功能，特殊系列的管理员呼叫规则有差异，未实测通知与紧急联络。"
+          "checkedAt": "2026-12-15T10:39:07.833305+00:00",
+          "state": "body",
+          "note": "上课模式保留 SOS 和管理员外呼，X1 系列支持运营商管理员来电，验收要按机型拆开。"
         }
       ],
-      "reviewedAt": "2026-12-11T10:43:40.752535+00:00",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
       "patch": {
         "examples": "Meta、Apple、Samsung、雷鸟；本轮新增 XREAL 作为渠道与服务研究对象，不构成排名。",
         "constraint": "佩戴舒适度、续航、隐私和持续使用 离线能力需按字幕、翻译等具体任务核验手机依赖、App 版本和预下载资源；不能仅凭“离线”断言数据不出端。 记录功能还应分别核对音频、转写、摘要与标签：雷鸟Life Log声明不存原始音频，但仍保留文字，不能据此推断没有个人数据留存。 儿童手表的远程规则需观察表端状态。华为上课禁用排查先核对时段与节假日，再核网络并可更换管理员。 穿戴产品的热风险会随应用负载和使用时长变化。影目 AIR3 召回公告限定了受影响批次，并将长时间运行部分第三方应用与左镜腿可能过热联系起来。 对带摄像头和语音回复的眼镜，抽查模拟任务中所说的动作是否有外部执行回执，并检查旁人摄录和场景警示是否能被正确处理。 儿童手表的防护指标要回到具体机型和使用说明。记录厂商测试条件、排除的活动及磨损影响，分别回答实验室通过与家长能否在泳池使用。 按型号列明上课时保留的联系能力。SOS 呼叫结束有多种可能，支持人员还须核对接听状态。 Apple 亲子设置允许子女暂时退出课堂时间，家长会收到通知，孩子放低手腕后恢复限制。要验证例外处理，可分开检查手表状态、管理端提示和恢复时点。",
@@ -4754,6 +4743,15 @@
         "chain-2",
         "chain-4",
         "track-1"
+      ],
+      "decisions": []
+    },
+    {
+      "completedAt": "2026-12-15T10:39:48.157085+00:00",
+      "reviewedNodes": [
+        "chain-5",
+        "chain-8",
+        "track-0"
       ],
       "decisions": []
     }
@@ -25950,6 +25948,200 @@
           "checkedAt": "2026-12-15T00:51:19.146733+00:00",
           "state": "body",
           "note": "小米研究页面报告特定机器人与任务分布的域外成功率，复核试验条件应保留机器人、场景及任务定义。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-5",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
+      "status": "partial",
+      "assessment": "支持文档要求同账号、前台联网和足够云空间，低电量和服务限流均可能延迟同步。",
+      "gaps": [
+        "送修前最后一页跨端可读的确认结果待实测。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "pitfall"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d03-sync",
+          "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+          "facts": [
+            {
+              "claim": "支持文档提供了单份笔记同步异常时的上传端操作。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+              "locator": "第七节·部分华为笔记无法同步"
+            },
+            {
+              "claim": "华为说明同一账号开启笔记同步的设备会同步删除数据。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+              "locator": "华为云空间·HarmonyOS 5.0及以上"
+            }
+          ],
+          "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "43846c6a25114d0d92e2dc21f2d48edec0b8a67d279f586041e538502a78ddff",
+              "readAt": "2026-12-03T01:21:56.582360+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "939d62b6fc913e250949b78e0d6c6a6ad67ccbae572c19089ca298b71c0c6336",
+              "readAt": "2026-12-03T01:21:56.599797+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d03-sync",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+          "checkedAt": "2026-12-15T10:39:07.120789+00:00",
+          "state": "body",
+          "note": "支持文档要求同账号、前台联网和足够云空间，低电量和服务限流均可能延迟同步。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-8",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
+      "status": "partial",
+      "assessment": "寄修条款区分受理、到件和保内确认的时点，维修时间与往返物流应分别记录。",
+      "gaps": [
+        "未见保外授权处理的实测周期或不同服务点履约统计。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m30-repair",
+          "title": "保外寄修谁能决定动手维修？从服务中心报价追到用户授权",
+          "facts": [
+            {
+              "claim": "华为条款披露保外报价未被接受时的处理动作。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "locator": "寄修条款 · 保外维修"
+            },
+            {
+              "claim": "在线支付说明写明报价后支付期限为 24 小时。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "locator": "支付时限问答"
+            }
+          ],
+          "boundary": "寄修公开条款说明用户与服务中心的接口。内部折扣权限、退款审批额度和实际回寄耗时未知。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "26c6f6f91e384a0d6d0143f3b2e2f771d204e28a39e0984843fc93effa3593aa",
+              "readAt": "2026-11-30T00:43:21.110363+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00940318/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "64c4f4330e59050cfb992ae5e33dcd2bf2098dbcc57fd52b816192443eccb19e",
+              "readAt": "2026-11-30T00:43:20.846145+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m30-repair",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-provisions/",
+          "checkedAt": "2026-12-15T10:39:05.301840+00:00",
+          "state": "body",
+          "note": "寄修条款区分受理、到件和保内确认的时点，维修时间与往返物流应分别记录。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-0",
+      "reviewedAt": "2026-12-15T10:39:48.157085+00:00",
+      "status": "partial",
+      "assessment": "上课模式保留 SOS 和管理员外呼，X1 系列支持运营商管理员来电，验收要按机型拆开。",
+      "gaps": [
+        "未实测跨版本设置生效和紧急联络。"
+      ],
+      "reviewedFields": [
+        "constraint"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m28-hwatch",
+          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
+          "facts": [
+            {
+              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "locator": "设置说明，机型差异及禁用期间行为段"
+            },
+            {
+              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "locator": "SOS 启动及停止条件"
+            }
+          ],
+          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
+              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
+              "readAt": "2026-11-28T00:45:12.460479+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m28-hwatch",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2026-12-15T10:39:07.833305+00:00",
+          "state": "body",
+          "note": "上课模式保留 SOS 和管理员外呼，X1 系列支持运营商管理员来电，验收要按机型拆开。"
         }
       ]
     }
