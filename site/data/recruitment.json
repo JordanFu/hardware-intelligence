@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T10:39:47.922639+00:00",
+  "checkedAt": "2026-12-16T01:50:55.881437+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1029,7 +1029,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-15T00:51:11.020718+00:00",
+      "lastSeen": "2026-12-16T01:50:55.881437+00:00",
       "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
@@ -1435,8 +1435,8 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-15T00:51:11.020718+00:00",
-      "sourceHash": "1d7b68c8045408e7926765eff58d0f0771db907d64ed30415aac135c83573e93",
+      "lastSeen": "2026-12-16T01:50:55.881437+00:00",
+      "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
       "change": "持续可见",
       "versions": [
         {
@@ -1701,8 +1701,8 @@
       "scopeNote": "题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
       "id": "job-412d1d016a91f620",
       "firstSeen": "2026-11-12T00:50:37.226067+00:00",
-      "lastSeen": "2026-12-15T00:51:11.020718+00:00",
-      "sourceHash": "b840933e8cb161afa512f5f322dbeb535b99d6b728505e04401ae15c2c1e8d41",
+      "lastSeen": "2026-12-16T01:50:55.881437+00:00",
+      "sourceHash": "954be30d9e754e597617c4f06d1d760bfb5b65d847d6880607529387e9b5c85e",
       "change": "持续可见",
       "versions": [
         {
@@ -2818,69 +2818,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "当前教研岗位定向复核；不是完整目录，不能从岗位增减推断编制。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
-          "jobIds": [
-            "job-72c2576db513719a"
-          ],
-          "note": "涉及理科学科和大模型内容标准，未限定学习机业务"
-        }
-      ],
-      "checkedAt": "2026-11-12T00:50:37.226067+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "定向复核既有岗位ID，职责整理未变；非完整岗位目录，日期变化不证明新增编制或重开。",
-      "familyChecks": [
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
-          "jobIds": [
-            "job-c1045357d5154cb3"
-          ],
-          "note": "消费者业务渠道，未指明学习机产品线；当前正文复核未见实质职责变化。"
-        }
-      ],
-      "checkedAt": "2026-11-13T00:47:25.669231+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "定向复核既有岗位ID，职责整理未变；非完整岗位目录，日期变化不证明新增编制或重开。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-          "jobIds": [
-            "job-03f79073b0d9a735"
-          ],
-          "note": "小学AIGC教育产品，正文未限定设备或学习机团队；当前正文复核未见实质职责变化。"
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
-          "jobIds": [
-            "job-1aaf56ee506f9b32"
-          ],
-          "note": "海豚AI一对一教学服务，未提学习硬件销售；当前正文复核未见实质职责变化。"
-        }
-      ],
-      "checkedAt": "2026-11-13T00:47:25.669231+00:00"
-    },
     {
       "company": "作业帮",
       "state": "partial",
@@ -6031,6 +5968,60 @@
         }
       ],
       "checkedAt": "2026-12-15T10:39:47.922639+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16T01:50:55.881437+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16T01:50:55.881437+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "partial",
+      "complete": false,
+      "note": "题库审核与错题反馈，未指名硬件产品。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "题库审核与错题反馈，未指名硬件产品。",
+          "jobIds": [
+            "job-412d1d016a91f620"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16T01:50:55.881437+00:00"
     }
   ],
   "insights": [
