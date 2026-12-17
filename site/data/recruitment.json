@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T01:50:55.881437+00:00",
+  "checkedAt": "2026-12-17T00:47:04.152565+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1029,8 +1029,8 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-16T01:50:55.881437+00:00",
-      "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
+      "lastSeen": "2026-12-17T00:47:04.152565+00:00",
+      "sourceHash": "7e49a9f87833dda3bdd8cde8f450744f5c505ec630fa7512723b73c74ac87d34",
       "change": "持续可见",
       "versions": [
         {
@@ -1435,8 +1435,8 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-16T01:50:55.881437+00:00",
-      "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
+      "lastSeen": "2026-12-17T00:47:04.152565+00:00",
+      "sourceHash": "1d7b68c8045408e7926765eff58d0f0771db907d64ed30415aac135c83573e93",
       "change": "持续可见",
       "versions": [
         {
@@ -2818,60 +2818,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "同ID定向复核，职责未变；非完整岗位目录。",
-      "familyChecks": [
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
-          "jobIds": [
-            "job-dee6ed39b271d521"
-          ],
-          "note": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队；当前正文未见实质变化。"
-        }
-      ],
-      "checkedAt": "2026-11-14T00:44:10.803458+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "同ID定向复核，职责未变；非完整岗位目录。",
-      "familyChecks": [
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
-          "jobIds": [
-            "job-6ad13572c435cde0"
-          ],
-          "note": "集团统一招聘的OCR能力，未指定学习机或词典笔项目；当前正文未见实质变化。"
-        }
-      ],
-      "checkedAt": "2026-11-14T00:44:10.803458+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "复查同ID硬件岗位，职责和业务归属未变；未扫描完整目录。",
-      "familyChecks": [
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
-          "jobIds": [
-            "job-797f93614cde9bde"
-          ],
-          "note": "消费电子失效分析岗位，未限定学习机；本轮未见实质职责变化。"
-        }
-      ],
-      "checkedAt": "2026-11-14T10:44:31.902746+00:00"
-    },
     {
       "company": "猿辅导（小猿）",
       "state": "partial",
@@ -6022,6 +5968,58 @@
         }
       ],
       "checkedAt": "2026-12-16T01:50:55.881437+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-17T00:47:04.152565+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-17T00:47:04.152565+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-17T00:47:04.152565+00:00"
     }
   ],
   "insights": [

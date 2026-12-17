@@ -1,6 +1,70 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-17",
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T00:47:04.013676+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d17-435a89c59fcf0776"
+      ],
+      "developmentKeys": [
+        [
+          "d17-435a89c59fcf0776",
+          "d17-435a89c59fcf0776"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [
+        "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "审读跨品牌联调、存储与芯片出口以及官方招聘。",
+      "knownGaps": [
+        "跨品牌联调仍缺逐机型测试结果与量产售后责任。",
+        "出口政策仍待核对具体规则。",
+        "内存案未核实新的公开实质进展。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 8,
+          "publisherGroups": [
+            "GEEKOM",
+            "Reuters",
+            "云深处",
+            "央视新闻",
+            "寒武纪",
+            "小米",
+            "小鹏",
+            "新浪科技"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 10
+      }
+    },
+    {
       "id": "daily-2026-12-16",
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T01:50:55.726172+00:00",
