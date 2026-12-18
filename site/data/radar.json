@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-  "lastSuccessfulAt": "2026-12-18T10:45:07.800477+00:00",
+  "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+  "lastSuccessfulAt": "2026-12-18T16:14:41.183190+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,35 +45,107 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 32,
-      "matched": 13,
-      "excluded": 19,
+      "matched": 14,
+      "excluded": 18,
       "error": null
     },
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 60,
-      "matched": 5,
-      "excluded": 55,
+      "matched": 6,
+      "excluded": 54,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-18T10:45:07.800477+00:00",
-      "lastSuccessAt": "2026-12-18T10:45:07.800477+00:00",
+      "checkedAt": "2026-12-18T16:14:41.183190+00:00",
+      "lastSuccessAt": "2026-12-18T16:14:41.183190+00:00",
       "received": 50,
-      "matched": 5,
-      "excluded": 45,
+      "matched": 4,
+      "excluded": 46,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "rss-a57bd75a8c33cd57",
+      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "url": "https://www.ithome.com/1/044/341.htm",
+      "date": "2026-12-18T15:16:18+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
+    {
+      "id": "rss-1c2a140a5cb9bf0e",
+      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
+      "url": "https://www.ithome.com/1/044/338.htm",
+      "date": "2026-12-18T15:02:45+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
+    {
+      "id": "rss-cc5b22c47320292f",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+      "date": "2026-12-18T13:20:37+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
+    {
+      "id": "rss-6462bf666c596a0b",
+      "title": "SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor",
+      "url": "https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor",
+      "date": "2026-12-18T13:00:48+00:00",
+      "sourceId": "cnx",
+      "source": "CNX Software",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
+    {
+      "id": "rss-887341efa619cb82",
+      "title": "“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场",
+      "url": "https://www.ithome.com/1/044/256.htm",
+      "date": "2026-12-18T10:47:35+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
+    {
+      "id": "rss-e5ada2a3824086fd",
+      "title": "价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定",
+      "url": "https://www.ithome.com/1/044/252.htm",
+      "date": "2026-12-18T10:28:39+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T16:14:41.183190+00:00"
+    },
     {
       "id": "rss-55b46b3ec6906d51",
       "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
@@ -4801,78 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-11-26T10:52:17.150128+00:00"
-    },
-    {
-      "id": "rss-525a0d05e7d947c6",
-      "title": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU",
-      "url": "https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu",
-      "date": "2026-11-26T03:29:29+00:00",
-      "sourceId": "cnx",
-      "source": "CNX Software",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T10:52:17.150128+00:00"
-    },
-    {
-      "id": "rss-a4c25f8878bbe597",
-      "title": "韩国推出考场反作弊系统 Detect AI：靠无线电波识别 AI 智能眼镜，12 月 9 日首秀",
-      "url": "https://www.ithome.com/1/032/542.htm",
-      "date": "2026-11-25T23:28:31+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T00:46:01.783727+00:00"
-    },
-    {
-      "id": "rss-d303f77ae3b51814",
-      "title": "[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself",
-      "url": "https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself",
-      "date": "2026-11-25T19:00:00+00:00",
-      "sourceId": "samsung",
-      "source": "Samsung Newsroom",
-      "tier": "官方一手",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T19:56:31.188956+00:00"
-    },
-    {
-      "id": "rss-20f27e93f9acd54c",
-      "title": "Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications",
-      "url": "https://www.cnx-software.com/2026/11/25/graperain-allwinner-a733-system-on-module-and-development-board",
-      "date": "2026-11-25T13:46:43+00:00",
-      "sourceId": "cnx",
-      "source": "CNX Software",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T19:56:31.188956+00:00"
-    },
-    {
-      "id": "rss-b666f9cd674f8145",
-      "title": "Buying single sticks of DDR5 memory can save you more than buying a kit",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/buying-single-sticks-of-ddr5-memory-can-save-you-more-than-buying-a-kit-16gb-kits-are-less-than-half-the-price-of-2-x-16gb-at-amazon-and-newegg",
-      "date": "2026-11-25T13:43:08+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T19:56:31.188956+00:00"
-    },
-    {
-      "id": "rss-295652878049ae08",
-      "title": "SK 海力士计划 4 至 5 年内量产 3D DRAM，首款产品采用 100 层堆叠",
-      "url": "https://www.ithome.com/1/032/496.htm",
-      "date": "2026-11-25T13:33:04+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T19:56:31.188956+00:00"
     }
   ]
 }
