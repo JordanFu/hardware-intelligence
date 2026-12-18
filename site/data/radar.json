@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-  "lastSuccessfulAt": "2026-12-17T16:34:10.532805+00:00",
+  "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+  "lastSuccessfulAt": "2026-12-18T00:46:07.865427+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,18 +15,18 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 50,
-      "matched": 5,
-      "excluded": 45,
+      "matched": 6,
+      "excluded": 44,
       "error": null
     },
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 10,
       "matched": 0,
       "excluded": 10,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 32,
       "matched": 13,
       "excluded": 19,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 60,
-      "matched": 8,
-      "excluded": 52,
+      "matched": 5,
+      "excluded": 55,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-17T16:34:10.532805+00:00",
-      "lastSuccessAt": "2026-12-17T16:34:10.532805+00:00",
+      "checkedAt": "2026-12-18T00:46:07.865427+00:00",
+      "lastSuccessAt": "2026-12-18T00:46:07.865427+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,54 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-d38709204afa7cb0",
+      "title": "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
+      "url": "https://www.ithome.com/1/043/799.htm",
+      "date": "2026-12-17T23:12:38+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T00:46:07.865427+00:00"
+    },
+    {
+      "id": "rss-17810fc7c4597264",
+      "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+      "url": "https://www.ithome.com/1/043/794.htm",
+      "date": "2026-12-17T22:45:14+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T00:46:07.865427+00:00"
+    },
+    {
+      "id": "rss-9297c73201471415",
+      "title": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
+      "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
+      "date": "2026-12-17T21:00:00+00:00",
+      "sourceId": "samsung",
+      "source": "Samsung Newsroom",
+      "tier": "官方一手",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T00:46:07.865427+00:00"
+    },
+    {
+      "id": "rss-36a8b508bb443e33",
+      "title": "Micron announces $25 billion HBM packaging facility in New York state",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+      "date": "2026-12-17T20:00:00+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-18T00:46:07.865427+00:00"
+    },
     {
       "id": "rss-98b5c41ea95b0a50",
       "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
@@ -4823,54 +4871,6 @@
       "source": "IT之家",
       "tier": "媒体补充",
       "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T08:33:03.262392+00:00"
-    },
-    {
-      "id": "rss-5689346a88f3bf5e",
-      "title": "漫步者推出 W200BT Go 颈挂式运动蓝牙耳机：IP55 认证、30 小时续航，139 元",
-      "url": "https://www.ithome.com/1/032/137.htm",
-      "date": "2026-11-25T07:10:26+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T08:33:03.262392+00:00"
-    },
-    {
-      "id": "rss-b580efedb85437ff",
-      "title": "时隔 24 年佳能再次推出 ArF 干式半导体光刻机新产品，可满足存储芯片制造需求",
-      "url": "https://www.ithome.com/1/032/135.htm",
-      "date": "2026-11-25T07:05:46+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T08:33:03.262392+00:00"
-    },
-    {
-      "id": "rss-f942e13b23d0a4b6",
-      "title": "铁三角推出耳挂式耳机 ATH-EM7xC：锻铝外壳，支持 USB-C 连接",
-      "url": "https://www.ithome.com/1/032/134.htm",
-      "date": "2026-11-25T07:03:34+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-11-25T08:33:03.262392+00:00"
-    },
-    {
-      "id": "rss-4d87c37acf0c7427",
-      "title": "已知首个只住深海的樽海鞘：水下机器人发现新物种，身体近乎透明",
-      "url": "https://www.ithome.com/1/032/128.htm",
-      "date": "2026-11-25T06:54:59+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
       "status": "待核验",
       "discoveredAt": "2026-11-25T08:33:03.262392+00:00"
     }
