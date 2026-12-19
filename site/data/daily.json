@@ -1,6 +1,73 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-19",
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T00:45:25.075128+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d19-b5c9c528c65d2bc2"
+      ],
+      "developmentKeys": [
+        [
+          "d19-b5c9c528c65d2bc2",
+          "d19-b5c9c528c65d2bc2"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [
+        "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "审读学习平板、存储、制造和合规，核查核心竞品官方招聘。",
+      "knownGaps": [
+        "学习平板内容权益、家长管控和渠道退换责任待核。",
+        "内存合同、替代验证周期及交付仍需逐料号核查。",
+        "内存案未核实新的实体裁判。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 9,
+          "publisherGroups": [
+            "Counterpoint",
+            "IT之家",
+            "Micron",
+            "The Elec",
+            "哔哩哔哩",
+            "地平线",
+            "工信部",
+            "思特威",
+            "香港考评局"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "华为",
+          "小米",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "gaps": [],
+        "usableSources": 11
+      }
+    },
+    {
       "id": "daily-2026-12-18",
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T00:45:30.338031+00:00",
