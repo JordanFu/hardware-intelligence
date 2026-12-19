@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T00:45:25.351517+00:00",
+  "checkedAt": "2026-12-19T10:36:14.472086+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -671,8 +671,8 @@
       "scopeNote": "初中化学教学支持，正文未说明学习机归属",
       "id": "job-d8e8f5d6a35caf48",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-11-12T00:50:37.226067+00:00",
-      "sourceHash": "28fb20bccaec30ca069fd9c4c307b705e1a1a965da68388447cf15a85b9ca549",
+      "lastSeen": "2026-12-19T10:36:14.472086+00:00",
+      "sourceHash": "c0e4fa791f81121e4c2dfa2c58c0c196c3abb6f586aa8603d05e13a0d3aa739d",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -848,8 +848,8 @@
       ],
       "id": "job-f3f120078f21d7a5",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-10T10:39:55.236769+00:00",
-      "sourceHash": "7056e7e13deeab712e8b292e4078f3fcbf5495fa5db91f17b634a6486c4efcc4",
+      "lastSeen": "2026-12-19T10:36:14.472086+00:00",
+      "sourceHash": "c0e4fa791f81121e4c2dfa2c58c0c196c3abb6f586aa8603d05e13a0d3aa739d",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -941,8 +941,8 @@
       "scopeNote": "教辅图书经销商渠道；不能作为学习机零售组织证据",
       "id": "job-a74c7e3ad3b31f9d",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-02T10:42:27.713734+00:00",
-      "sourceHash": "a6c12dd37221f9b7b7a62acb27d41e8acc0b2d55cfc34f9622322c44a0adeed9",
+      "lastSeen": "2026-12-19T10:36:14.472086+00:00",
+      "sourceHash": "c0e4fa791f81121e4c2dfa2c58c0c196c3abb6f586aa8603d05e13a0d3aa739d",
       "change": "来源明确关闭",
       "versions": [
         {
@@ -1029,7 +1029,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-19T00:45:25.351517+00:00",
+      "lastSeen": "2026-12-19T10:36:14.342820+00:00",
       "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
@@ -1245,7 +1245,7 @@
       "scopeNote": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机",
       "id": "job-64eaead4b243a34c",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-11T00:43:09.907209+00:00",
+      "lastSeen": "2026-12-19T10:36:14.472086+00:00",
       "sourceHash": "d367fee8f52072da2786051fc233e03f2d8bd9886ef73c5619bfbf8fe35f8c33",
       "change": "持续可见",
       "versions": [
@@ -1435,8 +1435,8 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-19T00:45:25.351517+00:00",
-      "sourceHash": "1d7b68c8045408e7926765eff58d0f0771db907d64ed30415aac135c83573e93",
+      "lastSeen": "2026-12-19T10:36:14.342820+00:00",
+      "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
       "change": "持续可见",
       "versions": [
         {
@@ -1618,7 +1618,7 @@
       ],
       "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
       "postedAt": "2026-11-09",
-      "access": "正文可见",
+      "access": "明确关闭",
       "responsibilities": [
         "统筹直播渠道策略、组品、内容与团队，联看成交、退款及履约成本"
       ],
@@ -1637,14 +1637,38 @@
       "scopeNote": "海豚AI一对一教学服务，未提学习硬件销售",
       "id": "job-1aaf56ee506f9b32",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-11T00:43:09.907209+00:00",
-      "sourceHash": "ebefa53f81d0919020059426ec3be4c0ee375db490694a5849f1acf2620897a3",
-      "change": "持续可见",
+      "lastSeen": "2026-12-19T10:36:14.472086+00:00",
+      "sourceHash": "14b39ac701ca2d9378b783c1b94c502b0c9ef77d7260b3d67fe7b7b436a1fadb",
+      "change": "来源明确关闭",
       "versions": [
         {
           "observedAt": "2026-11-09T02:30:42.120805+00:00",
           "sourceHash": "d02a538ee71836d31017d9e08d9cdd6bf927152a352e5f9836e50007bb6b4a71",
           "access": "正文可见",
+          "title": "直播运营负责人",
+          "family": "渠道",
+          "location": "原文未标地点",
+          "responsibilities": [
+            "统筹直播渠道策略、组品、内容与团队，联看成交、退款及履约成本"
+          ],
+          "interfaces": [
+            "原文：协同产品、教研、学管与后端销售；定价按审批边界落地，前端承诺需与交付一致"
+          ],
+          "requirements": [
+            "教育直播操盘、组品分析、团队管理及后端转化经验"
+          ],
+          "stages": [
+            "渠道与销售",
+            "服务与生命周期"
+          ],
+          "businessScope": "相邻业务参考",
+          "scopeNote": "海豚AI一对一教学服务，未提学习硬件销售",
+          "educationCategories": null
+        },
+        {
+          "observedAt": "2026-12-19T10:36:14.472086+00:00",
+          "sourceHash": "14b39ac701ca2d9378b783c1b94c502b0c9ef77d7260b3d67fe7b7b436a1fadb",
+          "access": "明确关闭",
           "title": "直播运营负责人",
           "family": "渠道",
           "location": "原文未标地点",
@@ -2815,117 +2839,17 @@
       "fields": [],
       "before": {},
       "after": {}
+    },
+    {
+      "jobId": "job-1aaf56ee506f9b32",
+      "observedAt": "2026-12-19T10:36:14.472086+00:00",
+      "kind": "来源明确关闭",
+      "fields": [],
+      "before": {},
+      "after": {}
     }
   ],
   "scans": [
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "本轮同ID正文职责、要求、地点和业务边界未见实质变化，保留原整理；非完整目录。",
-      "familyChecks": [
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
-          "note": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机",
-          "jobIds": [
-            "job-64eaead4b243a34c"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-17T00:45:51.386437+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "本轮同ID正文职责、要求、地点和业务边界未见实质变化，保留原整理；非完整目录。",
-      "familyChecks": [
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-17T00:45:51.386437+00:00"
-    },
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "逐项查阅职位正文，未覆盖完整招聘目录。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ecbe641a-b8c4-4a0f-ad07-1d3c4cb4e0ad",
-          "note": "实验教学内容产品，未指定学习机或其他终端。",
-          "jobIds": [
-            "job-dd7170f66b3021a8"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-18T10:46:04.282488+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "逐项查阅职位正文，未覆盖完整招聘目录。",
-      "familyChecks": [
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
-          "note": "消费者业务渠道，未指明学习机产品线",
-          "jobIds": [
-            "job-c1045357d5154cb3"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-18T10:46:04.282488+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "逐项查阅职位正文，未覆盖完整招聘目录。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-          "note": "小学AIGC教育产品，正文未限定设备或学习机团队",
-          "jobIds": [
-            "job-03f79073b0d9a735"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-18T10:46:04.282488+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "复核已知岗位ID，未遍历公司全部职位。",
-      "familyChecks": [
-        {
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
-          "family": "供应链",
-          "state": "body",
-          "jobIds": [
-            "job-547c6c04c9807a51"
-          ],
-          "note": "正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构"
-        }
-      ],
-      "checkedAt": "2026-11-19T00:51:20.508892+00:00"
-    },
     {
       "company": "科大讯飞",
       "state": "partial",
@@ -6032,6 +5956,122 @@
         }
       ],
       "checkedAt": "2026-12-19T00:45:25.351517+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.342820+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.342820+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.342820+00:00"
+    },
+    {
+      "company": "作业帮",
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/dcfceae0-9c23-47ba-aac8-1a3ccbb2142b",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/dcfceae0-9c23-47ba-aac8-1a3ccbb2142b",
+          "note": "官方详情明确显示该岗位停止招聘，同岗位族其他职位仍待查。",
+          "jobIds": []
+        },
+        {
+          "family": "硬件",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "note": "官方详情明确显示该岗位停止招聘，同岗位族其他职位仍待查。",
+          "jobIds": []
+        },
+        {
+          "family": "渠道",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/5c016df5-2a57-4758-b3e3-4a58eb276ffe",
+          "note": "官方详情明确显示该岗位停止招聘，同岗位族其他职位仍待查。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.472086+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "供应链",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
+          "note": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机",
+          "jobIds": [
+            "job-64eaead4b243a34c"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.472086+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
+      "complete": false,
+      "state": "partial",
+      "familyChecks": [
+        {
+          "family": "渠道",
+          "state": "scope_gap",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
+          "note": "官方详情明确显示该岗位停止招聘，同岗位族其他职位仍待查。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-19T10:36:14.472086+00:00"
     }
   ],
   "insights": [
