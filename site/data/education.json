@@ -126,7 +126,7 @@
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
       "reviewedAt": "2026-12-19T10:36:14.803561+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "作业帮"
       ]
@@ -183,7 +183,7 @@
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
       "reviewedAt": "2026-12-19T10:36:14.803561+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "科大讯飞",
         "讯飞"
@@ -245,7 +245,7 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2026-12-19T10:36:14.803561+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
@@ -305,7 +305,7 @@
       ],
       "updatedAt": "2026-11-19T00:51:40.404223+00:00",
       "reviewedAt": "2026-12-17T10:40:24.584789+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "小天才"
       ]
@@ -622,7 +622,7 @@
         }
       ],
       "updatedAt": "2026-11-21T00:46:30.147094+00:00",
-      "reviewedAt": "2026-12-19T10:36:14.803561+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -795,7 +795,7 @@
         }
       ],
       "updatedAt": "2026-11-24T00:50:43.175847+00:00",
-      "reviewedAt": "2026-12-17T10:40:24.584789+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -849,7 +849,7 @@
       ],
       "updatedAt": "2026-11-20T00:43:29.502492+00:00",
       "reviewedAt": "2026-12-17T10:40:24.584789+00:00",
-      "lastReviewStatus": "reviewed"
+      "lastReviewStatus": "error"
     },
     {
       "id": "huawei-watch-classmode",
@@ -7674,6 +7674,89 @@
           "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-20T00:45:02.426562+00:00",
+      "summary": "补查儿童手表、阅读器和录音设备的公开资料及访问失败。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-20T00:45:02.067755+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to smart.zuoyebang.com port 443 after 12010 ms: Timeout was reached"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-20T00:45:02.070009+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to edu.iflytek.com port 443 after 12003 ms: Timeout was reached"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-20T00:44:50.919381+00:00",
+          "state": "body",
+          "note": "开发者说明列出时长与答案解析管理，具体权限按应用和设备版本核验。"
+        },
+        {
+          "company": "小天才",
+          "categoryIds": [
+            "watch"
+          ],
+          "name": "小天才 · 常见问题",
+          "url": "https://www.okii.com/html/pc/service/service_question.html",
+          "checkedAt": "2026-12-20T00:45:02.087304+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to www.okii.com port 443 after 12010 ms: Timeout was reached"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "checkedAt": "2026-12-20T00:44:50.642071+00:00",
+          "state": "body",
+          "note": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。"
+        },
+        {
+          "company": "文石 BOOX",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "文石帮助 · 阅读数据同步和备份",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2026-12-20T00:44:51.238126+00:00",
+          "state": "body",
+          "note": "文石支持文档要求核对账号、服务器及文件目录，阅读进度和手写笔记的同步需按这些前提检查。"
+        },
+        {
+          "company": "掌阅",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "IT之家整理掌阅 SmartOS 2.4 更新说明",
+          "url": "https://m.ithome.com/html/811360.htm",
+          "checkedAt": "2026-12-20T00:45:02.098257+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to m.ithome.com port 443 after 12009 ms: Timeout was reached"
+        }
+      ]
     }
   ],
   "history": [
@@ -12331,6 +12414,55 @@
       "reviewedAt": "2026-12-19T10:36:14.803561+00:00",
       "status": "error",
       "assessment": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。",
+      "changes": {}
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to smart.zuoyebang.com port 443 after 12010 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to edu.iflytek.com port 443 after 12003 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "reviewed",
+      "assessment": "开发者说明列出时长与答案解析管理，具体权限按应用和设备版本核验。",
+      "changes": {}
+    },
+    {
+      "profileId": "okii-watch",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to www.okii.com port 443 after 12010 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-pen",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "reviewed",
+      "assessment": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。",
+      "changes": {}
+    },
+    {
+      "profileId": "boox-reading-workflow",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "reviewed",
+      "assessment": "文石支持文档要求核对账号、服务器及文件目录，阅读进度和手写笔记的同步需按这些前提检查。",
+      "changes": {}
+    },
+    {
+      "profileId": "ireader-smartos",
+      "reviewedAt": "2026-12-20T00:45:02.426562+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to m.ithome.com port 443 after 12009 ms: Timeout was reached",
       "changes": {}
     }
   ],

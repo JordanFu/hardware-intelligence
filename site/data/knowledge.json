@@ -934,7 +934,7 @@
       "updatedAt": "2026-12-01T00:51:26.698867+00:00"
     },
     "chain-4": {
-      "attemptedAt": "2026-12-17T00:47:23.152212+00:00",
+      "attemptedAt": "2026-12-20T00:45:02.581227+00:00",
       "status": "partial",
       "assessment": "靖邦披露首件板按工程图纸、BOM 或 Gerber 检验，工艺、产线与质量须以一致版本核对。",
       "gaps": [
@@ -989,12 +989,12 @@
         {
           "itemId": "m29-jb",
           "url": "https://m.cnpcba.cn/index.php/about-39",
-          "checkedAt": "2026-12-17T00:47:21.308059+00:00",
+          "checkedAt": "2026-12-20T00:44:50.649709+00:00",
           "state": "body",
           "note": "靖邦披露首件板按工程图纸、BOM 或 Gerber 检验，工艺、产线与质量须以一致版本核对。"
         }
       ],
-      "reviewedAt": "2026-12-17T00:47:23.152212+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
       "patch": {
         "team": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。 换线核料时由过程质检将首件板实物与图纸、BOM 对照。批次出货检查另有对应记录；客户与代工商的签核权需查具体质量约定。",
         "exercise": "沿一次试产异常核对设计版本、工艺条件和关闭证据；为进入下一阶段列清交付物、依赖、验收人和未关闭问题。Autodesk阶段门说明可作为检查框架，系统状态完成不能替代实际验证。",
@@ -1331,7 +1331,7 @@
       "updatedAt": "2026-12-03T01:28:18.156140+00:00"
     },
     "chain-2": {
-      "attemptedAt": "2026-12-17T00:47:23.152212+00:00",
+      "attemptedAt": "2026-12-20T00:45:02.581227+00:00",
       "status": "partial",
       "assessment": "Android 接口区分已经安装、可下载和在线支持的语言。验收应检查指定语言包和设备断网后的行为。",
       "gaps": [
@@ -1386,12 +1386,12 @@
         {
           "itemId": "e28-lang",
           "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
-          "checkedAt": "2026-12-17T00:47:22.705099+00:00",
+          "checkedAt": "2026-12-20T00:44:51.910792+00:00",
           "state": "body",
           "note": "Android 接口区分已经安装、可下载和在线支持的语言。验收应检查指定语言包和设备断网后的行为。"
         }
       ],
-      "reviewedAt": "2026-12-17T00:47:23.152212+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
       "patch": {
         "metrics": "任务延迟用同一输入、环境与分位数比较；不能只报告平均值或实验室峰值。 对加工设备还应固定材料、任务和成品质量条件，分别记录准备、加工与失败恢复耗时；标称最高运动速度不能直接折算真实产能。 排查学习机跟读等待时，音频团队固定设备和音频路径测回环，应用与识别团队另记说完、识别完成和评分可见的时点，按相同输入比较。 音频评测把首次启用管线的等待、连续输出、连续往返与最终评分分开；报告设备、系统版本、采样路径及是否冷启动。 同一 Galaxy S23 Ultra 的这份配置表中，TFLite 编码器约 70.8 毫秒、解码器约 10.4 毫秒；QNN 分别约 277.6 和 2.24 毫秒。编码器和解码器的快慢排序相反。比较方案时还要记录计算单元、输出长度和实际整句耗时。",
         "exercise": "为一个硬件功能分别写出：当前样机能证明什么，设计验证还缺什么，量产试制要观察什么；每个问题对应样品版本、测试条件和放行证据。 把召开评审、形成签审文件、更新系统阶段分别落到材料和角色。 让同一学习设备先首次开麦，再连续跟读同一段音频，分别验证录入与评分。Android 功能标记可作前置检查。 将升级放行分两步演练：先查适用机型的启动与回退记录，再让应用团队用升级前的离线作业完成续写、保存和提交。分别记录失败步骤及复现条件。 对既有离线采集又有云端处理的功能，用一次断网和重连分别验收本地留存、移动应用同步及服务端输出。记录恢复时点和能识别失败的一方。 挑同一条语音请求，对照目标语言已装、排队下载、尚需下载和远端支持四类返回信息，逐项核对本机是否就绪；用同一音频断网复测，记录应用提示、结果与重试步骤。",
@@ -2478,7 +2478,7 @@
       "updatedAt": "2026-12-01T00:51:26.698867+00:00"
     },
     "track-1": {
-      "attemptedAt": "2026-12-17T00:47:23.152212+00:00",
+      "attemptedAt": "2026-12-20T00:45:02.581227+00:00",
       "status": "partial",
       "assessment": "小米研究页面报告特定机器人与任务分布的域外成功率，复核试验条件应保留机器人、场景及任务定义。",
       "gaps": [
@@ -2533,12 +2533,12 @@
         {
           "itemId": "d02-mi",
           "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
-          "checkedAt": "2026-12-17T00:47:21.248340+00:00",
+          "checkedAt": "2026-12-20T00:44:50.512862+00:00",
           "state": "body",
           "note": "小米研究页面报告特定机器人与任务分布的域外成功率，复核试验条件应保留机器人、场景及任务定义。"
         }
       ],
-      "reviewedAt": "2026-12-17T00:47:23.152212+00:00",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
       "patch": {
         "examples": "DJI、宇树、NVIDIA 生态；新增上纬新材启元作为量产与商业化阶段观察对象，HALO 作为基于宇树 G1 的研究系统样本。",
         "constraint": "真实环境中的安全、可靠性与维护成本。宇树实物部署说明明确其程序仅为示例、不是稳定控制；模型能运行与业务可交付须分别取证，不能从演示外推任务可靠性。 比较服务周转时间时应记录机型、服务等级和使用地区。大疆该计划的三档服务均含清洁、检查、更新及校准，核心部件更换只列在高级档。",
@@ -4823,6 +4823,15 @@
         "chain-1",
         "chain-3",
         "track-2"
+      ],
+      "decisions": []
+    },
+    {
+      "completedAt": "2026-12-20T00:45:02.581227+00:00",
+      "reviewedNodes": [
+        "chain-2",
+        "chain-4",
+        "track-1"
       ],
       "decisions": []
     }
@@ -27668,6 +27677,201 @@
           "checkedAt": "2026-12-19T10:35:31.418475+00:00",
           "state": "body",
           "note": "Home Assistant 指引将新集成发布导向 Marketplace，并保留既有 Core 集成的修复路径。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-2",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
+      "status": "partial",
+      "assessment": "Android 接口区分已经安装、可下载和在线支持的语言。验收应检查指定语言包和设备断网后的行为。",
+      "gaps": [
+        "仍缺学习机具体机型的首次断网结果和端侧延迟分布。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e28-lang",
+          "title": "学习机支持离线听写，首次断网时目标语言已经装好了吗？",
+          "facts": [
+            {
+              "claim": "Android 明确列出可支持但使用前尚需下载的语言。",
+              "sourceUrl": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+              "locator": "getSupportedOnDeviceLanguages；另见 Installed、Pending 和 Online 方法"
+            },
+            {
+              "claim": "Android 提供单独查询系统端侧服务可用性的接口。",
+              "sourceUrl": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
+              "locator": "isOnDeviceRecognitionAvailable"
+            }
+          ],
+          "boundary": "文档给出采用对应 Android 接口的实现语义，具体学习机是否采用该服务、装有哪些语言及实际任务能否完成，须按机型验证。",
+          "sources": [
+            {
+              "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+              "publisherGroup": "Android Developers",
+              "name": "Android Developers",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "16c7782a2c41411cb873da52f804d90da7ceb73f7740a2fa4907c86456d7f0f5",
+              "readAt": "2026-11-28T10:43:20.422451+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
+              "publisherGroup": "Android Developers",
+              "name": "Android Developers",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "04c07d629ff9529d785e4dd0c5f0e3795cac9cc8897a31d11e1cc3938cfaea87",
+              "readAt": "2026-11-28T10:43:20.155623+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e28-lang",
+          "url": "https://developer.android.com/reference/android/speech/RecognitionSupport",
+          "checkedAt": "2026-12-20T00:44:51.910792+00:00",
+          "state": "body",
+          "note": "Android 接口区分已经安装、可下载和在线支持的语言。验收应检查指定语言包和设备断网后的行为。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-4",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
+      "status": "partial",
+      "assessment": "靖邦披露首件板按工程图纸、BOM 或 Gerber 检验，工艺、产线与质量须以一致版本核对。",
+      "gaps": [
+        "未披露首件签核权限、换线良率或错误阻断率。"
+      ],
+      "reviewedFields": [
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "facts": [
+            {
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
+            }
+          ],
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "sources": [
+            {
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-12-20T00:44:50.649709+00:00",
+          "state": "body",
+          "note": "靖邦披露首件板按工程图纸、BOM 或 Gerber 检验，工艺、产线与质量须以一致版本核对。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-1",
+      "reviewedAt": "2026-12-20T00:45:02.581227+00:00",
+      "status": "partial",
+      "assessment": "小米研究页面报告特定机器人与任务分布的域外成功率，复核试验条件应保留机器人、场景及任务定义。",
+      "gaps": [
+        "缺客户现场连续运行、人工接管阈值和跨机型验证。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d02-mi",
+          "title": "小米给双臂机器人换了训练场景，45 次陌生环境试验怎样计分？",
+          "facts": [
+            {
+              "claim": "项目页列出加入编辑数据后的未见环境结果。",
+              "sourceUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+              "locator": "Real-Robot Gains"
+            },
+            {
+              "claim": "结果表给出每组试验次数和成功数。",
+              "sourceUrl": "https://raw.githubusercontent.com/XiaomiRobotics/Xiaomi-Robotics-U1/main/README.md",
+              "locator": "Real-robot results 表格和脚注"
+            }
+          ],
+          "boundary": "小米团队自行报告，范围是五项双臂任务。工厂节拍、生产良率和第三方复现仍待核实。",
+          "sources": [
+            {
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+              "publisherGroup": "小米机器人团队",
+              "name": "小米机器人团队",
+              "publishedAt": "2026-12-02T10:10:04+00:00",
+              "role": "official",
+              "textHash": "5841dd854d77d77a5abd567c065696d2593c5583e602e81c6d0966c0355f5a6f",
+              "readAt": "2026-12-02T10:40:34.908344+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/XiaomiRobotics/Xiaomi-Robotics-U1/main/README.md",
+              "publisherGroup": "小米机器人团队",
+              "name": "小米机器人团队",
+              "publishedAt": "2026-12-02T10:10:04+00:00",
+              "role": "official",
+              "textHash": "b4b72ab5b54a1f3cd5807cd38627ee467031f153d0e15a40221f9b9ecda25cee",
+              "readAt": "2026-12-02T10:40:35.129214+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d02-mi",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+          "checkedAt": "2026-12-20T00:44:50.512862+00:00",
+          "state": "body",
+          "note": "小米研究页面报告特定机器人与任务分布的域外成功率，复核试验条件应保留机器人、场景及任务定义。"
         }
       ]
     }
