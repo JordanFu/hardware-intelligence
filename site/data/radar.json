@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-  "lastSuccessfulAt": "2026-12-20T00:45:19.533846+00:00",
+  "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+  "lastSuccessfulAt": "2026-12-20T04:59:00.245433+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 32,
       "matched": 13,
       "excluded": 19,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 60,
-      "matched": 5,
-      "excluded": 55,
+      "matched": 6,
+      "excluded": 54,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-20T00:45:19.533846+00:00",
-      "lastSuccessAt": "2026-12-20T00:45:19.533846+00:00",
+      "checkedAt": "2026-12-20T04:59:00.245433+00:00",
+      "lastSuccessAt": "2026-12-20T04:59:00.245433+00:00",
       "received": 50,
       "matched": 3,
       "excluded": 47,
@@ -74,6 +74,54 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-209f19af0d4e5be9",
+      "title": "Meta 在美推出 Hologram 高拟真虚拟分身功能：登陆雷朋智能眼镜，支持 WhatsApp 视频通话",
+      "url": "https://www.ithome.com/1/044/701.htm",
+      "date": "2026-12-20T04:34:43+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-20T04:59:00.245433+00:00"
+    },
+    {
+      "id": "rss-ea3fa1a8a0eed4cc",
+      "title": "特朗普说芯片不卖中国很荒唐",
+      "url": "https://www.ithome.com/1/044/680.htm",
+      "date": "2026-12-20T02:25:41+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-20T04:59:00.245433+00:00"
+    },
+    {
+      "id": "rss-e71a4eb8d9ff10fd",
+      "title": "鑫谷推出 MU-1000PD 铂金数字全模组电源：125mm 短尺寸 ATX 设计",
+      "url": "https://www.ithome.com/1/044/674.htm",
+      "date": "2026-12-20T01:57:54+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-20T04:59:00.245433+00:00"
+    },
+    {
+      "id": "rss-7f0a35286cacfcc8",
+      "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+      "url": "https://www.ithome.com/1/044/663.htm",
+      "date": "2026-12-20T01:06:28+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-20T04:59:00.245433+00:00"
+    },
     {
       "id": "rss-47fde8defc06fbf6",
       "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
@@ -4823,54 +4871,6 @@
       "source": "Tom's Hardware",
       "tier": "媒体补充",
       "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T19:37:07.713362+00:00"
-    },
-    {
-      "id": "rss-a075691b5c3942f7",
-      "title": "消息称马斯克为采购存储芯片曾主动提出为三星工厂提供融资担保，被李在镕拒绝",
-      "url": "https://www.ithome.com/1/033/116.htm",
-      "date": "2026-11-26T14:19:27+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T19:37:07.713362+00:00"
-    },
-    {
-      "id": "rss-cb26888e8e9bbe0f",
-      "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen",
-      "date": "2026-11-26T14:19:17+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T19:37:07.713362+00:00"
-    },
-    {
-      "id": "rss-3f41256d954746e8",
-      "title": "Easy in Hand, Pro in Every Scan: Bambu Lab introduces the S1 3D scanner",
-      "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner",
-      "date": "2026-11-26T14:00:46+00:00",
-      "sourceId": "bambu",
-      "source": "Bambu Lab Blog",
-      "tier": "官方一手",
-      "category": "制造与创作",
-      "status": "待核验",
-      "discoveredAt": "2026-11-26T19:37:07.713362+00:00"
-    },
-    {
-      "id": "rss-943280fe6d2a1504",
-      "title": "JBL Tune Buds 3 耳机上架：10mm 动圈单元、48 小时续航，729 元",
-      "url": "https://www.ithome.com/1/033/077.htm",
-      "date": "2026-11-26T12:26:29+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
       "status": "待核验",
       "discoveredAt": "2026-11-26T19:37:07.713362+00:00"
     }
