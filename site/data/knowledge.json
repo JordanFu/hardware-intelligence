@@ -205,13 +205,15 @@
       "updatedAt": "2026-12-02T10:43:42.663793+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2026-12-13T10:40:30.492738+00:00",
-      "status": "error",
-      "assessment": "官方正文连接超时。复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。",
+      "attemptedAt": "2026-12-21T10:36:28.205189+00:00",
+      "status": "partial",
+      "assessment": "文石帮助页区分账号、服务器和单笔记开关，支持手写功能的机型可按此排查跨机同步。",
       "gaps": [
-        "官方正文连接超时。复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+        "缺跨机恢复成功率与同步延迟数据。"
       ],
-      "reviewedFields": [],
+      "reviewedFields": [
+        "flow"
+      ],
       "evidence": [
         {
           "itemId": "m24-boox",
@@ -257,12 +259,12 @@
         {
           "itemId": "m24-boox",
           "url": "https://help.boox.com/653d4/f3f2e/affe8",
-          "checkedAt": "2026-12-13T10:39:32.612630+00:00",
-          "state": "error",
-          "note": "官方正文连接超时。复核换机同步的账号、服务器和目录约束，未取得实际恢复成功率。"
+          "checkedAt": "2026-12-21T10:35:57.310261+00:00",
+          "state": "body",
+          "note": "文石帮助页区分账号、服务器和单笔记开关，支持手写功能的机型可按此排查跨机同步。"
         }
       ],
-      "reviewedAt": "2026-12-13T08:05:51.088825+00:00",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。 选一份模拟笔记，写入可区分版本的末页标记，核对两端账号、同步开关、云空间容量，再在另一台设备打开这份笔记记录可见版本。保留原始笔记。",
@@ -430,68 +432,17 @@
       "updatedAt": "2026-12-03T01:28:18.156140+00:00"
     },
     "track-5": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-21T10:36:28.205189+00:00",
       "status": "partial",
-      "assessment": "核查装箱称重、首件物料和抽检实物对应文档所覆盖的不同风险；批次良率仍待补。",
+      "assessment": "靖邦公开流程以工程图纸、BOM 和 Gerber 为首件核对依据，工艺版本应在换线时对齐。",
       "gaps": [
-        "已取得团队公开的实际投产决定，仍缺其内部签核与完整批次良率，其他项目的签核授权仍待核实。",
-        "具体客户验证文件、量产结果仍待公开。",
-        "从抽到的实物出发，能否查到它所对应的文件版本及被批准的组合？"
+        "缺失效批次、签核权限和可比换线良率。"
       ],
       "reviewedFields": [
-        "chain",
         "constraint",
-        "metrics"
+        "team"
       ],
       "evidence": [
-        {
-          "itemId": "m24-pi",
-          "title": "一块板怎样走到装箱：外观检查、逐板启动、包装称重各管什么？",
-          "facts": [
-            {
-              "claim": "工厂实录说明分板后逐板启动，合格后进入包装。",
-              "sourceUrl": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-              "locator": "现场视频逐字稿后半段"
-            }
-          ],
-          "boundary": "这是 2023 年公开的一条生产路线。未披露逐项测试覆盖率、首过率或返修批次台账。",
-          "sources": [
-            {
-              "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-              "publisherGroup": "Raspberry Pi",
-              "name": "Raspberry Pi",
-              "publishedAt": "2023-08-01T11:14:48+00:00",
-              "role": "official",
-              "textHash": "d566ed0dc643c0ed3fd136d7b218c09527954b011b22dc26e7bf31b5352cb7df",
-              "readAt": "2026-11-24T00:43:08.380245+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "m28-adapter",
-          "title": "随箱适配器出了问题，为什么整套工具在英国边境被拒？",
-          "facts": [
-            {
-              "claim": "通报指出随货的技术文件与实物无法建立对应。",
-              "sourceUrl": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-              "locator": "Hazard / Corrective action"
-            }
-          ],
-          "boundary": "英国通报针对特定批货。迁移示例不代表任何学习设备使用相同部件或存在相同缺陷。",
-          "sources": [
-            {
-              "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-              "publisherGroup": "英国 OPSS",
-              "name": "英国 OPSS",
-              "publishedAt": "2026-11-27",
-              "role": "official",
-              "textHash": "6c1eca032fa565dd267107244b4458c080c9eb71c33b28c7709133e4ac685de7",
-              "readAt": "2026-11-28T00:47:09.158146+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
         {
           "itemId": "m29-jb",
           "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
@@ -534,28 +485,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m24-pi",
-          "url": "https://www.raspberrypi.com/news/explore-the-raspberry-pi-factory-floor-in-wales-uk/",
-          "checkedAt": "2026-12-03T01:22:10.158523+00:00",
-          "state": "body",
-          "note": "工厂记录逐板通电测试、装盒与称重的顺序。"
-        },
-        {
-          "itemId": "m28-adapter",
-          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-          "checkedAt": "2026-12-03T01:22:00.752887+00:00",
-          "state": "body",
-          "note": "监管报告指出符合性文件与被抽查产品无法关联。"
-        },
-        {
           "itemId": "m29-jb",
           "url": "https://m.cnpcba.cn/index.php/about-39",
-          "checkedAt": "2026-12-03T01:21:55.389194+00:00",
+          "checkedAt": "2026-12-21T10:35:56.839538+00:00",
           "state": "body",
-          "note": "核对首件板物料与工程图纸和 BOM 的检查对象。"
+          "note": "靖邦公开流程以工程图纸、BOM 和 Gerber 为首件核对依据，工艺版本应在换线时对齐。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
       "patch": {
         "constraint": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。 装箱称重可筛查缺件；重量相近的不同附件仍须按型号和版本核对。验证随箱组合时，用实物上的主机和附件标识反查文件。",
         "team": "产品、系统工程、制造、采购、质量、法规与售后。研究外协时另核技术文件提供方、参数变更权、驻厂支持与验收记录；公司之间的边界不能由生产地点直接推断。 小猿历史岗位把测试用例、模块到整机定位、设计评审和试产整改列为同一岗位可参与的环节。责任接口要用项目记录另行确认。 采购提供替换料号，质量核对可用的证明和实物，包装核对实际装箱组合。整机与附件配套验收时保留可反查的记录。",
@@ -2662,17 +2599,13 @@
       "updatedAt": "2026-12-02T10:43:42.663793+00:00"
     },
     "track-3": {
-      "attemptedAt": "2026-12-03T01:28:18.156140+00:00",
+      "attemptedAt": "2026-12-21T10:36:28.205189+00:00",
       "status": "partial",
-      "assessment": "复核模型卡中的首次输出和后续输出计时，整机识别的质量与能耗仍缺同任务测量。",
+      "assessment": "模型资料区分首 token 和后续 token 耗时，比较需固定音频长度与设备。",
       "gaps": [
-        "已核 MLPerf Tiny 的单次推理质量和能耗边界；跨竞品、同任务整机功耗和时延仍缺实测。",
-        "已核瑞芯微软件栈，以及高通特定英文模型与参考设备的组件计时；其他 Qualcomm 和 NVIDIA 组合、量产学习机整机结果仍待独立验证。",
-        "模型压缩方法、BSP细节、维护成本及同任务整机测量仍缺完整依据。",
-        "量产学习机仍缺同一批儿童在不同任务下的识别与教师评分实测。"
+        "缺完整录音至文字交付耗时与真实噪音工况。"
       ],
       "reviewedFields": [
-        "constraint",
         "metrics"
       ],
       "evidence": [
@@ -2715,12 +2648,12 @@
         {
           "itemId": "e28-hf",
           "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-          "checkedAt": "2026-12-03T01:22:00.659866+00:00",
+          "checkedAt": "2026-12-21T10:35:56.885188+00:00",
           "state": "body",
-          "note": "核对编码器、解码器与逐 token 生成的时延说明以及设备、计算单元和精度条件。"
+          "note": "模型资料区分首 token 和后续 token 耗时，比较需固定音频长度与设备。"
         }
       ],
-      "reviewedAt": "2026-12-03T01:28:18.156140+00:00",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
       "patch": {
         "chain": "芯片 / 模组 → SDK与模型转换 → 板端运行时和驱动 → 整机集成。RKNN示例把转换工具、Python或C/C++接口与NPU内核驱动分层；模型文件交接不能替代运行环境核对。",
         "metrics": "同一任务下的延迟、功耗、内存与准确性 不同层级运行频率不能直接替代端到端响应延迟；需固定任务、系统边界和设备版本，再测功耗、内存与效果。 对Jetson样本还应记录功耗模式、核心/频率配置和温度日志；模组监测功耗不等于整机功耗，配置与散热条件不同的成绩不能直接比较。 MLPerf Tiny 固定任务及质量门槛，再比较时延和单次推理能耗；说明测试集、负载、配置和测量范围。比较整机续航时还需连续使用和待机耗能。 记录端侧语言模型测试所用数据集、准确性、模型大小与实际执行后端。相同芯片标称值不能替代运行配置。 语音设备验收按朗读与自由回答分组，分别核说话人、题目是否跨训练与测试集；保留人工转写与模型输出。词错误率、教学评分与整机时延分别测量。 录音转写增加一项单独验收：逐段对照原音，统计包含无依据新增整句的片段数，并注明样本、分母和非人声时段。 生成式听写分别交付首个 token 和后续每步的耗时，注明输出长度、模型版本和参考设备。面向学生的整句显示与评分返回另在目标整机计时。",
@@ -4850,6 +4783,15 @@
         "chain-1",
         "chain-3",
         "track-2"
+      ],
+      "decisions": []
+    },
+    {
+      "completedAt": "2026-12-21T10:36:28.205189+00:00",
+      "reviewedNodes": [
+        "chain-7",
+        "track-3",
+        "track-5"
       ],
       "decisions": []
     }
@@ -28246,6 +28188,194 @@
           "checkedAt": "2026-12-21T00:37:51.004279+00:00",
           "state": "body",
           "note": "Home Assistant 指引将新集成发布导向 Marketplace，并保留既有 Core 集成的修复路径。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
+      "status": "partial",
+      "assessment": "文石帮助页区分账号、服务器和单笔记开关，支持手写功能的机型可按此排查跨机同步。",
+      "gaps": [
+        "缺跨机恢复成功率与同步延迟数据。"
+      ],
+      "reviewedFields": [
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m24-boox",
+          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
+          "facts": [
+            {
+              "claim": "官方指南说明多账号设备的笔记可见范围。",
+              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
+              "locator": "Note Syncing · Account and Server"
+            },
+            {
+              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
+              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
+              "locator": "Account, Server, and Directory"
+            }
+          ],
+          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
+          "sources": [
+            {
+              "url": "https://help.boox.com/653d4/f3f2e/affe8",
+              "publisherGroup": "文石官方帮助",
+              "name": "文石官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
+              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://help.boox.com/fa5fa/f733d/56960",
+              "publisherGroup": "文石官方帮助",
+              "name": "Reading Data Syncing and Backup",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
+              "readAt": "2026-11-24T00:44:56.959741+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m24-boox",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "checkedAt": "2026-12-21T10:35:57.310261+00:00",
+          "state": "body",
+          "note": "文石帮助页区分账号、服务器和单笔记开关，支持手写功能的机型可按此排查跨机同步。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-3",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
+      "status": "partial",
+      "assessment": "模型资料区分首 token 和后续 token 耗时，比较需固定音频长度与设备。",
+      "gaps": [
+        "缺完整录音至文字交付耗时与真实噪音工况。"
+      ],
+      "reviewedFields": [
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "e28-hf",
+          "title": "“2 毫秒”从哪一步算起？拆开端侧听写的两段耗时",
+          "facts": [
+            {
+              "claim": "高通在该卡的示例任务中列出编码器的估算推理时间。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "Profile Job summary of WhisperEncoder / WhisperDecoder"
+            },
+            {
+              "claim": "同份示例的解码器估算时间是 2.06 毫秒。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "WhisperDecoder"
+            },
+            {
+              "claim": "该模型卡列了平均解码长度假设。",
+              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "locator": "模型说明"
+            }
+          ],
+          "boundary": "固定版本的英文模型卡及参考设备示例。未在国内学习机上实测，儿童普通话识别正确率、散热和功耗仍待验证。",
+          "sources": [
+            {
+              "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+              "publisherGroup": "高通 Qualcomm AI Hub",
+              "name": "高通 Qualcomm AI Hub",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e465a8252c4d27dbdd2eb243089d205e51abd8754e462f429ce4102d48659600",
+              "readAt": "2026-11-28T10:43:18.144579+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "e28-hf",
+          "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
+          "checkedAt": "2026-12-21T10:35:56.885188+00:00",
+          "state": "body",
+          "note": "模型资料区分首 token 和后续 token 耗时，比较需固定音频长度与设备。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-5",
+      "reviewedAt": "2026-12-21T10:36:28.205189+00:00",
+      "status": "partial",
+      "assessment": "靖邦公开流程以工程图纸、BOM 和 Gerber 为首件核对依据，工艺版本应在换线时对齐。",
+      "gaps": [
+        "缺失效批次、签核权限和可比换线良率。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m29-jb",
+          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "facts": [
+            {
+              "claim": "靖邦介绍了过程质检核料时采用的依据。",
+              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
+              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+            },
+            {
+              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
+              "sourceUrl": "https://www.wjpcba.com/company.html",
+              "locator": "公司质量体系说明"
+            }
+          ],
+          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "sources": [
+            {
+              "url": "https://m.cnpcba.cn/index.php/about-39",
+              "publisherGroup": "深圳靖邦电子",
+              "name": "深圳靖邦电子",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
+              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.wjpcba.com/company.html",
+              "publisherGroup": "深圳伟锦科技",
+              "name": "深圳伟锦科技",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
+              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m29-jb",
+          "url": "https://m.cnpcba.cn/index.php/about-39",
+          "checkedAt": "2026-12-21T10:35:56.839538+00:00",
+          "state": "body",
+          "note": "靖邦公开流程以工程图纸、BOM 和 Gerber 为首件核对依据，工艺版本应在换线时对齐。"
         }
       ]
     }

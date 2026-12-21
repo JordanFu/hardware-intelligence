@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T00:37:49.322299+00:00",
+  "checkedAt": "2026-12-21T10:36:27.742817+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1029,8 +1029,8 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-21T00:37:49.322299+00:00",
-      "sourceHash": "0ff4fbb8f307e452457e304d25eaa917f59dc867e919b17295e9e223d8e760be",
+      "lastSeen": "2026-12-21T10:36:27.742817+00:00",
+      "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
         {
@@ -1435,8 +1435,8 @@
       "scopeNote": "基础研发部教育OCR能力，未说明专属学习机",
       "id": "job-36588c371ea71881",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-21T00:37:49.322299+00:00",
-      "sourceHash": "86c0ef2be81ebb0dca088e7541417ff8ae75341b7a24a4d33823a3be06a78e11",
+      "lastSeen": "2026-12-21T10:36:27.742817+00:00",
+      "sourceHash": "1d7b68c8045408e7926765eff58d0f0771db907d64ed30415aac135c83573e93",
       "change": "持续可见",
       "versions": [
         {
@@ -2850,97 +2850,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "按已核验企业招聘入口复查特定岗位ID，未遍历完整目录。",
-      "familyChecks": [
-        {
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/5c016df5-2a57-4758-b3e3-4a58eb276ffe",
-          "family": "渠道",
-          "state": "body",
-          "jobIds": [
-            "job-a74c7e3ad3b31f9d"
-          ],
-          "note": "教辅图书经销商渠道；不能作为学习机零售组织证据"
-        },
-        {
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
-          "family": "算法",
-          "state": "body",
-          "jobIds": [
-            "job-dee6ed39b271d521"
-          ],
-          "note": "穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队"
-        },
-        {
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
-          "family": "教研",
-          "state": "body",
-          "jobIds": [
-            "job-412d1d016a91f620"
-          ],
-          "note": "题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。"
-        },
-        {
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E9%87%87%E8%B4%AD&page=1&anchorName=jobsList",
-          "family": "供应链",
-          "state": "index",
-          "jobIds": [],
-          "note": "作业帮社招采购检索本次显示暂无匹配职位，仍缺直接的采购职责正文。"
-        }
-      ],
-      "checkedAt": "2026-11-21T00:46:30.057372+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "晚间按相同岗位ID读取当前职责，按实际阅读范围复核。",
-      "familyChecks": [
-        {
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
-          "family": "硬件",
-          "state": "body",
-          "jobIds": [
-            "job-797f93614cde9bde"
-          ],
-          "note": "消费电子失效分析岗位，未限定学习机。本次复核未见职责正文实质变化。",
-          "readAt": "2026-11-21T10:50:35.903420+00:00"
-        },
-        {
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
-          "family": "供应链",
-          "state": "body",
-          "jobIds": [
-            "job-64eaead4b243a34c"
-          ],
-          "note": "消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机。本次复核未见职责正文实质变化。",
-          "readAt": "2026-11-21T10:50:35.423477+00:00"
-        }
-      ],
-      "checkedAt": "2026-11-21T10:51:07.276445+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "晚间按相同岗位ID读取当前职责，按实际阅读范围复核。",
-      "familyChecks": [
-        {
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "family": "硬件",
-          "state": "body",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ],
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号。本次复核未见职责正文实质变化。",
-          "readAt": "2026-11-21T10:50:36.655374+00:00"
-        }
-      ],
-      "checkedAt": "2026-11-21T10:51:07.276445+00:00"
-    },
     {
       "company": "科大讯飞",
       "state": "partial",
@@ -5982,6 +5891,58 @@
         }
       ],
       "checkedAt": "2026-12-21T00:37:49.322299+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-21T10:36:27.742817+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "partial",
+      "complete": false,
+      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "body",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
+          "jobIds": [
+            "job-36588c371ea71881"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-21T10:36:27.742817+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-21T10:36:27.742817+00:00"
     }
   ],
   "insights": [
