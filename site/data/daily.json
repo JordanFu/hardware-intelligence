@@ -3,7 +3,7 @@
     {
       "id": "daily-2026-12-21",
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T00:37:49.134836+00:00",
+      "generatedAt": "2026-12-21T00:38:44.739453+00:00",
       "state": "partial",
       "bootstrap": false,
       "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
@@ -25,8 +25,7 @@
       "knownGaps": [
         "学用终端的存储合同、料号兼容、交付和价格仍缺可比数据。",
         "机器人中试和工厂无线试验缺量产签核责任以及长期质量数据。",
-        "内存案未核实新实质进展。",
-        "国内公司 2/3"
+        "内存案未核实新实质进展。"
       ],
       "coverageCheck": {
         "newsResearch": {
@@ -45,8 +44,9 @@
           "requiredBodies": 6,
           "requiredPublisherGroups": 3
         },
-        "passed": false,
+        "passed": true,
         "companies": [
+          "作业帮",
           "猿辅导（小猿）",
           "科大讯飞"
         ],
@@ -61,11 +61,82 @@
           "猿辅导（小猿）",
           "科大讯飞"
         ],
-        "gaps": [
-          "国内公司 2/3"
-        ],
-        "usableSources": 10
-      }
+        "gaps": [],
+        "usableSources": 11
+      },
+      "revisions": [
+        {
+          "reason": "补录已读的作业帮官方品牌正文，重新核对国内公司覆盖。",
+          "replacedAt": "2026-12-21T00:38:44.739453+00:00",
+          "edition": {
+            "id": "daily-2026-12-21",
+            "date": "2026-12-21",
+            "generatedAt": "2026-12-21T00:37:49.134836+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d21-09bf44505fa6d3c4"
+            ],
+            "developmentKeys": [
+              [
+                "d21-09bf44505fa6d3c4",
+                "d21-09bf44505fa6d3c4"
+              ]
+            ],
+            "reviewedCount": 1,
+            "failedSources": [
+              "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+              "浏览器未能复核既有岗位职责锚点。"
+            ],
+            "coverage": "核对内存现货与合约、工厂验证和学习硬件招聘。",
+            "knownGaps": [
+              "学用终端的存储合同、料号兼容、交付和价格仍缺可比数据。",
+              "机器人中试和工厂无线试验缺量产签核责任以及长期质量数据。",
+              "内存案未核实新实质进展。",
+              "国内公司 2/3"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": true,
+                "bodyCount": 8,
+                "publisherGroups": [
+                  "IT之家",
+                  "Meta",
+                  "Notebookcheck",
+                  "优必选",
+                  "央视新闻",
+                  "新华社",
+                  "第一财经",
+                  "韩国经济新闻"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "渠道与销售",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [
+                "猿辅导（小猿）",
+                "科大讯飞"
+              ],
+              "gaps": [
+                "国内公司 2/3"
+              ],
+              "usableSources": 10
+            }
+          }
+        }
+      ]
     },
     {
       "id": "daily-2026-12-20",
