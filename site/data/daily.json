@@ -3,7 +3,7 @@
     {
       "id": "daily-2026-12-22",
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22T00:41:39.137660+00:00",
+      "generatedAt": "2026-12-22T00:43:49.350654+00:00",
       "state": "partial",
       "bootstrap": false,
       "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
@@ -26,8 +26,7 @@
       "knownGaps": [
         "低功耗内存仍缺独立平台兼容与量产供货证据。",
         "追觅公开回应仍待供应商付款和持续交付证据。",
-        "内存案未核实新的实质进展。",
-        "官方招聘公司 1/2"
+        "内存案未核实新的实质进展。"
       ],
       "coverageCheck": {
         "newsResearch": {
@@ -46,27 +45,102 @@
           "requiredBodies": 6,
           "requiredPublisherGroups": 3
         },
-        "passed": false,
+        "passed": true,
         "companies": [
           "华为",
+          "猿辅导（小猿）",
           "科大讯飞",
           "追觅"
         ],
         "stages": [
           "供应链与采购",
           "制造与交付",
+          "服务与生命周期",
           "渠道与销售",
           "质量与合规",
           "需求与规划"
         ],
         "recruitmentCompanies": [
+          "猿辅导（小猿）",
           "科大讯飞"
         ],
-        "gaps": [
-          "官方招聘公司 1/2"
-        ],
-        "usableSources": 9
-      }
+        "gaps": [],
+        "usableSources": 12
+      },
+      "revisions": [
+        {
+          "reason": "重试取得小猿岗位职责正文，补录已核验的招聘覆盖，保留此前失败记录。",
+          "replacedAt": "2026-12-22T00:43:49.350654+00:00",
+          "edition": {
+            "id": "daily-2026-12-22",
+            "date": "2026-12-22",
+            "generatedAt": "2026-12-22T00:41:39.137660+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d22-baa1b5510dbce35a"
+            ],
+            "developmentKeys": [
+              [
+                "d22-baa1b5510dbce35a",
+                "d22-baa1b5510dbce35a"
+              ]
+            ],
+            "reviewedCount": 1,
+            "failedSources": [
+              "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+              "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+              "浏览器未能复核既有岗位职责锚点。"
+            ],
+            "coverage": "审读可插拔存储、渠道与供应商回应，核查官方职位。",
+            "knownGaps": [
+              "低功耗内存仍缺独立平台兼容与量产供货证据。",
+              "追觅公开回应仍待供应商付款和持续交付证据。",
+              "内存案未核实新的实质进展。",
+              "官方招聘公司 1/2"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": true,
+                "bodyCount": 8,
+                "publisherGroups": [
+                  "Counterpoint",
+                  "IDC",
+                  "IT之家",
+                  "Notebookcheck",
+                  "华为",
+                  "江波龙",
+                  "界面新闻",
+                  "鸿海"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "华为",
+                "科大讯飞",
+                "追觅"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "渠道与销售",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [
+                "科大讯飞"
+              ],
+              "gaps": [
+                "官方招聘公司 1/2"
+              ],
+              "usableSources": 9
+            }
+          }
+        }
+      ]
     },
     {
       "id": "daily-2026-12-21",
