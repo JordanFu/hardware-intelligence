@@ -1,6 +1,74 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-23",
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T01:59:31.514542+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d23-b68ea0afe27bace7"
+      ],
+      "developmentKeys": [
+        [
+          "d23-b68ea0afe27bace7",
+          "d23-b68ea0afe27bace7"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [
+        "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+        "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "审读库存与注资、制造平台、渠道和存储资料，复核官方岗位。",
+      "knownGaps": [
+        "追觅资金和库存交易仍缺实际结算、货权与售后凭证。",
+        "内存诉讼未核实新的实质进展，适用出口规则和合同交付逐项待核。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 9,
+          "publisherGroups": [
+            "IT之家",
+            "Reuters",
+            "Seeed Studio",
+            "摩根大通",
+            "月之暗面",
+            "江波龙",
+            "自变量",
+            "财经"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "华为",
+          "小米",
+          "科大讯飞",
+          "追觅"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 10
+      }
+    },
+    {
       "id": "daily-2026-12-22",
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T00:43:49.350654+00:00",
