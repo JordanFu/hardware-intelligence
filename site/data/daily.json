@@ -1,6 +1,75 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-25",
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T00:45:09.100349+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d25-81a89cbefc72e487"
+      ],
+      "developmentKeys": [
+        [
+          "d25-81a89cbefc72e487",
+          "d25-81a89cbefc72e487"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [
+        "https://www.ithome.com/1/047/182.htm",
+        "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+        "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+        "正文访问失败：curl: (28) Failed to connect to www.ithome.com port 443 after 12003 ms: Timeout was reached",
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "审读制造协作、上游及渠道合规，核对核心竞品岗位。",
+      "knownGaps": [
+        "芯片与整机联合验证的阶段门槛及故障归责仍待确认。",
+        "所报道的渠道合规限制须取得正式文件核对适用机型。",
+        "内存案未核实新的公开实质进展。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "Engadget",
+            "IT之家",
+            "SamMobile",
+            "Tom's Hardware",
+            "TrendForce",
+            "瑞萨电子",
+            "第一财经"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "DJI 大疆",
+          "科大讯飞",
+          "追觅"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 9
+      }
+    },
+    {
       "id": "daily-2026-12-24",
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T00:41:12.699722+00:00",

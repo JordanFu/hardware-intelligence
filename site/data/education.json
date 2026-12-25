@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2026-12-24T10:41:56.118266+00:00",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -183,7 +183,7 @@
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
       "reviewedAt": "2026-12-24T10:41:56.118266+00:00",
-      "lastReviewStatus": "reviewed",
+      "lastReviewStatus": "error",
       "aliases": [
         "科大讯飞",
         "讯飞"
@@ -245,8 +245,8 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2026-12-24T00:41:16.005689+00:00",
-      "lastReviewStatus": "error",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
         "小猿",
@@ -622,7 +622,7 @@
         }
       ],
       "updatedAt": "2026-11-21T00:46:30.147094+00:00",
-      "reviewedAt": "2026-12-24T10:41:56.118266+00:00",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -710,7 +710,7 @@
         }
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
-      "reviewedAt": "2026-12-24T10:41:56.118266+00:00",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "钉钉",
@@ -8537,6 +8537,78 @@
           "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
         }
       ]
+    },
+    {
+      "completedAt": "2026-12-25T00:45:22.027181+00:00",
+      "summary": "补查儿童手表、阅读器和录音设备的公开资料及访问失败。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2026-12-25T00:45:09.816155+00:00",
+          "state": "body",
+          "note": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2026-12-25T00:45:21.791870+00:00",
+          "state": "error",
+          "note": "读取受阻：curl: (28) Failed to connect to edu.iflytek.com port 443 after 12009 ms: Timeout was reached"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2026-12-25T00:45:10.388510+00:00",
+          "state": "body",
+          "note": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "checkedAt": "2026-12-25T00:45:10.273873+00:00",
+          "state": "body",
+          "note": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉 A1 官方功能介绍",
+          "url": "https://www.dingtalk.com/qidian/page-MrWUxKIr.html",
+          "checkedAt": "2026-12-25T00:45:09.863674+00:00",
+          "state": "body",
+          "note": "钉钉官方展示录音设备与应用组合可生成转写和摘要；离线、默认分享与异常恢复待核。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "全景智记辅助笔记记录",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
+          "checkedAt": "2026-12-25T00:45:12.384557+00:00",
+          "state": "index",
+          "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
+        }
+      ]
     }
   ],
   "history": [
@@ -13696,6 +13768,48 @@
     {
       "profileId": "huawei-mini-class-notes",
       "reviewedAt": "2026-12-24T10:41:56.118266+00:00",
+      "status": "error",
+      "assessment": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。",
+      "changes": {}
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "status": "reviewed",
+      "assessment": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "status": "error",
+      "assessment": "读取受阻：curl: (28) Failed to connect to edu.iflytek.com port 443 after 12009 ms: Timeout was reached",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "status": "reviewed",
+      "assessment": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-pen",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "status": "reviewed",
+      "assessment": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
+      "status": "reviewed",
+      "assessment": "钉钉官方展示录音设备与应用组合可生成转写和摘要；离线、默认分享与异常恢复待核。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-mini-class-notes",
+      "reviewedAt": "2026-12-25T00:45:22.027181+00:00",
       "status": "error",
       "assessment": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。",
       "changes": {}
