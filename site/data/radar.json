@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-  "lastSuccessfulAt": "2026-12-25T00:45:53.986293+00:00",
+  "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+  "lastSuccessfulAt": "2026-12-25T05:58:57.221058+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 60,
-      "matched": 8,
-      "excluded": 52,
+      "matched": 4,
+      "excluded": 56,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
-      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
+      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
+      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,54 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-a5197dc9905b380f",
+      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
+      "url": "https://www.ithome.com/1/047/332.htm",
+      "date": "2026-12-25T03:09:36+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T05:58:57.221058+00:00"
+    },
+    {
+      "id": "rss-bee93dc38b361d17",
+      "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
+      "url": "https://www.ithome.com/1/047/326.htm",
+      "date": "2026-12-25T02:53:36+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T05:58:57.221058+00:00"
+    },
+    {
+      "id": "rss-39f1fa8cfc4248fc",
+      "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+      "url": "https://www.ithome.com/1/047/304.htm",
+      "date": "2026-12-25T02:12:46+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T05:58:57.221058+00:00"
+    },
+    {
+      "id": "rss-f119ab1c535be77b",
+      "title": "V社为 Steam 客户端推出更新，修复特定场合下“创意工坊模组显示为 0 字节并反复重新下载”问题",
+      "url": "https://www.ithome.com/1/047/287.htm",
+      "date": "2026-12-25T01:34:43+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T05:58:57.221058+00:00"
+    },
     {
       "id": "rss-450d333abbdcac10",
       "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
@@ -4823,54 +4871,6 @@
       "source": "CNX Software",
       "tier": "媒体补充",
       "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-2e013f92cb352c60",
-      "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装生产",
-      "url": "https://www.ithome.com/1/037/124.htm",
-      "date": "2026-12-04T09:29:05+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-2afa5c8fa95d7c21",
-      "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
-      "url": "https://www.ithome.com/1/037/122.htm",
-      "date": "2026-12-04T09:26:22+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-e0d6ca855dbfa6cb",
-      "title": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练",
-      "url": "https://www.ithome.com/1/037/086.htm",
-      "date": "2026-12-04T09:00:16+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-06b7b7ee26bde36f",
-      "title": "From one chair to nine: how 3D printing gave Stormi the freedom to move, turning her mother into a MakeGood ambassador and maker",
-      "url": "https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood",
-      "date": "2026-12-04T07:13:39+00:00",
-      "sourceId": "bambu",
-      "source": "Bambu Lab Blog",
-      "tier": "官方一手",
-      "category": "制造与创作",
       "status": "待核验",
       "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
     }
