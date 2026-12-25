@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T00:45:09.226695+00:00",
+  "checkedAt": "2026-12-25T10:37:31.390080+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1029,7 +1029,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-25T00:45:09.226695+00:00",
+      "lastSeen": "2026-12-25T10:37:31.390080+00:00",
       "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
@@ -2850,162 +2850,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-          "note": "同一岗位的职责正文与上次一致。小学AIGC教育产品，正文未限定设备或学习机团队",
-          "jobIds": [
-            "job-03f79073b0d9a735"
-          ]
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/e0ccd64d-0f72-49d3-a787-e87b44bac2d1",
-          "note": "同一岗位的职责正文与上次一致。海豚AI一对一教学服务，未提学习硬件销售",
-          "jobIds": [
-            "job-1aaf56ee506f9b32"
-          ]
-        },
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
-          "note": "同一岗位的职责正文与上次一致。基础研发部教育OCR能力，未说明专属学习机",
-          "jobIds": [
-            "job-36588c371ea71881"
-          ]
-        },
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
-          "note": "同一岗位的职责正文与上次一致。正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构",
-          "jobIds": [
-            "job-547c6c04c9807a51"
-          ]
-        },
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "note": "同一岗位的职责正文与上次一致。原文明确小猿产品及学习机、学练机业务，未划分具体型号",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-28T00:50:59.694577+00:00"
-    },
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
-          "note": "同一岗位的职责正文与上次一致。题库教研审核与业务反馈，未披露硬件品类；正文岗位名为小数教研，要求却写初高中教材，学段边界待确认。",
-          "jobIds": [
-            "job-412d1d016a91f620"
-          ]
-        },
-        {
-          "family": "渠道",
-          "state": "scope_gap",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/5c016df5-2a57-4758-b3e3-4a58eb276ffe",
-          "note": "该岗位链接明确显示停止招聘，原因未知。",
-          "jobIds": []
-        },
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
-          "note": "同一岗位的职责正文与上次一致。穿戴健康算法，包含女性生理场景；不能认定为儿童手表或学习机算法团队",
-          "jobIds": [
-            "job-dee6ed39b271d521"
-          ]
-        },
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ded18605-5a4a-4a18-be4d-1c80e9868175",
-          "note": "同一岗位的职责正文与上次一致。职责覆盖分校教学、招生、续报和教研；未披露学习设备内容责任。",
-          "jobIds": [
-            "job-f3cc7217d46c8fd9"
-          ]
-        },
-        {
-          "family": "硬件",
-          "state": "scope_gap",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
-          "note": "该岗位链接明确显示停止招聘，原因未知。",
-          "jobIds": []
-        },
-        {
-          "family": "教研",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ef6d0160-1b60-4a83-9543-ee88d2a71fe2",
-          "state": "body",
-          "jobIds": [
-            "job-9fc5a68625390241"
-          ],
-          "note": "班课讲授与学员反馈迭代，正文未标学习硬件产品。"
-        },
-        {
-          "family": "供应链",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/jobs?keyword=%E9%87%87%E8%B4%AD",
-          "state": "index",
-          "jobIds": [],
-          "note": "本次该关键词列表未显示匹配，不能据此判断岗位需求。"
-        }
-      ],
-      "checkedAt": "2026-11-28T00:50:59.694577+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
-      "familyChecks": [
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
-          "note": "同一岗位的职责正文与上次一致。消费电子物料供应商岗位，平板/手机经验为优先条件；不证明只服务学习机",
-          "jobIds": [
-            "job-64eaead4b243a34c"
-          ]
-        },
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
-          "note": "同一岗位的职责正文与上次一致。集团统一招聘的OCR能力，未指定学习机或词典笔项目",
-          "jobIds": [
-            "job-6ad13572c435cde0"
-          ]
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
-          "note": "同一岗位的职责正文与上次一致。消费者业务渠道，未指明学习机产品线",
-          "jobIds": [
-            "job-c1045357d5154cb3"
-          ]
-        }
-      ],
-      "checkedAt": "2026-11-28T00:50:59.694577+00:00"
-    },
     {
       "company": "猿辅导（小猿）",
       "state": "partial",
@@ -5462,6 +5306,56 @@
         }
       ],
       "checkedAt": "2026-12-25T00:45:09.226695+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-25T10:37:31.390080+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-25T10:37:31.390080+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-25T10:37:31.390080+00:00"
     }
   ],
   "insights": [
