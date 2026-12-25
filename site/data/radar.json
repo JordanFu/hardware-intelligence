@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-  "lastSuccessfulAt": "2026-12-24T17:15:55.231483+00:00",
+  "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+  "lastSuccessfulAt": "2026-12-25T00:45:53.986293+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 60,
-      "matched": 7,
-      "excluded": 53,
+      "matched": 8,
+      "excluded": 52,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-24T17:15:55.231483+00:00",
-      "lastSuccessAt": "2026-12-24T17:15:55.231483+00:00",
+      "checkedAt": "2026-12-25T00:45:53.986293+00:00",
+      "lastSuccessAt": "2026-12-25T00:45:53.986293+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,54 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-450d333abbdcac10",
+      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
+      "url": "https://www.ithome.com/1/047/261.htm",
+      "date": "2026-12-25T00:16:10+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T00:45:53.986293+00:00"
+    },
+    {
+      "id": "rss-89dfca236dd9173d",
+      "title": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月",
+      "url": "https://www.ithome.com/1/047/258.htm",
+      "date": "2026-12-25T00:04:11+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T00:45:53.986293+00:00"
+    },
+    {
+      "id": "rss-195dd7d0861f128d",
+      "title": "三星 Galaxy S27 系列手机爆料：Plus 砍掉 UWB 芯片，Ultra 升级隐私屏幕",
+      "url": "https://www.ithome.com/1/047/255.htm",
+      "date": "2026-12-24T23:57:03+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T00:45:53.986293+00:00"
+    },
+    {
+      "id": "rss-fa780d4726549a40",
+      "title": "摩托罗拉 Moto G88 手机规格曝光：内存缩水至 4/6GB，骁龙 6 Gen 5 芯片",
+      "url": "https://www.ithome.com/1/047/244.htm",
+      "date": "2026-12-24T22:58:38+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T00:45:53.986293+00:00"
+    },
     {
       "id": "rss-102aff99afbc6434",
       "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
@@ -4825,54 +4873,6 @@
       "category": "制造与创作",
       "status": "待核验",
       "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-e076922270e2cd25",
-      "title": "麒麟 9030 Pro 芯片：华为 Mate80 Pro Max 风驰版 16+512G 8499 → 5499 元",
-      "url": "https://www.ithome.com/1/036/914.htm",
-      "date": "2026-12-04T06:30:44+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-0f274d5200cfbf29",
-      "title": "Cogless – An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
-      "url": "https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu",
-      "date": "2026-12-04T04:31:12+00:00",
-      "sourceId": "cnx",
-      "source": "CNX Software",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
-    },
-    {
-      "id": "rss-0e84ce1bf19cf397",
-      "title": "苹果 Apple Watch 新专利公布：利用长条形触控传感器取代数码表冠 / 侧边按键、集成 Touch ID 指纹功能",
-      "url": "https://www.ithome.com/1/036/708.htm",
-      "date": "2026-12-04T00:07:04+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T01:04:38.714108+00:00"
-    },
-    {
-      "id": "rss-d6814bad08ae324b",
-      "title": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
-      "url": "https://www.ithome.com/1/036/696.htm",
-      "date": "2026-12-03T23:38:14+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T01:04:38.714108+00:00"
     }
   ]
 }
