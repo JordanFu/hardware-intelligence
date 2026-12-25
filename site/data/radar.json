@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-  "lastSuccessfulAt": "2026-12-25T05:58:57.221058+00:00",
+  "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+  "lastSuccessfulAt": "2026-12-25T10:37:59.293250+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 60,
-      "matched": 4,
-      "excluded": 56,
+      "matched": 7,
+      "excluded": 53,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-25T05:58:57.221058+00:00",
-      "lastSuccessAt": "2026-12-25T05:58:57.221058+00:00",
+      "checkedAt": "2026-12-25T10:37:59.293250+00:00",
+      "lastSuccessAt": "2026-12-25T10:37:59.293250+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,90 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-f201236e731babdb",
+      "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
+      "url": "https://www.ithome.com/1/047/633.htm",
+      "date": "2026-12-25T09:43:53+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "学习硬件",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-475020e37d73d6cc",
+      "title": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
+      "url": "https://www.ithome.com/1/047/610.htm",
+      "date": "2026-12-25T09:13:31+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "学习硬件",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-929bbbe6b50c02e8",
+      "title": "高通骁龙 7 Gen 6 芯片曝光：8 核方案、3.0GHz 主频",
+      "url": "https://www.ithome.com/1/047/606.htm",
+      "date": "2026-12-25T09:05:40+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-f6e788dd5eb6a08a",
+      "title": "华为注册多个星芒 OSTA 子商标，涵盖耳机、笔记本、平板、手表",
+      "url": "https://www.ithome.com/1/047/571.htm",
+      "date": "2026-12-25T08:42:10+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-ad0769999e1e53ea",
+      "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+      "url": "https://www.ithome.com/1/047/551.htm",
+      "date": "2026-12-25T07:59:07+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-d94c157e784bec20",
+      "title": "799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航",
+      "url": "https://www.ithome.com/1/047/537.htm",
+      "date": "2026-12-25T07:56:04+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
+    {
+      "id": "rss-788793d358503f07",
+      "title": "海康存储发布子品牌翊动，瞄准性价比存储器市场",
+      "url": "https://www.ithome.com/1/047/517.htm",
+      "date": "2026-12-25T07:44:36+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-25T10:37:59.293250+00:00"
+    },
     {
       "id": "rss-a5197dc9905b380f",
       "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
@@ -4789,90 +4873,6 @@
       "category": "产品工程与量产",
       "status": "待核验",
       "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-d46b794013d0381f",
-      "title": "AMD 发布锐龙芯片组驱动 8.11.26.148：支持 Win11/10，修复 I2C、PSP、PMF 等组件问题",
-      "url": "https://www.ithome.com/1/037/275.htm",
-      "date": "2026-12-04T12:52:15+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-d9b62ac073f531e6",
-      "title": "雷鸟 32U8B QD-Mini LED 显示器预售：31.5 英寸 4K 160Hz 双模、内置 NPU，3329 元",
-      "url": "https://www.ithome.com/1/037/274.htm",
-      "date": "2026-12-04T12:49:58+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-f1374a88101b03ae",
-      "title": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%",
-      "url": "https://www.ithome.com/1/037/270.htm",
-      "date": "2026-12-04T12:29:18+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-e63badb185a30da9",
-      "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
-      "url": "https://www.ithome.com/1/037/267.htm",
-      "date": "2026-12-04T12:15:29+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-c4021b746599af69",
-      "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
-      "url": "https://www.ithome.com/1/037/265.htm",
-      "date": "2026-12-04T12:05:06+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-37933754d7dd435f",
-      "title": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
-      "url": "https://www.ithome.com/1/037/262.htm",
-      "date": "2026-12-04T11:40:54+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
-    },
-    {
-      "id": "rss-7385a28ff46f74c3",
-      "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
-      "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications",
-      "date": "2026-12-04T11:00:32+00:00",
-      "sourceId": "cnx",
-      "source": "CNX Software",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T12:02:14.396277+00:00"
     }
   ]
 }
