@@ -1,6 +1,69 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-26",
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26T00:44:25.010250+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d26-f201236e731babdb"
+      ],
+      "developmentKeys": [
+        [
+          "d26-f201236e731babdb",
+          "d26-f201236e731babdb"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [],
+      "coverage": "审读中国大陆录音设备经营动态、存储、制造和合规。",
+      "knownGaps": [
+        "Plaud 中国大陆店铺继续运营的说法来自公司经媒体回应；保修、订阅履约和数据导出的接手方及期限待核。",
+        "需核对荷兰裁定、美国采购限制原始文件及 DRAM 案公开后续。",
+        "官方岗位正文及知识、竞品轮换本轮仍有缺口。",
+        "国内公司 2/3",
+        "官方招聘公司 0/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "Bambu Lab",
+            "CNX Software",
+            "IT之家",
+            "Reuters",
+            "TrendForce",
+            "全天候科技"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "华为",
+          "宇树科技"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [],
+        "gaps": [
+          "国内公司 2/3",
+          "官方招聘公司 0/2"
+        ],
+        "usableSources": 8
+      }
+    },
+    {
       "id": "daily-2026-12-25",
       "date": "2026-12-25",
       "generatedAt": "2026-12-25T00:45:09.100349+00:00",
