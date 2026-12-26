@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-  "lastSuccessfulAt": "2026-12-25T17:14:39.663065+00:00",
+  "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+  "lastSuccessfulAt": "2026-12-26T00:44:46.088740+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 60,
-      "matched": 3,
-      "excluded": 57,
+      "matched": 5,
+      "excluded": 55,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-25T17:14:39.663065+00:00",
-      "lastSuccessAt": "2026-12-25T17:14:39.663065+00:00",
+      "checkedAt": "2026-12-26T00:44:46.088740+00:00",
+      "lastSuccessAt": "2026-12-26T00:44:46.088740+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -75,8 +75,68 @@
   ],
   "items": [
     {
+      "id": "rss-99e8f3ee1ce5048a",
+      "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+      "url": "https://www.ithome.com/1/047/784.htm",
+      "date": "2026-12-26T00:27:10+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T00:44:46.088740+00:00"
+    },
+    {
+      "id": "rss-145dc86dd1804271",
+      "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
+      "url": "https://www.ithome.com/1/047/783.htm",
+      "date": "2026-12-26T00:23:47+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T00:44:46.088740+00:00"
+    },
+    {
+      "id": "rss-dd63fb3ea8056c8f",
+      "title": "开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%",
+      "url": "https://www.ithome.com/1/047/777.htm",
+      "date": "2026-12-25T23:59:26+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T00:44:46.088740+00:00"
+    },
+    {
+      "id": "rss-1c7f7318b6dd7c4c",
+      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+      "url": "https://www.ithome.com/1/047/776.htm",
+      "date": "2026-12-25T23:54:37+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T00:44:46.088740+00:00"
+    },
+    {
+      "id": "rss-a464c2210b1e290b",
+      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+      "url": "https://www.ithome.com/1/047/770.htm",
+      "date": "2026-12-25T23:20:57+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T00:44:46.088740+00:00"
+    },
+    {
       "id": "rss-3c64961b8920ec56",
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
       "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
       "date": "2026-12-25T15:28:06+00:00",
       "sourceId": "tomshardware",
@@ -4813,66 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-fefe2aeb7068b767",
-      "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688 元",
-      "url": "https://www.ithome.com/1/037/455.htm",
-      "date": "2026-12-05T07:43:08+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-d6114f1e23bd0b69",
-      "title": "飞傲 BTR19 便携蓝牙解码耳机功率放大器发售：高通 QCC5181 芯片 + 双 ES9027SPRO DAC，1999 元",
-      "url": "https://www.ithome.com/1/037/384.htm",
-      "date": "2026-12-05T05:11:33+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T07:44:43.906260+00:00"
-    },
-    {
-      "id": "rss-2cd710134d8dc921",
-      "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
-      "url": "https://www.ithome.com/1/037/361.htm",
-      "date": "2026-12-05T01:38:48+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T07:44:43.906260+00:00"
-    },
-    {
-      "id": "rss-5e7f4a96924c8a1f",
-      "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
-      "url": "https://www.ithome.com/1/037/358.htm",
-      "date": "2026-12-05T01:25:12+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T07:44:43.906260+00:00"
-    },
-    {
-      "id": "rss-44d22aabfeef205f",
-      "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
-      "url": "https://www.ithome.com/1/037/313.htm",
-      "date": "2026-12-04T15:59:25+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-04T19:03:38.867763+00:00"
     }
   ]
 }
