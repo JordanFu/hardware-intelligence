@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-  "lastSuccessfulAt": "2026-12-26T10:44:27.431682+00:00",
+  "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+  "lastSuccessfulAt": "2026-12-26T16:24:33.398936+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 60,
-      "matched": 7,
-      "excluded": 53,
+      "matched": 5,
+      "excluded": 55,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
-      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
+      "checkedAt": "2026-12-26T16:24:33.398936+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:33.398936+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -74,6 +74,42 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-8e368d1b2be30f73",
+      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+      "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "date": "2026-12-26T16:00:00+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "制造与创作",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T16:24:33.398936+00:00"
+    },
+    {
+      "id": "rss-60cfa2d25f78a163",
+      "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+      "url": "https://www.ithome.com/1/047/975.htm",
+      "date": "2026-12-26T12:35:39+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T16:24:33.398936+00:00"
+    },
+    {
+      "id": "rss-bcaa76a8dccaa736",
+      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
+      "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+      "date": "2026-12-26T11:00:00+00:00",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "tier": "媒体补充",
+      "category": "制造与创作",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T16:24:33.398936+00:00"
+    },
     {
       "id": "rss-95e8acbabc5bce15",
       "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
@@ -4837,42 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-06T18:44:10.990762+00:00"
-    },
-    {
-      "id": "rss-ec01650ef5baef5c",
-      "title": "16+512G 8499 → 5399 元补货：华为 Mate80 Pro Max 风驰版配 9030 Pro 芯片",
-      "url": "https://www.ithome.com/1/037/680.htm",
-      "date": "2026-12-06T06:54:05+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T07:31:30.118507+00:00"
-    },
-    {
-      "id": "rss-3112ccd3e95f0a95",
-      "title": "结合双方芯片：SiPearl、Axelera AI 共推欧洲首款主权人工智能专用服务器",
-      "url": "https://www.ithome.com/1/037/677.htm",
-      "date": "2026-12-06T06:42:05+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T07:31:30.118507+00:00"
-    },
-    {
-      "id": "rss-f1e8c9112e377b24",
-      "title": "全何 DDR5 RDIMM 可超频灯条再进阶：新增 128GB 单条 8000MT/s 内存模组",
-      "url": "https://www.ithome.com/1/037/620.htm",
-      "date": "2026-12-06T03:59:01+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T07:31:30.118507+00:00"
     }
   ]
 }
