@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-  "lastSuccessfulAt": "2026-12-26T05:52:32.959454+00:00",
+  "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+  "lastSuccessfulAt": "2026-12-26T10:44:27.431682+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 32,
       "matched": 12,
       "excluded": 20,
@@ -55,8 +55,8 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 60,
       "matched": 7,
       "excluded": 53,
@@ -65,8 +65,8 @@
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-26T05:52:32.959454+00:00",
-      "lastSuccessAt": "2026-12-26T05:52:32.959454+00:00",
+      "checkedAt": "2026-12-26T10:44:27.431682+00:00",
+      "lastSuccessAt": "2026-12-26T10:44:27.431682+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -74,6 +74,90 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-95e8acbabc5bce15",
+      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+      "url": "https://www.ithome.com/1/047/960.htm",
+      "date": "2026-12-26T10:32:20+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-68262cefaa21548d",
+      "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
+      "url": "https://www.ithome.com/1/047/903.htm",
+      "date": "2026-12-26T08:04:21+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-b4f73196a1ab5d67",
+      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+      "url": "https://www.ithome.com/1/047/902.htm",
+      "date": "2026-12-26T07:59:12+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-efa314d125082b01",
+      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+      "url": "https://www.ithome.com/1/047/896.htm",
+      "date": "2026-12-26T07:32:54+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-e2dfa4b09eaca29d",
+      "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+      "url": "https://www.ithome.com/1/047/881.htm",
+      "date": "2026-12-26T06:45:19+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-46ebf42c5dd1c25c",
+      "title": "安耐美 RTⅢ S1000 白金全模组电源上架：可选黑白双色，913 元起",
+      "url": "https://www.ithome.com/1/047/874.htm",
+      "date": "2026-12-26T06:24:35+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
+    {
+      "id": "rss-66bf463f5645867b",
+      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+      "url": "https://www.ithome.com/1/047/869.htm",
+      "date": "2026-12-26T06:02:19+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-26T10:44:27.431682+00:00"
+    },
     {
       "id": "rss-b0dfb954fbdb53fd",
       "title": "导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元",
@@ -4789,90 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-06T07:31:30.118507+00:00"
-    },
-    {
-      "id": "rss-74807560d187b62e",
-      "title": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片",
-      "url": "https://www.ithome.com/1/037/605.htm",
-      "date": "2026-12-06T01:57:41+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T07:31:30.118507+00:00"
-    },
-    {
-      "id": "rss-2e33879db6587dd7",
-      "title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
-      "url": "https://www.ithome.com/1/037/539.htm",
-      "date": "2026-12-05T12:39:19+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-003ec9f762fc10ea",
-      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "date": "2026-12-05T11:30:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-6e126053793ad720",
-      "title": "歌手贾斯汀・比伯推出 Skylrk 首批音频产品，USB-C 有线耳机售 25 美元",
-      "url": "https://www.ithome.com/1/037/525.htm",
-      "date": "2026-12-05T11:18:04+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-02ec6fd24caf5e99",
-      "title": "NOTHING CMF Buds 2a 耳机国行发售：42dB 主动降噪，299 元",
-      "url": "https://www.ithome.com/1/037/519.htm",
-      "date": "2026-12-05T10:30:25+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-b39edc91388ca67e",
-      "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
-      "url": "https://www.ithome.com/1/037/503.htm",
-      "date": "2026-12-05T09:51:17+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
-    },
-    {
-      "id": "rss-74bca9cfe60f089d",
-      "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
-      "url": "https://www.ithome.com/1/037/499.htm",
-      "date": "2026-12-05T09:32:53+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-05T18:46:29.449257+00:00"
     }
   ]
 }
