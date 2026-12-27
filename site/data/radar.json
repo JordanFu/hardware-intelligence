@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-  "lastSuccessfulAt": "2026-12-27T00:44:40.918750+00:00",
+  "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+  "lastSuccessfulAt": "2026-12-27T05:44:11.724582+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,28 +45,28 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 32,
-      "matched": 12,
-      "excluded": 20,
+      "matched": 13,
+      "excluded": 19,
       "error": null
     },
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 60,
-      "matched": 4,
-      "excluded": 56,
+      "matched": 3,
+      "excluded": 57,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-27T00:44:40.918750+00:00",
-      "lastSuccessAt": "2026-12-27T00:44:40.918750+00:00",
+      "checkedAt": "2026-12-27T05:44:11.724582+00:00",
+      "lastSuccessAt": "2026-12-27T05:44:11.724582+00:00",
       "received": 50,
       "matched": 7,
       "excluded": 43,
@@ -74,6 +74,30 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-93698923e2d19ac2",
+      "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
+      "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board",
+      "date": "2026-12-27T04:58:37+00:00",
+      "sourceId": "cnx",
+      "source": "CNX Software",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-27T05:44:11.724582+00:00"
+    },
+    {
+      "id": "rss-46e83143bd02bbe8",
+      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+      "url": "https://www.ithome.com/1/048/097.htm",
+      "date": "2026-12-27T04:01:00+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-27T05:44:11.724582+00:00"
+    },
     {
       "id": "rss-2c6382f310073a56",
       "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
@@ -4849,30 +4873,6 @@
       "category": "机器人与无人机",
       "status": "待核验",
       "discoveredAt": "2026-12-07T08:09:31.581444+00:00"
-    },
-    {
-      "id": "rss-0369fc9deb73f7e1",
-      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
-      "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-      "date": "2026-12-06T15:05:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T18:44:10.990762+00:00"
-    },
-    {
-      "id": "rss-2e455faaa52a8e97",
-      "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-      "url": "https://www.ithome.com/1/037/777.htm",
-      "date": "2026-12-06T13:57:48+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-06T18:44:10.990762+00:00"
     }
   ]
 }
