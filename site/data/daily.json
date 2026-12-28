@@ -1,6 +1,74 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-28",
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T00:38:35.372378+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d27-46e83143bd02bbe8",
+        "d28-20cabb34cd091778"
+      ],
+      "developmentKeys": [
+        [
+          "d27-46e83143bd02bbe8",
+          "d27-46e83143bd02bbe8"
+        ],
+        [
+          "d28-20cabb34cd091778",
+          "d28-20cabb34cd091778"
+        ]
+      ],
+      "reviewedCount": 1,
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "审读穿戴零售、制造口径与上游器件。",
+      "knownGaps": [
+        "未核实 DRAM 案新进展及同料号合同报价。",
+        "待核穿戴零售统计的平台范围、退货口径及活动后的持续性。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 6,
+          "publisherGroups": [
+            "CNX Software",
+            "IT之家",
+            "Tom's Hardware",
+            "中新社",
+            "优必选"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 10
+      }
+    },
+    {
       "id": "daily-2026-12-27",
       "date": "2026-12-27",
       "generatedAt": "2026-12-27T00:44:07.960951+00:00",
