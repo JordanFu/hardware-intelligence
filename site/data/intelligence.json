@@ -1,8 +1,79 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2026-12-28T00:38:35.371198+00:00",
+  "lastCompletedAt": "2026-12-28T10:45:30.959086+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "d28pm-9a239985e02b49c6",
+      "eventId": "d28pm-9a239985e02b49c6",
+      "developmentId": "d28pm-9a239985e02b49c6",
+      "titleZh": "干式清洁机器人新版国标补齐导航覆盖和能耗测试",
+      "originalTitle": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
+      "brief": {
+        "lead": "市场监管总局披露新版 GB/T 38048.7—2026，新增颗粒清扫、移动、导航覆盖和能耗测定项目。",
+        "points": [
+          "测试设备和材料要求细化，便于复现实验。",
+          "研发与质量可共用试验条件清单，明确样机固件、功能设置、地面和充放电条件。"
+        ]
+      },
+      "stages": [
+        "质量与合规",
+        "制造与交付"
+      ],
+      "domestic": false,
+      "companies": [
+        "市场监管总局"
+      ],
+      "publishedAt": "2026-12-28T02:43:13+00:00",
+      "kind": "新闻",
+      "category": "机器人与无人机",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "监管公告和标准信息平台可交叉核对，涉及清洁机器人测试项目。"
+        }
+      },
+      "boundary": "适用家用及类似用途干式清洁机器人。已核对公开公告与标准条目，测试细节以标准正文为准。",
+      "meaning": "质量团队准备同工况对照时，先固定配置与材料，再比较覆盖和能耗。",
+      "question": "旧版与新版报告需要重测哪些项目，产品说明如何标注？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "impactLevel": "industry-wide",
+      "impactReason": "统一测试工况会影响多家干式清洁机器人厂商的验证计划，质量、研发和采购需对齐标准适用范围与实验室设备材料。",
+      "facts": [
+        {
+          "claim": "市场监管总局披露新版 GB/T 38048.7—2026，新增颗粒清扫、移动、导航覆盖和能耗测定项目。",
+          "sourceUrl": "https://www.ithome.com/1/048/332.htm",
+          "locator": "正文相关段落"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/332.htm",
+          "publishedAt": "2026-12-28T02:43:13+00:00",
+          "publisherGroup": "市场监管总局",
+          "role": "media",
+          "textHash": "9e5196de6ce5542844bc9ae5008595c8671080d020c44b72f8c570ed72db7f9c",
+          "readAt": "2026-12-28T10:45:09.790350+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-28T10:45:30.945868+00:00",
+      "sourceDate": "2026-12-28T02:43:13+00:00",
+      "date": "2026-12-28T02:43:13+00:00",
+      "title": "干式清洁机器人新版国标补齐导航覆盖和能耗测试",
+      "summary": "市场监管总局披露新版 GB/T 38048.7—2026，新增颗粒清扫、移动、导航覆盖和能耗测定项目。"
+    },
     {
       "id": "d28-20cabb34cd091778",
       "eventId": "d28-20cabb34cd091778",
@@ -24335,6 +24406,20 @@
   ],
   "events": [
     {
+      "id": "d28pm-9a239985e02b49c6",
+      "representativeId": "d28pm-9a239985e02b49c6",
+      "itemIds": [
+        "d28pm-9a239985e02b49c6"
+      ],
+      "publisherGroups": [
+        "市场监管总局"
+      ],
+      "developmentIds": [
+        "d28pm-9a239985e02b49c6"
+      ],
+      "selected": true
+    },
+    {
       "id": "d28-20cabb34cd091778",
       "representativeId": "d28-20cabb34cd091778",
       "itemIds": [
@@ -28145,207 +28230,6 @@
     }
   ],
   "runs": [
-    {
-      "coverage": "本轮实际读取 4 篇新正文，覆盖人形机器人服务与工业交付、可穿戴跨端升级、智能家居集成治理、DRAM 供应链路线；同时保留既有扫描失败和未决案件记录。",
-      "sourceChecks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/036/682.htm",
-          "checkedAt": "2026-12-04T01:47:00.278382+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "制造与交付",
-            "经营与组织",
-            "渠道与销售"
-          ],
-          "note": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
-          "company": null,
-          "state": "read",
-          "readId": "d04-r2",
-          "publishedAt": "2026-12-03T22:45:39+08:00",
-          "publisherGroup": "IT之家",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "将出货、现场部署、持续运行和客户复购分别留证，才能判断服务场景是否形成可复制交付。",
-            "anchor": "全球人形机器人市场在 2026 年第三季度延续扩张态势"
-          }
-        },
-        {
-          "name": "华为 WATCH 6",
-          "url": "https://www.ithome.com/1/036/646.htm",
-          "checkedAt": "2026-12-04T01:47:00.286097+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规",
-            "需求与规划",
-            "服务与生命周期"
-          ],
-          "note": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
-          "company": null,
-          "state": "read",
-          "readId": "d04-r3",
-          "publishedAt": "2026-12-03T15:23:44+08:00",
-          "publisherGroup": "华为 WATCH 6",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "把跨端版本矩阵和回滚路径写进发布验收，避免把一端可见的功能宣传成全量可用。",
-            "anchor": "支持微信来电接听和挂断"
-          }
-        },
-        {
-          "name": "Home Assistant",
-          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
-          "checkedAt": "2026-12-04T01:23:25.779193+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "服务与生命周期",
-            "经营与组织",
-            "质量与合规"
-          ],
-          "note": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
-          "company": null,
-          "state": "read",
-          "readId": "d04-ha",
-          "publishedAt": "2026-12-01",
-          "publisherGroup": "Home Assistant",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "用发布者、平台发现、用户安装和后续维护四个状态跟踪集成生命周期，避免“已发布”冒充“已可用”。",
-            "anchor": "Marketplace"
-          }
-        },
-        {
-          "name": "TrendForce",
-          "url": "https://www.trendforce.com/research/download/RP261202OI",
-          "checkedAt": "2026-12-04T01:23:25.849368+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "质量与合规",
-            "经营与组织"
-          ],
-          "note": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
-          "company": null,
-          "state": "read",
-          "readId": "d04-memory",
-          "publishedAt": "2026-12-02",
-          "publisherGroup": "TrendForce",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "采购需要把技术路线翻译成具体料号、验证状态和批次交期，研发与质量共同确认替代料可用。",
-            "anchor": "3D DRAM"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/036/682.htm",
-          "name": "IT之家·Counterpoint 人形机器人",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "制造与交付",
-            "经营与组织",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-04T08:40:00+08:00",
-          "note": "已读取正文，保留研究机构转述与出货、部署、工位证据边界。",
-          "company": "IT之家·Counterpoint 人形机器人"
-        },
-        {
-          "url": "https://www.ithome.com/1/036/646.htm",
-          "name": "IT之家·华为 WATCH 6 更新",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规",
-            "需求与规划",
-            "服务与生命周期"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-04T08:40:00+08:00",
-          "note": "已读取更新正文，记录配对手机和运动健康服务版本条件。",
-          "company": "IT之家·华为 WATCH 6 更新"
-        },
-        {
-          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
-          "name": "Home Assistant Contributors",
-          "purpose": "practice",
-          "stages": [
-            "研发与系统",
-            "服务与生命周期",
-            "经营与组织",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-04T08:40:00+08:00",
-          "note": "已读取官方说明，记录 Marketplace、Core 策展和发现路径边界。",
-          "company": "Home Assistant Contributors"
-        },
-        {
-          "url": "https://www.trendforce.com/research/download/RP261202OI",
-          "name": "TrendForce DRAM brief",
-          "purpose": "practice",
-          "stages": [
-            "供应链与采购",
-            "制造与交付",
-            "质量与合规",
-            "经营与组织"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-04T08:40:00+08:00",
-          "note": "已读取公开摘要，未将付费全文和终端订单写成已知事实。",
-          "company": "TrendForce DRAM brief"
-        }
-      ],
-      "failedSources": [],
-      "knownGaps": [
-        "Counterpoint 数据由 IT之家转述，尚缺原始表格、合同、上线率和工位生产率。",
-        "华为 WATCH 6 兼容条件来自媒体更新正文，尚缺官方全量推送与异常率。",
-        "TrendForce 本轮读取公开摘要，LPDDR 料号、客户配额和终端报价仍未知。",
-        "国内公司 0/3",
-        "官方招聘公司 0/2",
-        "近期新闻正文审读 1/6",
-        "新闻发布方 1/3"
-      ],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": false,
-          "bodyCount": 1,
-          "publisherGroups": [
-            "IT之家"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": false,
-        "companies": [],
-        "stages": [
-          "供应链与采购",
-          "制造与交付",
-          "服务与生命周期",
-          "渠道与销售",
-          "经营与组织",
-          "质量与合规",
-          "需求与规划"
-        ],
-        "recruitmentCompanies": [],
-        "gaps": [
-          "国内公司 0/3",
-          "官方招聘公司 0/2",
-          "近期新闻正文审读 1/6",
-          "新闻发布方 1/3"
-        ],
-        "usableSources": 8
-      },
-      "successfulScan": true,
-      "completedAt": "2026-12-04T11:37:48.536705+00:00",
-      "reviewedCount": 4,
-      "selectedCount": 4
-    },
     {
       "coverage": "审读7篇近72小时正文，覆盖小米、ETNews、Tom’s Hardware、拓竹四个原始发布组；内存供需与产品变化已核，国内官方岗位和第三家公司覆盖尚缺。",
       "sourceChecks": [
@@ -35788,6 +35672,328 @@
       },
       "successfulScan": true,
       "completedAt": "2026-12-28T00:38:35.371198+00:00",
+      "reviewedCount": 1,
+      "selectedCount": 1
+    },
+    {
+      "coverage": "补查干式清洁机器人质量测试、供应链与官方岗位。",
+      "sourceChecks": [
+        {
+          "url": "https://www.ithome.com/1/048/332.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规",
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T10:45:09.790350+00:00",
+          "note": "监管公告和标准信息平台可交叉核对，涉及清洁机器人测试项目。",
+          "readId": "rss-9a239985e02b49c6",
+          "publishedAt": "2026-12-28T02:43:13+00:00",
+          "publisherGroup": "市场监管总局",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "监管公告和标准信息平台可交叉核对，涉及清洁机器人测试项目。",
+            "anchor": "新增清扫中大尺寸颗粒垃圾、机身移动能力、自主导航覆盖范围等测试内容"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/335.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购",
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T10:45:09.780271+00:00",
+          "note": "框架协议公开，实际控制器出货和现场验收仍待核。",
+          "readId": "rss-205b8bed2fb79166",
+          "publishedAt": "2026-12-28T03:00:55+00:00",
+          "publisherGroup": "小鹏汽车",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "框架协议公开，实际控制器出货和现场验收仍待核。",
+            "anchor": "联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/124.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T10:45:09.783944+00:00",
+          "note": "媒体转述高带宽内存预测，合同料号和普通移动内存价格需另核。",
+          "readId": "rss-cee3a1ca7772ddd6",
+          "publishedAt": "2026-12-27T06:38:02+00:00",
+          "publisherGroup": "Omdia",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "媒体转述高带宽内存预测，合同料号和普通移动内存价格需另核。",
+            "anchor": "包含违约金条款的长期供应协议锁定"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/175.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "渠道与销售",
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:10.222936+00:00",
+          "note": "公开监测数据分平台零售额与补贴购买量两种口径。",
+          "readId": "rss-20cabb34cd091778",
+          "publishedAt": "2026-12-27T07:53:31+00:00",
+          "publisherGroup": "中新社",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "公开监测数据分平台零售额与补贴购买量两种口径。",
+            "anchor": "重点监测平台智能穿戴产品网上零售额同比增长 14.5%"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/238.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "渠道与销售",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:10.211741+00:00",
+          "note": "续航依赖模式与条件，渠道标称数据暂不与实测混用。",
+          "readId": "rss-07e2412e5e9f256d",
+          "publishedAt": "2026-12-27T12:31:37+00:00",
+          "publisherGroup": "IT之家",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "续航依赖模式与条件，渠道标称数据暂不与实测混用。",
+            "anchor": "降噪关闭状态下最长可达 120 小时"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/180.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规",
+            "服务与生命周期"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:10.219521+00:00",
+          "note": "推送覆盖多款设备，示例变更范围仍须按型号核。",
+          "readId": "rss-affcfd2559b6ac3f",
+          "publishedAt": "2026-12-27T08:13:54+00:00",
+          "publisherGroup": "IT之家",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "推送覆盖多款设备，示例变更范围仍须按型号核。",
+            "anchor": "以 Galaxy Watch8 SM-L320 为例"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/097.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:10.230326+00:00",
+          "note": "同一生产进展已整理，持续关注验收及实际在运。",
+          "readId": "rss-46e83143bd02bbe8",
+          "publishedAt": "2026-12-27T04:01:00+00:00",
+          "publisherGroup": "优必选",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "同一生产进展已整理，持续关注验收及实际在运。",
+            "anchor": "优必选工业人形机器人昨日累计下线突破 5000 台"
+          }
+        },
+        {
+          "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board",
+          "company": null,
+          "name": "CNX Software",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:11.037210+00:00",
+          "note": "原型成本指标需与整机接口、功耗及可供性分开验证。",
+          "readId": "rss-93698923e2d19ac2",
+          "publishedAt": "2026-12-27T04:58:37+00:00",
+          "publisherGroup": "CNX Software",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "原型成本指标需与整机接口、功耗及可供性分开验证。",
+            "anchor": "battery voltage monitoring, and a programmable RGB LED"
+          }
+        },
+        {
+          "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+          "company": null,
+          "name": "Tom's Hardware",
+          "purpose": "news",
+          "stages": [
+            "制造与交付",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:38:11.875093+00:00",
+          "note": "当前材料边界仍在，按既有审读结论留作对照。",
+          "readId": "rss-8e368d1b2be30f73",
+          "publishedAt": "2026-12-26T16:00:00+00:00",
+          "publisherGroup": "Tom's Hardware",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "当前材料边界仍在，按既有审读结论留作对照。",
+            "anchor": "unable to find a non-toxic support material"
+          }
+        },
+        {
+          "url": "https://smart.zuoyebang.com/about",
+          "company": "作业帮",
+          "name": "zuoyebang-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:37:53.555398+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "company": "科大讯飞",
+          "name": "iflytek-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:37:54.041221+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "company": "猿辅导（小猿）",
+          "name": "yuan-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T00:37:54.578943+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "company": "科大讯飞",
+          "name": "AI研究院-数学教研员（小初）-合肥",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-28T10:45:04.797124+00:00",
+          "note": "同一岗位ID当前正文与11月12日观察版本存在实质变化，实际修改时间未披露；不能据文字删除推断职责取消、团队合并或扩缩编。标题与正文的学段边界待核，学习机归属、人数、汇报线及成效未知。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "company": "猿辅导（小猿）",
+          "name": "算法实习生-多模态文档理解",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-28T10:45:15.327182+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "company": "作业帮",
+          "name": "题库教研（D111300）",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-28T10:45:15.320245+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        }
+      ],
+      "knownGaps": [
+        "DRAM 案尚未取得新的原始案卷；HBM 预测不外推至移动内存。",
+        "国家标准公开公告可核对新增项目，具体试验参数须核对标准全文。",
+        "官方招聘公司 1/2"
+      ],
+      "revisionReason": "补核市场监管总局的干式清洁机器人国家标准公开信息。",
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 9,
+          "publisherGroups": [
+            "CNX Software",
+            "IT之家",
+            "Omdia",
+            "Tom's Hardware",
+            "中新社",
+            "优必选",
+            "小鹏汽车",
+            "市场监管总局"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "作业帮",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 13
+      },
+      "successfulScan": true,
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "completedAt": "2026-12-28T10:45:30.959086+00:00",
       "reviewedCount": 1,
       "selectedCount": 1
     }
