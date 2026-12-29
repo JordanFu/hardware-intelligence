@@ -1,8 +1,189 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2026-12-28T10:45:30.959086+00:00",
+  "lastCompletedAt": "2026-12-29T00:44:00.310258+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "d29-4f76f38850470df3",
+      "eventId": "d29-4f76f38850470df3",
+      "developmentId": "d29-4f76f38850470df3",
+      "titleZh": "美国国防部决定将长鑫存储移出 1260H 名单",
+      "originalTitle": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
+      "brief": {
+        "lead": "美国国防部公开文件确认将长鑫存储移出 1260H 名单，并保留依据其他或补充理由重新列入的可能。",
+        "points": [
+          "公告于 12 月 23 日签署，28 日提交公开查阅，登记刊发日为 29 日。",
+          "采购评审可先筛出受该名单约束的订单，再逐项核对其他合同要求和替代料验证状态。"
+        ]
+      },
+      "stages": [
+        "供应链与采购",
+        "质量与合规",
+        "制造与交付"
+      ],
+      "domestic": true,
+      "companies": [
+        "长鑫存储"
+      ],
+      "publishedAt": "2026-12-28T17:15:00+00:00",
+      "kind": "新闻",
+      "category": "端侧 AI 与芯片",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "已交叉核对美国国防部公告的主体、名单与重新列入条件。"
+        }
+      },
+      "boundary": "本公告仅覆盖 1260H 名单，其他采购限制、客户接受情况和实际供货价格需另核。",
+      "meaning": "涉及同一 DRAM 供应商的产品，客户合同和替代验证进度可能不同。",
+      "question": "哪些订单仅受该名单影响，哪些仍需客户批准换料？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "impactLevel": "industry-wide",
+      "impactReason": "受相关客户合同约束的整机厂须核对物料清单、替代料验证与交货安排，成本变化取决于可采购料号及报价。",
+      "facts": [
+        {
+          "claim": "美国国防部公开文件确认将长鑫存储移出 1260H 名单，并保留依据其他或补充理由重新列入的可能。",
+          "sourceUrl": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+          "locator": "第 2 页，移出名单决定及保留条款"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+          "name": "美国国防部 · 2026-26493",
+          "role": "official",
+          "publisherGroup": "美国国防部",
+          "publishedAt": "2026-12-28T08:45:00-05:00",
+          "textHash": "d07bdbf9695d421f7c8dcb0fa3b5d232de4365bccacbf6b59d92f5b38bd0b5be",
+          "readAt": "2026-12-29T00:44:00.205652+00:00",
+          "coverage": "body"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "publishedAt": "2026-12-28T17:15:00+00:00",
+          "publisherGroup": "美国国防部",
+          "role": "media",
+          "textHash": "50ab692174bb49810dc9075a90210ca50a4df1335cd49009ae4654cfa1808999",
+          "readAt": "2026-12-29T00:42:49.893098+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-29T00:44:00.296710+00:00",
+      "sourceDate": "2026-12-28T17:15:00+00:00",
+      "date": "2026-12-28T17:15:00+00:00",
+      "title": "美国国防部决定将长鑫存储移出 1260H 名单",
+      "summary": "美国国防部公开文件确认将长鑫存储移出 1260H 名单，并保留依据其他或补充理由重新列入的可能。"
+    },
+    {
+      "id": "d29-1378f8ad48f42d3d",
+      "eventId": "d29-1378f8ad48f42d3d",
+      "developmentId": "d29-1378f8ad48f42d3d",
+      "titleZh": "一块手表接两部手机，测试时要核对哪些版本？",
+      "originalTitle": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理",
+      "brief": {
+        "lead": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。",
+        "points": [
+          "对 HarmonyOS 5 及以上手机，说明另列系统版本下限 7.0.0.130。",
+          "验收推演：研发列明依赖，测试每次只把一个组件降到门槛以下，客服再按同一张表复现副手机连接与接听。"
+        ]
+      },
+      "stages": [
+        "质量与合规",
+        "研发与系统",
+        "服务与生命周期"
+      ],
+      "domestic": true,
+      "companies": [
+        "华为"
+      ],
+      "publishedAt": "2026-12-28T09:55:32+00:00",
+      "kind": "新闻",
+      "category": "可穿戴与眼镜",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "更新说明列出应用、服务与系统的独立前提，可用于跨端验收。"
+        }
+      },
+      "boundary": "据用户反馈及更新说明整理，实际推送分批进行。职责安排为研究推演，儿童手表适配范围另核。",
+      "meaning": "同一手表固件下，配套应用和后台服务可能处于不同版本。",
+      "question": "应用达标而服务落后时，界面能否指出需要更新的组件？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "organization": [
+        {
+          "title": "多端版本由谁确认可用？",
+          "kind": "研究问题",
+          "observation": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。",
+          "implication": "验收推演：研发列明依赖，测试每次只把一个组件降到门槛以下，客服再按同一张表复现副手机连接与接听。",
+          "boundary": "据用户反馈及更新说明整理，实际推送分批进行。职责安排为研究推演，儿童手表适配范围另核。",
+          "factIndexes": [
+            0
+          ]
+        }
+      ],
+      "practices": [
+        {
+          "title": "把应用与后台服务拆成两个验收条件",
+          "method": "验收推演：研发列明依赖，测试每次只把一个组件降到门槛以下，客服再按同一张表复现副手机连接与接听。",
+          "conditions": "涉及手表、手机系统、配套应用和服务独立升级时。",
+          "outcome": "更新说明给出最低版本，未公开跨版本测试成功率。",
+          "boundary": "据用户反馈及更新说明整理，实际推送分批进行。职责安排为研究推演，儿童手表适配范围另核。",
+          "nextCheck": "应用达标而服务落后时，界面能否指出需要更新的组件？",
+          "stages": [
+            "质量与合规"
+          ],
+          "factIndexes": [
+            0
+          ],
+          "evidenceLevel": "实践线索"
+        }
+      ],
+      "facts": [
+        {
+          "claim": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。",
+          "sourceUrl": "https://www.ithome.com/1/048/635.htm",
+          "locator": "正文相关段落"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/635.htm",
+          "publishedAt": "2026-12-28T09:55:32+00:00",
+          "publisherGroup": "IT之家",
+          "role": "media",
+          "textHash": "eb8c231077a344a37e6978d65645c8f7d8f616b4d230ef14167c7a212acb8be0",
+          "readAt": "2026-12-29T00:42:43.731292+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-29T00:44:00.297218+00:00",
+      "sourceDate": "2026-12-28T09:55:32+00:00",
+      "date": "2026-12-28T09:55:32+00:00",
+      "title": "一块手表接两部手机，测试时要核对哪些版本？",
+      "summary": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。"
+    },
     {
       "id": "d28pm-9a239985e02b49c6",
       "eventId": "d28pm-9a239985e02b49c6",
@@ -24406,6 +24587,34 @@
   ],
   "events": [
     {
+      "id": "d29-4f76f38850470df3",
+      "representativeId": "d29-4f76f38850470df3",
+      "itemIds": [
+        "d29-4f76f38850470df3"
+      ],
+      "publisherGroups": [
+        "美国国防部"
+      ],
+      "developmentIds": [
+        "d29-4f76f38850470df3"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d29-1378f8ad48f42d3d",
+      "representativeId": "d29-1378f8ad48f42d3d",
+      "itemIds": [
+        "d29-1378f8ad48f42d3d"
+      ],
+      "publisherGroups": [
+        "IT之家"
+      ],
+      "developmentIds": [
+        "d29-1378f8ad48f42d3d"
+      ],
+      "selected": true
+    },
+    {
       "id": "d28pm-9a239985e02b49c6",
       "representativeId": "d28pm-9a239985e02b49c6",
       "itemIds": [
@@ -28230,262 +28439,6 @@
     }
   ],
   "runs": [
-    {
-      "coverage": "审读7篇近72小时正文，覆盖小米、ETNews、Tom’s Hardware、拓竹四个原始发布组；内存供需与产品变化已核，国内官方岗位和第三家公司覆盖尚缺。",
-      "sourceChecks": [
-        {
-          "url": "https://www.ithome.com/1/037/999.htm",
-          "name": "IT之家",
-          "company": "小米",
-          "checkedAt": "2026-12-07T10:41:37.800130+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "研发与系统"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-0",
-          "publishedAt": "2026-12-07T06:56:26+00:00",
-          "publisherGroup": "小米",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "正文已读，保留媒体转述与供应链传导的证据边界。",
-            "anchor": "Pro”。 \n 谈到今年内存涨价对科技行业的影响时，卢伟冰认为这是全手机行业共同面对的命题。这一年来"
-          }
-        },
-        {
-          "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-          "name": "Tom's Hardware",
-          "company": null,
-          "checkedAt": "2026-12-07T10:41:39.789613+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-1",
-          "publishedAt": "2026-12-06T15:05:00+00:00",
-          "publisherGroup": "Tom’s Hardware",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文已读，待与原始公告或实际落地证据交叉核对。",
-            "anchor": "cle \n3\n Join the conversation \nFollow us\n Add us a"
-          }
-        },
-        {
-          "url": "https://blog.bambulab.com/designing-together-how-3d-printing-turns-ideas-into-everyday-solutions-at-the-emerging-tech-lab",
-          "name": "Bambu Lab Blog",
-          "company": "拓竹科技",
-          "checkedAt": "2026-12-07T10:41:40.347232+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-2",
-          "publishedAt": "2026-12-07T06:34:24+00:00",
-          "publisherGroup": "Bambu Lab",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文已读，待与原始公告或实际落地证据交叉核对。",
-            "anchor": "ough affiliate links in this article, 6% of your q"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/038/007.htm",
-          "name": "IT之家",
-          "company": "小米",
-          "checkedAt": "2026-12-07T10:41:40.468816+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-4",
-          "publishedAt": "2026-12-07T07:11:22+00:00",
-          "publisherGroup": "小米",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文已读，待与原始公告或实际落地证据交叉核对。",
-            "anchor": "AI 眼镜 Pro 提供 全新半圆小框 ，适合更多亚洲人脸型； 经典 D 型方框 ，视觉收窄脸部轮"
-          }
-        },
-        {
-          "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
-          "name": "Tom's Hardware",
-          "company": null,
-          "checkedAt": "2026-12-07T10:41:42.183683+00:00",
-          "purpose": "news",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-5",
-          "publishedAt": "2026-12-06T13:05:00+00:00",
-          "publisherGroup": "Tom’s Hardware",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文已读，待与原始公告或实际落地证据交叉核对。",
-            "anchor": "e \n0\n Join the conversation \nFollow us\n Add us as"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/038/000.htm",
-          "name": "IT之家",
-          "company": null,
-          "checkedAt": "2026-12-07T10:41:42.300442+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "研发与系统"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-7",
-          "publishedAt": "2026-12-07T06:59:45+00:00",
-          "publisherGroup": "ETNews",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "正文已读，保留媒体转述与供应链传导的证据边界。",
-            "anchor": "受冷落的通用 DRAM 基板，如今地位已大不相同。 \n 业界消息透露，三星电子已与主要存储基板供应商"
-          }
-        },
-        {
-          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-          "name": "Tom's Hardware",
-          "company": null,
-          "checkedAt": "2026-12-07T10:41:44.418665+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "研发与系统"
-          ],
-          "state": "read",
-          "note": "实际审读正文，核对发布与事件边界。",
-          "readId": "d07-news-8",
-          "publishedAt": "2026-12-05T11:30:00+00:00",
-          "publisherGroup": "Tom’s Hardware",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "正文已读，保留媒体转述与供应链传导的证据边界。",
-            "anchor": "Join the conversation \nFollow us\n Add us as a pr"
-          }
-        },
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/999.htm",
-          "checkedAt": "2026-12-07T10:41:37.800130+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "note": "按机型与采购批次核对内存成本变化，再比较净售价和产品配置。",
-          "company": null,
-          "state": "read",
-          "readId": "d07-news-0",
-          "publishedAt": "2026-12-07T06:56:26+00:00",
-          "publisherGroup": "IT之家",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "按机型与采购批次核对内存成本变化，再比较净售价和产品配置。",
-            "anchor": "这一轮内存涨价远未结束"
-          }
-        },
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/038/000.htm",
-          "checkedAt": "2026-12-07T10:41:42.300442+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "note": "从基板供应、DRAM 成品料号到终端 BOM 分段验证成本与交期。",
-          "company": null,
-          "state": "read",
-          "readId": "d07-news-7",
-          "publishedAt": "2026-12-07T06:59:45+00:00",
-          "publisherGroup": "IT之家",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "从基板供应、DRAM 成品料号到终端 BOM 分段验证成本与交期。",
-            "anchor": "上调 15% 左右"
-          }
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-          "checkedAt": "2026-12-07T10:41:44.418665+00:00",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "经营与组织"
-          ],
-          "note": "供应链与研发质量共同核对替代器件的软件兼容、可靠性与到货批次。",
-          "company": null,
-          "state": "read",
-          "readId": "d07-news-8",
-          "publishedAt": "2026-12-05T11:30:00+00:00",
-          "publisherGroup": "Tom's Hardware",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "供应链与研发质量共同核对替代器件的软件兼容、可靠性与到货批次。",
-            "anchor": "pretty much out of mobile NAND"
-          }
-        }
-      ],
-      "failedSources": [],
-      "knownGaps": [
-        "内存基板采购协议及移动 NAND 逐料号停供通知未取得。",
-        "三家国内公司及两家官方招聘正文覆盖不足，需继续补查。",
-        "国内公司 1/3",
-        "官方招聘公司 0/2"
-      ],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": true,
-          "bodyCount": 7,
-          "publisherGroups": [
-            "Bambu Lab",
-            "ETNews",
-            "Tom's Hardware",
-            "Tom’s Hardware",
-            "小米"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": false,
-        "companies": [
-          "小米"
-        ],
-        "stages": [
-          "供应链与采购",
-          "经营与组织",
-          "质量与合规"
-        ],
-        "recruitmentCompanies": [],
-        "gaps": [
-          "国内公司 1/3",
-          "官方招聘公司 0/2"
-        ],
-        "usableSources": 10
-      },
-      "successfulScan": true,
-      "completedAt": "2026-12-07T10:42:26.857824+00:00",
-      "reviewedCount": 3,
-      "selectedCount": 3
-    },
     {
       "coverage": "实际审读6篇近72小时新闻正文，跨小米、Bambu Lab、Tom’s Hardware、Android Authority、Chosun Biz、汇顶等发布组；招聘与知识复核尚待完成。",
       "sourceChecks": [
@@ -35996,6 +35949,338 @@
       "completedAt": "2026-12-28T10:45:30.959086+00:00",
       "reviewedCount": 1,
       "selectedCount": 1
+    },
+    {
+      "coverage": "核对存储名单公告、穿戴设备联调与测试分工。",
+      "sourceChecks": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "company": "长鑫存储",
+          "name": "Tom's Hardware",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购",
+            "质量与合规",
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:49.893098+00:00",
+          "note": "已交叉核对美国国防部公告的主体、名单与重新列入条件。",
+          "readId": "rss-4f76f38850470df3",
+          "publishedAt": "2026-12-28T17:15:00+00:00",
+          "publisherGroup": "美国国防部",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "已交叉核对美国国防部公告的主体、名单与重新列入条件。",
+            "anchor": "from a list of Chinese military companies"
+          }
+        },
+        {
+          "url": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+          "name": "美国国防部 2026-26493",
+          "company": "长鑫存储",
+          "stages": [
+            "供应链与采购",
+            "质量与合规"
+          ],
+          "purpose": "practice",
+          "state": "read",
+          "checkedAt": "2026-12-29T00:44:00.205652+00:00",
+          "note": "核对第二页名单、保留条件与文件日期。"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/635.htm",
+          "company": "华为",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规",
+            "研发与系统",
+            "服务与生命周期"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.731292+00:00",
+          "note": "更新说明列出应用、服务与系统的独立前提，可用于跨端验收。",
+          "readId": "rss-1378f8ad48f42d3d",
+          "publishedAt": "2026-12-28T09:55:32+00:00",
+          "publisherGroup": "IT之家",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "更新说明列出应用、服务与系统的独立前提，可用于跨端验收。",
+            "anchor": "华为运动健康应用及运动健康服务均需更新至 17.0.10.300 及以上版本"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/716.htm",
+          "company": "DJI 大疆",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "经营与组织"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.756518+00:00",
+          "note": "报道记录拓竹一方立场，后续程序与责任范围须核对裁判文件。",
+          "readId": "rss-73e2de6488a16120",
+          "publishedAt": "2026-12-28T11:07:56+00:00",
+          "publisherGroup": "界面新闻",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "报道记录拓竹一方立场，后续程序与责任范围须核对裁判文件。",
+            "anchor": "承担其相应的经济负担"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/709.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.713036+00:00",
+          "note": "匿名消息，企业未确认调整范围和考核责任。",
+          "readId": "rss-e469392cfab71bf9",
+          "publishedAt": "2026-12-28T10:31:06+00:00",
+          "publisherGroup": "Business Insider",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "匿名消息，企业未确认调整范围和考核责任。",
+            "anchor": "在模拟真实使用环境的条件下测试芯片"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/549.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.740716+00:00",
+          "note": "预测缺少对应屏幕规格、报价及供应商合同，留待核对。",
+          "readId": "rss-4c7684a649c9ccbb",
+          "publishedAt": "2026-12-28T08:38:34+00:00",
+          "publisherGroup": "韩国显示产业协会",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "预测缺少对应屏幕规格、报价及供应商合同，留待核对。",
+            "anchor": "半导体零部件涨价推高了面板厂自身成本"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/777.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.718897+00:00",
+          "note": "原型进度为媒体报道，仍需量产供货与工艺数据。",
+          "readId": "rss-618838861a2484b8",
+          "publishedAt": "2026-12-28T13:49:33+00:00",
+          "publisherGroup": "韩国经济新闻",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "原型进度为媒体报道，仍需量产供货与工艺数据。",
+            "anchor": "以验证 sHBM 的性能，并计划于明年推出原型产品"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/808.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.725131+00:00",
+          "note": "展会预告未披露正式出货和客户验证情况。",
+          "readId": "rss-b970a30164dbffb4",
+          "publishedAt": "2026-12-28T15:15:48+00:00",
+          "publisherGroup": "LG Innotek",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "展会预告未披露正式出货和客户验证情况。",
+            "anchor": "集中展出约 40 款融合传感、连接、边缘 AI 计算与控制"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/787.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.746004+00:00",
+          "note": "模型评测仍需生产工位的失败恢复与节拍验证。",
+          "readId": "rss-3ba14dc14e4d8ba9",
+          "publishedAt": "2026-12-28T14:47:01+00:00",
+          "publisherGroup": "腾讯混元",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "模型评测仍需生产工位的失败恢复与节拍验证。",
+            "anchor": "探索将通用 AI 智能体从数字世界拓展至物理世界的方法"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/048/599.htm",
+          "company": "影石创新",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "经营与组织"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.735604+00:00",
+          "note": "项目尚待审批，未取得公告原件及后续执行信息。",
+          "readId": "rss-c58c22f349447af6",
+          "publishedAt": "2026-12-28T09:03:11+00:00",
+          "publisherGroup": "影石创新",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "项目尚待审批，未取得公告原件及后续执行信息。",
+            "anchor": "尚需提交股东会审议"
+          }
+        },
+        {
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "company": "科大讯飞",
+          "name": "AI研究院-数学教研员（小初）-合肥",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:36.433180+00:00",
+          "note": "同一岗位ID当前正文与11月12日观察版本存在实质变化，实际修改时间未披露；不能据文字删除推断职责取消、团队合并或扩缩编。标题与正文的学段边界待核，学习机归属、人数、汇报线及成效未知。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "company": "猿辅导（小猿）",
+          "name": "算法实习生-多模态文档理解",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-29T00:42:47.338150+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "company": "作业帮",
+          "name": "题库教研（D111300）",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-29T00:42:47.333869+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "url": "https://smart.zuoyebang.com/about",
+          "company": "作业帮",
+          "name": "zuoyebang-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:43.786650+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "company": "科大讯飞",
+          "name": "iflytek-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:44.247282+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "company": "猿辅导（小猿）",
+          "name": "yuan-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-29T00:42:44.335704+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        }
+      ],
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "knownGaps": [
+        "未核实 DRAM 案新进展及同料号合同报价。",
+        "待查跨端版本组合的测试结果及客户换料签核条件。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "Business Insider",
+            "IT之家",
+            "LG Innotek",
+            "美国国防部",
+            "腾讯混元",
+            "韩国显示产业协会",
+            "韩国经济新闻"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "DJI 大疆",
+          "作业帮",
+          "华为",
+          "影石创新",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 14
+      },
+      "successfulScan": true,
+      "completedAt": "2026-12-29T00:44:00.310258+00:00",
+      "reviewedCount": 2,
+      "selectedCount": 2
     }
   ]
 }

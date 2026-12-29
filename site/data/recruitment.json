@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T10:45:31.079577+00:00",
+  "checkedAt": "2026-12-29T00:44:00.430512+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -1029,7 +1029,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2026-12-28T10:45:31.079577+00:00",
+      "lastSeen": "2026-12-29T00:44:00.430512+00:00",
       "sourceHash": "ed81f1d48e37d30f1db2a5c0768a06a71b9386e3681b584df256906eba8a1de4",
       "change": "持续可见",
       "versions": [
@@ -2850,76 +2850,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "已逐条对照本次查阅的岗位链接，其他职位与编制待核。",
-      "familyChecks": [
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=88077f48-0bb2-4ee9-9030-c28d04ca85ee",
-          "note": "同一岗位的职责正文与上次一致。消费电子失效分析岗位，未限定学习机",
-          "jobIds": [
-            "job-797f93614cde9bde"
-          ]
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=179aac28-bb83-4ed6-938e-25d57a57899b",
-          "note": "同一岗位的职责正文与上次一致。消费者业务渠道，未指明学习机产品线",
-          "jobIds": [
-            "job-c1045357d5154cb3"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-03T01:27:10.113883+00:00"
-    },
-    {
-      "company": "作业帮",
-      "state": "partial",
-      "complete": false,
-      "note": "已复查所列单岗，未获取完整职位目录。",
-      "familyChecks": [
-        {
-          "family": "硬件",
-          "state": "scope_gap",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
-          "note": "官网明确显示该职位已停止招聘，原因与其他职位状态未知。",
-          "jobIds": []
-        },
-        {
-          "family": "渠道",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
-          "note": "图书教辅电商岗位对接采销与供应链，学习机业务归属未披露。",
-          "jobIds": [
-            "job-4612c779c243b94d"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-10T10:39:55.236769+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "已复查所列单岗，未获取完整职位目录。",
-      "familyChecks": [
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=51602eb0-837d-46d5-bda4-81629a65f559",
-          "note": "正文覆盖消费电子供应商开发与样品交付，具体学习机归属及供应商签核权限未披露。",
-          "jobIds": [
-            "job-64eaead4b243a34c"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-10T10:39:55.236769+00:00"
-    },
     {
       "company": "猿辅导（小猿）",
       "state": "partial",
@@ -4751,6 +4681,56 @@
         }
       ],
       "checkedAt": "2026-12-28T10:45:31.079577+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-29T00:44:00.430512+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-29T00:44:00.430512+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2026-12-29T00:44:00.430512+00:00"
     }
   ],
   "insights": [

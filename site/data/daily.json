@@ -1,6 +1,84 @@
 {
   "editions": [
     {
+      "id": "daily-2026-12-29",
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T00:44:00.311473+00:00",
+      "state": "partial",
+      "bootstrap": false,
+      "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+      "itemIds": [
+        "d29-4f76f38850470df3",
+        "d28pm-9a239985e02b49c6",
+        "d29-1378f8ad48f42d3d"
+      ],
+      "developmentKeys": [
+        [
+          "d29-4f76f38850470df3",
+          "d29-4f76f38850470df3"
+        ],
+        [
+          "d28pm-9a239985e02b49c6",
+          "d28pm-9a239985e02b49c6"
+        ],
+        [
+          "d29-1378f8ad48f42d3d",
+          "d29-1378f8ad48f42d3d"
+        ]
+      ],
+      "reviewedCount": 2,
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。"
+      ],
+      "coverage": "核对存储名单公告、穿戴设备联调与测试分工。",
+      "knownGaps": [
+        "未核实 DRAM 案新进展及同料号合同报价。",
+        "待查跨端版本组合的测试结果及客户换料签核条件。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "Business Insider",
+            "IT之家",
+            "LG Innotek",
+            "美国国防部",
+            "腾讯混元",
+            "韩国显示产业协会",
+            "韩国经济新闻"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "DJI 大疆",
+          "作业帮",
+          "华为",
+          "影石创新",
+          "猿辅导（小猿）",
+          "科大讯飞"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 14
+      }
+    },
+    {
       "id": "daily-2026-12-28",
       "date": "2026-12-28",
       "generatedAt": "2026-12-28T00:38:35.372378+00:00",
