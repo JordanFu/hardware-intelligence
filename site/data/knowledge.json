@@ -3,17 +3,127 @@
   "startedAt": "2026-11-06T07:45:08.434151+00:00",
   "nodes": {
     "chain-3": {
-      "attemptedAt": "2026-12-30T01:04:41.215758+00:00",
+      "attemptedAt": "2026-12-30T10:45:31.427426+00:00",
       "status": "partial",
-      "assessment": "集邦分别预测内存和闪存合约价。换料回本应按放行后可切换订单与新旧料同期价差核算。",
+      "assessment": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。",
       "gaps": [
-        "实际合约、失效风险和剩余订单均未披露。"
+        "停产通知与部分制板资料访问受阻，无法完整复核末次订购和产能案例。"
       ],
       "reviewedFields": [
+        "basics",
+        "exercise",
         "flow",
-        "metrics"
+        "pitfall",
+        "team"
       ],
       "evidence": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "title": "澜起两款内存供电芯片量产，采购先核对模组类型",
+          "facts": [
+            {
+              "claim": "据 IT 之家报道，澜起宣布量产两款客户端电源管理芯片。M88P5200 面向 LPDDR5 LPCAMM2，M88P5120 面向 DDR5 的台式机及笔记本内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "正文相关段落"
+            },
+            {
+              "claim": "产品分别适配两类内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "报道第三段"
+            }
+          ],
+          "boundary": "依据媒体转述，未取得厂商规格书或客户验证记录。流程为研究建议，未确认任何学习机已采用。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/652.htm",
+              "publishedAt": "2026-12-30T04:03:24+00:00",
+              "publisherGroup": "澜起科技",
+              "role": "media",
+              "textHash": "335b1b9e30ff786a43c1395eb6961fc55f29475c03d2632244838a9a52d1aea6",
+              "readAt": "2026-12-30T10:42:56.966951+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "unitree-supplier",
+          "title": "宇树供应商入口：登记流程与采购纪律分开看",
+          "facts": [
+            {
+              "claim": "官网列出登记步骤，并要求供应商主动申报关联关系。",
+              "sourceUrl": "https://www.unitree.com/cn/supplier/",
+              "locator": "正文职责 / 采购原则 / 项目说明段落"
+            }
+          ],
+          "boundary": "公开入口与规则，不是内部执行记录；审核标准、通过率、履约与员工后效未知。",
+          "sources": [
+            {
+              "url": "https://www.unitree.com/cn/supplier/",
+              "name": "宇树科技官方",
+              "publishedAt": null,
+              "publisherGroup": "宇树科技官方",
+              "role": "official",
+              "textHash": "4f637f53a915e7b5ae8195d85e32f4800f48c67d909e4ace6530e2ee2bcfa5f3",
+              "readAt": "2026-11-06T05:43:46.717180+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        },
+        {
+          "itemId": "e23-ti",
+          "title": "收到元器件变更通知后，留给采购申请样品的时间有多久？",
+          "facts": [
+            {
+              "claim": "公司把收到通知列为可开始影响分析的节点。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "locator": "TI 变更通知流程 FAQ"
+            },
+            {
+              "claim": "TI 允许在变更通知后六十天内申请样品。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "locator": "样品申请期限 FAQ"
+            },
+            {
+              "claim": "2019 年这份通知规定了 180 天样品评估期，并另外列出首次出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "locator": "通知第1页收样起算说明及第3页日期表"
+            }
+          ],
+          "boundary": "当前 FAQ 给出 60 天申样期。历史 PCN 另有 30 天申样、180 天评估的约定，两者适用时期不同；实际订单以对应通知和合同为依据。客户最终验证与量产批准结果未披露。",
+          "sources": [
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "df8186fd098e8dde09feb1f7ba2150664a9bc3bebc98fc96b048128173a5a2fc",
+              "readAt": "2026-11-23T10:40:28.331909+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "publisherGroup": "德州仪器",
+              "name": "TI 样品申请期限 FAQ",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d92be7bf5bc3020f864ada8f0c366a0ce1e5fa6431819af4fb34132b514bb460",
+              "readAt": "2026-11-23T10:40:27.841861+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "TI 工艺变更通知 PCN 20191104001.1",
+              "publishedAt": "2019-12-05",
+              "role": "official",
+              "textHash": "8fc386359c82cbf54cd122ac65a7e1bd1c145fb7038aa69beb0431c3013b2fb9",
+              "readAt": "2026-11-23T10:44:53.578067+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "d30-1edca570de82282f",
           "title": "内存看涨、闪存看跌，学习机该不该换料？",
@@ -61,14 +171,35 @@
       ],
       "sourceChecks": [
         {
+          "itemId": "d30-605c97c8e93707cb",
+          "url": "https://www.ithome.com/1/049/652.htm",
+          "checkedAt": "2026-12-30T10:42:56.966951+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
+          "itemId": "unitree-supplier",
+          "url": "https://www.unitree.com/cn/supplier/",
+          "checkedAt": "2026-12-30T10:43:25.656976+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
+          "itemId": "e23-ti",
+          "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+          "checkedAt": "2026-12-30T10:43:23.434444+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
           "itemId": "d30-1edca570de82282f",
           "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-          "checkedAt": "2026-12-30T01:02:15.217837+00:00",
+          "checkedAt": "2026-12-30T10:43:23.449768+00:00",
           "state": "body",
-          "note": "集邦分别预测内存和闪存合约价。换料回本应按放行后可切换订单与新旧料同期价差核算。"
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
         }
       ],
-      "reviewedAt": "2026-12-30T01:04:41.215758+00:00",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
       "patch": {
         "basics": "MOQ 是最小订购量；交期包含采购、生产和运输，不能只看供应商承诺。 供应商登记仅是提交资料的入口，不能自动等同于资格审核通过或获得采购订单。 Oracle 26C 计划模块中，净需求 100 件且最小订购量设为 150 件，会产生 150 件的建议单；建议量与实际签约量要用单据另行核对。",
         "exercise": "选一颗关键器件，写出交期风险、替代验证要求和缺料升级路径。 再区分供应商资料登记、资格核验、质量验收和订单获取；无公开依据的门槛标为待核验。 预算评审时将 DRAM 和 NAND 拆成两行，各自列出应用、料号、报价有效期与交货批次。把机构预测写入情景假设，收到供应商报价后再调整成本表。 当现货库存转瞬即逝时，把获得报价、资金可用、供应商确认数量、已锁定交期与最终收货分别记录。缺少确认的数量先保留为采购机会。",
@@ -232,57 +363,108 @@
             "d30-1edca570de82282f"
           ],
           "updatedAt": "2026-12-30T01:04:41.215758+00:00"
+        },
+        {
+          "id": "memory-module-pmic-scope",
+          "title": "模组里的芯片降价，整机采购能直接换吗？",
+          "learning": "澜起此次披露的两款电源管理芯片面向不同客户端内存模组。采购若买的是成品模组，内部芯片报价不能直接替代模组报价。",
+          "application": "学习机项目先查原理图和采购清单。板载方案若不使用对应模组，结束本项评估。使用模组的项目由采购索取实际装配版本，工程核对电源时序、告警与验证记录，计划按获准批次排交货，再核算价差。",
+          "boundary": "据 12 月 30 日媒体转述。分工为评审建议，量产宣布不能证明整机兼容或采购成本下降。",
+          "itemIds": [
+            "d30-605c97c8e93707cb"
+          ],
+          "updatedAt": "2026-12-30T10:45:31.427426+00:00"
         }
       ],
-      "updatedAt": "2026-12-30T01:04:41.215758+00:00"
+      "updatedAt": "2026-12-30T10:45:31.427426+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2026-12-30T01:04:41.215758+00:00",
+      "attemptedAt": "2026-12-30T10:45:31.427426+00:00",
       "status": "partial",
-      "assessment": "华为笔记同步失败时，客服先核对云空间及笔记版本、前台联网状态、同帐号和同步开关，再交工程复现。",
+      "assessment": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。",
       "gaps": [
-        "未验证各系统版本的恢复成功率。"
+        "部分维修统计和召回文件未能解析，尚未核清各地区统计口径。"
       ],
       "reviewedFields": [
+        "exercise",
         "flow",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "d03-sync",
-          "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+          "itemId": "d02-terms",
+          "title": "学生平板要寄修，谁负责备份作业和笔记？",
           "facts": [
             {
-              "claim": "支持文档提供了单份笔记同步异常时的上传端操作。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-              "locator": "第七节·部分华为笔记无法同步"
+              "claim": "协议写明用户与寄修中心在备份环节的职责范围。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+              "locator": "寄修协议·检测和维修条款"
             },
             {
-              "claim": "华为说明同一账号开启笔记同步的设备会同步删除数据。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
-              "locator": "华为云空间·HarmonyOS 5.0及以上"
+              "claim": "平板指引要求可开机时提前备份。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
+              "locator": "设备维修前的准备工作"
             }
           ],
-          "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "boundary": "适用于华为协议列明的寄修服务。打开学习笔记是研究提出的验收方法，实际恢复率及第三方应用可恢复范围尚待实测。",
           "sources": [
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
               "publisherGroup": "华为",
               "name": "华为",
-              "publishedAt": null,
+              "publishedAt": "2026-11-19",
               "role": "official",
-              "textHash": "43846c6a25114d0d92e2dc21f2d48edec0b8a67d279f586041e538502a78ddff",
-              "readAt": "2026-12-03T01:21:56.582360+00:00",
+              "textHash": "4ec77ce25b139aed84c240425e9ac24b44a4b827883454b47a986b5b5d13fe03",
+              "readAt": "2026-12-02T10:40:04.227612+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
               "publisherGroup": "华为",
               "name": "华为",
               "publishedAt": null,
               "role": "official",
-              "textHash": "939d62b6fc913e250949b78e0d6c6a6ad67ccbae572c19089ca298b71c0c6336",
-              "readAt": "2026-12-03T01:21:56.599797+00:00",
+              "textHash": "c5956e9c32a4eab0cb4e76c93bd03fe4ca874a92cec5ba0db6042bb79d809dee",
+              "readAt": "2026-12-02T10:40:05.220195+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m24-boox",
+          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
+          "facts": [
+            {
+              "claim": "官方指南说明多账号设备的笔记可见范围。",
+              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
+              "locator": "Note Syncing · Account and Server"
+            },
+            {
+              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
+              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
+              "locator": "Account, Server, and Directory"
+            }
+          ],
+          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
+          "sources": [
+            {
+              "url": "https://help.boox.com/653d4/f3f2e/affe8",
+              "publisherGroup": "文石官方帮助",
+              "name": "文石官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
+              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://help.boox.com/fa5fa/f733d/56960",
+              "publisherGroup": "文石官方帮助",
+              "name": "Reading Data Syncing and Backup",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
+              "readAt": "2026-11-24T00:44:56.959741+00:00",
               "coverage": "body"
             }
           ]
@@ -290,14 +472,21 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "d03-sync",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-          "checkedAt": "2026-12-30T01:03:09.584852+00:00",
+          "itemId": "d02-terms",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+          "checkedAt": "2026-12-30T10:43:24.381875+00:00",
           "state": "body",
-          "note": "华为笔记同步失败时，客服先核对云空间及笔记版本、前台联网状态、同帐号和同步开关，再交工程复现。"
+          "note": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。"
+        },
+        {
+          "itemId": "m24-boox",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "checkedAt": "2026-12-30T10:43:25.858500+00:00",
+          "state": "body",
+          "note": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。"
         }
       ],
-      "reviewedAt": "2026-12-30T01:04:41.215758+00:00",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。 选一份模拟笔记，写入可区分版本的末页标记，核对两端账号、同步开关、云空间容量，再在另一台设备打开这份笔记记录可见版本。保留原始笔记。",
@@ -1108,17 +1297,71 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "track-2": {
-      "attemptedAt": "2026-12-30T01:04:41.215758+00:00",
+      "attemptedAt": "2026-12-30T10:45:31.427426+00:00",
       "status": "partial",
-      "assessment": "Home Assistant 对新增集成采用 Marketplace 和官方遴选路径，原有 Core 集成仍能提交修复。接入前需明确后续维护渠道。",
+      "assessment": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。",
       "gaps": [
-        "不能由平台准入规则推出各品牌的修复周期。"
+        "DOOR 原文访问受阻，撤权同步路径待复核。"
       ],
       "reviewedFields": [
+        "chain",
         "constraint",
         "team"
       ],
       "evidence": [
+        {
+          "itemId": "aqara-m200-local-boundary",
+          "title": "Aqara M200：本地自动化与云端通知要分别核验",
+          "facts": [
+            {
+              "claim": "部分自动化如云推送仍依赖云连接。",
+              "sourceUrl": "https://www.aqara.com/en/product/hub-m200/",
+              "locator": "Simple Yet Powerful Automations脚注"
+            },
+            {
+              "claim": "空调模式桥接仅限一台红外空调。",
+              "sourceUrl": "https://www.aqara.com/en/product/hub-m200/",
+              "locator": "Universal IR Remote Control脚注"
+            }
+          ],
+          "boundary": "无明确发布日期的具体型号说明；未实测断网、通知和第三方设备兼容性。不推广为所有网关能力或可靠性结论。",
+          "sources": [
+            {
+              "url": "https://www.aqara.com/en/product/hub-m200/",
+              "name": "Aqara 绿米官方资料",
+              "publishedAt": null,
+              "publisherGroup": "Aqara 绿米",
+              "role": "official",
+              "textHash": "5eabaf79616b1698b683e17bd9f96736d9f2b86acfb253027da119b07644bad2",
+              "readAt": "2026-11-16T00:42:34.122918+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e25-nest",
+          "title": "智能门锁离线，平时能用的限时授权还能兑现吗？",
+          "facts": [
+            {
+              "claim": "该机型对限时授权用户给出单独的离线限制。",
+              "sourceUrl": "https://support.google.com/googlehome/answer/9233966?hl=en",
+              "locator": "Offline 使用说明 Important 段"
+            }
+          ],
+          "boundary": "限于对应机型及该帮助页描述的离线状态。其他产品的离线授权行为需要各自的说明或实测。",
+          "sources": [
+            {
+              "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
+              "publisherGroup": "Google Nest 帮助",
+              "name": "Google Nest 帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "9a3dfb63d3ec9fa92e6eb72e59cf0fa28338a82be0006407a076effaa017bf18",
+              "readAt": "2026-11-25T10:43:01.191512+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
         {
           "itemId": "d03-ha",
           "title": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
@@ -1146,14 +1389,28 @@
       ],
       "sourceChecks": [
         {
+          "itemId": "aqara-m200-local-boundary",
+          "url": "https://www.aqara.com/en/product/hub-m200/",
+          "checkedAt": "2026-12-30T10:43:23.078797+00:00",
+          "state": "body",
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
+        },
+        {
+          "itemId": "e25-nest",
+          "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
+          "checkedAt": "2026-12-30T10:43:24.135965+00:00",
+          "state": "body",
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
+        },
+        {
           "itemId": "d03-ha",
           "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
-          "checkedAt": "2026-12-30T01:03:18.097958+00:00",
+          "checkedAt": "2026-12-30T10:43:24.027284+00:00",
           "state": "body",
-          "note": "Home Assistant 对新增集成采用 Marketplace 和官方遴选路径，原有 Core 集成仍能提交修复。接入前需明确后续维护渠道。"
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
         }
       ],
-      "reviewedAt": "2026-12-30T01:04:41.215758+00:00",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
       "patch": {
         "constraint": "兼容性、配网成本、稳定性与家庭成员协同。离线范围须按触发、动作和反馈分别核对：Aqara M200说明部分自动化本地执行，但云推送仍需要云连接；不能据“本地自动化”承诺全部提醒和远程控制可用。 适配平台和中枢是前置条件。丢失标签超出近距离链路时，三星的远距离发现依赖附近参与离线查找的设备，历史记录的时间不等于当前位置。 测试智能门锁的离线体验时，将常规授权、限时授权和远程通知分别列项。按对应型号记录离线时仍可执行的操作、失败提示与恢复条件。 回收访客权限时也要区分应用受理与门锁同步。按邀请人、目标设备和连接方式留存回执；DOOR 对未联网设备给出的近端同步要求仅适用于其产品。",
         "team": "嵌入式、连接协议、云平台、客户端、认证与售后 售后交给协议、固件或平台团队的信息应包含型号/版本、连接路径、受影响范围和复现步骤；诊断日志按支持范围自愿启用，并保留本地保存选择。 产品、客户端与售后可用临时照护者借用一台设备的情境，逐项核对邀约界面、可操作的设备、可执行的动作及回收权限的角色。 在 Home Assistant 新集成的市场发布路径上，适配作者安排版本与修复，核心团队选择邀请进入 Core 的项目。检验首次发现设备和升级已有设备两条流程。",
@@ -4951,6 +5208,22 @@
           "hash": "0eaaf76f6733d4916c7c28dca205a8753ba80bf2f49b41f1b47220e823288c22",
           "decision": "integrated",
           "reason": "增加原料同步重报价和放行日后可切换数量两项约束。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2026-12-30T10:45:31.427426+00:00",
+      "reviewedNodes": [
+        "chain-3",
+        "track-2",
+        "chain-7"
+      ],
+      "decisions": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "hash": "d5ac517a3324910c6b03a8acac6a4f6630c198afbc7b72567dd9f23dd01a08b6",
+          "decision": "integrated",
+          "reason": "补充换料核算前的第一步，确认采购层级与实际装配版本。"
         }
       ]
     }
@@ -31119,6 +31392,451 @@
           "checkedAt": "2026-12-30T01:02:15.217837+00:00",
           "state": "body",
           "note": "集邦分别预测内存和闪存合约价。换料回本应按放行后可切换订单与新旧料同期价差核算。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-3",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
+      "status": "partial",
+      "assessment": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。",
+      "gaps": [
+        "停产通知与部分制板资料访问受阻，无法完整复核末次订购和产能案例。"
+      ],
+      "reviewedFields": [
+        "basics",
+        "exercise",
+        "flow",
+        "pitfall",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "memory-module-pmic-scope",
+            "title": "模组里的芯片降价，整机采购能直接换吗？",
+            "learning": "澜起此次披露的两款电源管理芯片面向不同客户端内存模组。采购若买的是成品模组，内部芯片报价不能直接替代模组报价。",
+            "application": "学习机项目先查原理图和采购清单。板载方案若不使用对应模组，结束本项评估。使用模组的项目由采购索取实际装配版本，工程核对电源时序、告警与验证记录，计划按获准批次排交货，再核算价差。",
+            "boundary": "据 12 月 30 日媒体转述。分工为评审建议，量产宣布不能证明整机兼容或采购成本下降。",
+            "itemIds": [
+              "d30-605c97c8e93707cb"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "title": "澜起两款内存供电芯片量产，采购先核对模组类型",
+          "facts": [
+            {
+              "claim": "据 IT 之家报道，澜起宣布量产两款客户端电源管理芯片。M88P5200 面向 LPDDR5 LPCAMM2，M88P5120 面向 DDR5 的台式机及笔记本内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "正文相关段落"
+            },
+            {
+              "claim": "产品分别适配两类内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "报道第三段"
+            }
+          ],
+          "boundary": "依据媒体转述，未取得厂商规格书或客户验证记录。流程为研究建议，未确认任何学习机已采用。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/652.htm",
+              "publishedAt": "2026-12-30T04:03:24+00:00",
+              "publisherGroup": "澜起科技",
+              "role": "media",
+              "textHash": "335b1b9e30ff786a43c1395eb6961fc55f29475c03d2632244838a9a52d1aea6",
+              "readAt": "2026-12-30T10:42:56.966951+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "unitree-supplier",
+          "title": "宇树供应商入口：登记流程与采购纪律分开看",
+          "facts": [
+            {
+              "claim": "官网列出登记步骤，并要求供应商主动申报关联关系。",
+              "sourceUrl": "https://www.unitree.com/cn/supplier/",
+              "locator": "正文职责 / 采购原则 / 项目说明段落"
+            }
+          ],
+          "boundary": "公开入口与规则，不是内部执行记录；审核标准、通过率、履约与员工后效未知。",
+          "sources": [
+            {
+              "url": "https://www.unitree.com/cn/supplier/",
+              "name": "宇树科技官方",
+              "publishedAt": null,
+              "publisherGroup": "宇树科技官方",
+              "role": "official",
+              "textHash": "4f637f53a915e7b5ae8195d85e32f4800f48c67d909e4ace6530e2ee2bcfa5f3",
+              "readAt": "2026-11-06T05:43:46.717180+00:00",
+              "coverage": "excerpt"
+            }
+          ]
+        },
+        {
+          "itemId": "e23-ti",
+          "title": "收到元器件变更通知后，留给采购申请样品的时间有多久？",
+          "facts": [
+            {
+              "claim": "公司把收到通知列为可开始影响分析的节点。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "locator": "TI 变更通知流程 FAQ"
+            },
+            {
+              "claim": "TI 允许在变更通知后六十天内申请样品。",
+              "sourceUrl": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "locator": "样品申请期限 FAQ"
+            },
+            {
+              "claim": "2019 年这份通知规定了 180 天样品评估期，并另外列出首次出货日期。",
+              "sourceUrl": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "locator": "通知第1页收样起算说明及第3页日期表"
+            }
+          ],
+          "boundary": "当前 FAQ 给出 60 天申样期。历史 PCN 另有 30 天申样、180 天评估的约定，两者适用时期不同；实际订单以对应通知和合同为依据。客户最终验证与量产批准结果未披露。",
+          "sources": [
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+              "publisherGroup": "德州仪器",
+              "name": "德州仪器",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "df8186fd098e8dde09feb1f7ba2150664a9bc3bebc98fc96b048128173a5a2fc",
+              "readAt": "2026-11-23T10:40:28.331909+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/request-deadline",
+              "publisherGroup": "德州仪器",
+              "name": "TI 样品申请期限 FAQ",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "d92be7bf5bc3020f864ada8f0c366a0ce1e5fa6431819af4fb34132b514bb460",
+              "readAt": "2026-11-23T10:40:27.841861+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/PCN20191104001.pdf",
+              "publisherGroup": "德州仪器",
+              "name": "TI 工艺变更通知 PCN 20191104001.1",
+              "publishedAt": "2019-12-05",
+              "role": "official",
+              "textHash": "8fc386359c82cbf54cd122ac65a7e1bd1c145fb7038aa69beb0431c3013b2fb9",
+              "readAt": "2026-11-23T10:44:53.578067+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "d30-1edca570de82282f",
+          "title": "内存看涨、闪存看跌，学习机该不该换料？",
+          "facts": [
+            {
+              "claim": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "行业预测首段"
+            },
+            {
+              "claim": "手机内存合约价格仍可能上涨。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "移动内存"
+            },
+            {
+              "claim": "嵌入式闪存合约价格预计环比转跌。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "嵌入式闪存段落"
+            }
+          ],
+          "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
+          "sources": [
+            {
+              "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "name": "TrendForce 原始预测",
+              "role": "official",
+              "publisherGroup": "TrendForce",
+              "publishedAt": "2026-12-29",
+              "textHash": "6fb69a82822a796636225d908102237477f5628b449a759f5a9a449f2c94f3ed",
+              "readAt": "2026-12-30T01:02:15.217837+00:00",
+              "coverage": "body"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/104.htm",
+              "publishedAt": "2026-12-29T07:04:09+00:00",
+              "publisherGroup": "TrendForce",
+              "role": "media",
+              "textHash": "2f568c7dc7035f6b56aae4d762f4ba1d2ebe8b047b34966489ce91447bb03c03",
+              "readAt": "2026-12-30T01:01:50.573732+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "url": "https://www.ithome.com/1/049/652.htm",
+          "checkedAt": "2026-12-30T10:42:56.966951+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
+          "itemId": "unitree-supplier",
+          "url": "https://www.unitree.com/cn/supplier/",
+          "checkedAt": "2026-12-30T10:43:25.656976+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
+          "itemId": "e23-ti",
+          "url": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification",
+          "checkedAt": "2026-12-30T10:43:23.434444+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        },
+        {
+          "itemId": "d30-1edca570de82282f",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "checkedAt": "2026-12-30T10:43:23.449768+00:00",
+          "state": "body",
+          "note": "宇树登记流程止于完成登记。TI 将影响形式、适配、功能或质量可靠性的重大变更列入通知范围。采购按供货层级向实际供方追溯版本，再用同规格报价评估替代。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-2",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
+      "status": "partial",
+      "assessment": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。",
+      "gaps": [
+        "DOOR 原文访问受阻，撤权同步路径待复核。"
+      ],
+      "reviewedFields": [
+        "chain",
+        "constraint",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "aqara-m200-local-boundary",
+          "title": "Aqara M200：本地自动化与云端通知要分别核验",
+          "facts": [
+            {
+              "claim": "部分自动化如云推送仍依赖云连接。",
+              "sourceUrl": "https://www.aqara.com/en/product/hub-m200/",
+              "locator": "Simple Yet Powerful Automations脚注"
+            },
+            {
+              "claim": "空调模式桥接仅限一台红外空调。",
+              "sourceUrl": "https://www.aqara.com/en/product/hub-m200/",
+              "locator": "Universal IR Remote Control脚注"
+            }
+          ],
+          "boundary": "无明确发布日期的具体型号说明；未实测断网、通知和第三方设备兼容性。不推广为所有网关能力或可靠性结论。",
+          "sources": [
+            {
+              "url": "https://www.aqara.com/en/product/hub-m200/",
+              "name": "Aqara 绿米官方资料",
+              "publishedAt": null,
+              "publisherGroup": "Aqara 绿米",
+              "role": "official",
+              "textHash": "5eabaf79616b1698b683e17bd9f96736d9f2b86acfb253027da119b07644bad2",
+              "readAt": "2026-11-16T00:42:34.122918+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "e25-nest",
+          "title": "智能门锁离线，平时能用的限时授权还能兑现吗？",
+          "facts": [
+            {
+              "claim": "该机型对限时授权用户给出单独的离线限制。",
+              "sourceUrl": "https://support.google.com/googlehome/answer/9233966?hl=en",
+              "locator": "Offline 使用说明 Important 段"
+            }
+          ],
+          "boundary": "限于对应机型及该帮助页描述的离线状态。其他产品的离线授权行为需要各自的说明或实测。",
+          "sources": [
+            {
+              "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
+              "publisherGroup": "Google Nest 帮助",
+              "name": "Google Nest 帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "9a3dfb63d3ec9fa92e6eb72e59cf0fa28338a82be0006407a076effaa017bf18",
+              "readAt": "2026-11-25T10:43:01.191512+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "d03-ha",
+          "title": "智能家居适配交给谁维护？Home Assistant 调整新集成的发布路径",
+          "facts": [
+            {
+              "claim": "项目维护方说明新集成进入核心由团队主动选择。",
+              "sourceUrl": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "locator": "贡献者博客·公告开头及 Discovery 段"
+            }
+          ],
+          "boundary": "规则涉及 Home Assistant 新集成。实际审核耗时变化、设备发现成功率及具体厂商的支持投入尚未披露。",
+          "sources": [
+            {
+              "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "publisherGroup": "Home Assistant",
+              "name": "Home Assistant",
+              "publishedAt": "2026-12-01",
+              "role": "official",
+              "textHash": "16e6719a0449696268eb6585b19f8547097b057bd4c1ce37cc4823bb3b6a9a5e",
+              "readAt": "2026-12-03T01:23:42.103043+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "aqara-m200-local-boundary",
+          "url": "https://www.aqara.com/en/product/hub-m200/",
+          "checkedAt": "2026-12-30T10:43:23.078797+00:00",
+          "state": "body",
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
+        },
+        {
+          "itemId": "e25-nest",
+          "url": "https://support.google.com/googlehome/answer/9233966?hl=en",
+          "checkedAt": "2026-12-30T10:43:24.135965+00:00",
+          "state": "body",
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
+        },
+        {
+          "itemId": "d03-ha",
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "checkedAt": "2026-12-30T10:43:24.027284+00:00",
+          "state": "body",
+          "note": "Aqara M200 的云推送依赖云连接，Nest × Yale 通过 Nest Connect 联网。设备本地动作、网关连接和云端通知应分别测试。Home Assistant 对新增集成调整入口，原有集成的维护规则另看。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2026-12-30T10:45:31.427426+00:00",
+      "status": "partial",
+      "assessment": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。",
+      "gaps": [
+        "部分维修统计和召回文件未能解析，尚未核清各地区统计口径。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d02-terms",
+          "title": "学生平板要寄修，谁负责备份作业和笔记？",
+          "facts": [
+            {
+              "claim": "协议写明用户与寄修中心在备份环节的职责范围。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+              "locator": "寄修协议·检测和维修条款"
+            },
+            {
+              "claim": "平板指引要求可开机时提前备份。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
+              "locator": "设备维修前的准备工作"
+            }
+          ],
+          "boundary": "适用于华为协议列明的寄修服务。打开学习笔记是研究提出的验收方法，实际恢复率及第三方应用可恢复范围尚待实测。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": "2026-11-19",
+              "role": "official",
+              "textHash": "4ec77ce25b139aed84c240425e9ac24b44a4b827883454b47a986b5b5d13fe03",
+              "readAt": "2026-12-02T10:40:04.227612+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
+              "publisherGroup": "华为",
+              "name": "华为",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "c5956e9c32a4eab0cb4e76c93bd03fe4ca874a92cec5ba0db6042bb79d809dee",
+              "readAt": "2026-12-02T10:40:05.220195+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "m24-boox",
+          "title": "换阅读器后找不到手写笔记，先核账号、服务器还是文件？",
+          "facts": [
+            {
+              "claim": "官方指南说明多账号设备的笔记可见范围。",
+              "sourceUrl": "https://help.boox.com/653d4/f3f2e/affe8",
+              "locator": "Note Syncing · Account and Server"
+            },
+            {
+              "claim": "NeoReader 阅读数据同步还要核对对应文件所在目录。",
+              "sourceUrl": "https://help.boox.com/fa5fa/f733d/56960",
+              "locator": "Account, Server, and Directory"
+            }
+          ],
+          "boundary": "仅适用于提供手写笔记功能的相应机型；没有观察到具体用户的数据是否丢失或实际恢复成功率。",
+          "sources": [
+            {
+              "url": "https://help.boox.com/653d4/f3f2e/affe8",
+              "publisherGroup": "文石官方帮助",
+              "name": "文石官方帮助",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "ea4fbbd28b6b9482d086854e1c5276bf957d548d19f2870a6344be931717faaa",
+              "readAt": "2026-11-24T00:43:09.063879+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://help.boox.com/fa5fa/f733d/56960",
+              "publisherGroup": "文石官方帮助",
+              "name": "Reading Data Syncing and Backup",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "7075a1d6f013834d7434ce53762aae1cb8a4081a4e92e59990d1820d7d65e31a",
+              "readAt": "2026-11-24T00:44:56.959741+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d02-terms",
+          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
+          "checkedAt": "2026-12-30T10:43:24.381875+00:00",
+          "state": "body",
+          "note": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。"
+        },
+        {
+          "itemId": "m24-boox",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "checkedAt": "2026-12-30T10:43:25.858500+00:00",
+          "state": "body",
+          "note": "华为寄修协议提示用户提前备份，授权中心无权代为备份。文石笔记跨设备同步需同账号、同服务器。两种产品分开核对，不能把登录成功当成资料恢复。"
         }
       ]
     }

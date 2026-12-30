@@ -3,12 +3,13 @@
     {
       "id": "daily-2026-12-30",
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T01:04:23.138016+00:00",
+      "generatedAt": "2026-12-30T10:44:57.624054+00:00",
       "state": "partial",
       "bootstrap": false,
       "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
       "itemIds": [
         "d30-1edca570de82282f",
+        "d30-605c97c8e93707cb",
         "d30-713da4f507d6cd1c"
       ],
       "developmentKeys": [
@@ -17,59 +18,147 @@
           "d30-1edca570de82282f"
         ],
         [
+          "d30-605c97c8e93707cb",
+          "d30-605c97c8e93707cb"
+        ],
+        [
           "d30-713da4f507d6cd1c",
           "d30-713da4f507d6cd1c"
         ]
       ],
-      "reviewedCount": 2,
+      "reviewedCount": 1,
       "failedSources": [
         "浏览器未能复核既有岗位职责锚点。",
-        "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        "官方岗位详情加载超时，未取得当前职责与业务范围。",
+        "招聘页未取得岗位正文。",
+        "公开裁定镜像访问受阻，未核实新进展。",
+        "企业入口重定向未取得公告原文。"
       ],
-      "coverage": "核对存储合约价格分化、显示芯片产能和产线复工。",
+      "coverage": "补读内存模组配套芯片和后道测试设备，复核科沃斯产品线管理与科大讯飞教研岗位。",
       "knownGaps": [
-        "未核实 DRAM 案新进展及同料号合同报价。",
-        "未取得作业帮和小猿岗位正文、换料验证工时和放行后的可切换订单。",
-        "官方招聘公司 1/2"
+        "作业帮和小猿岗位正文未加载，学习硬件专项招聘仅核到科大讯飞。",
+        "未取得澜起客户验证数据、同规格报价和 DRAM 诉讼新裁定。"
       ],
       "coverageCheck": {
         "newsResearch": {
           "passed": true,
-          "bodyCount": 9,
+          "bodyCount": 12,
           "publisherGroups": [
+            "TechCrunch",
+            "The Elec",
             "TrendForce",
             "东京大学",
             "乐享科技",
             "京东",
             "惠科",
             "江西区政府",
+            "澜起科技",
             "界面新闻",
             "韩联社"
           ],
           "requiredBodies": 6,
           "requiredPublisherGroups": 3
         },
-        "passed": false,
+        "passed": true,
         "companies": [
           "作业帮",
+          "猿辅导（小猿）",
           "科大讯飞",
+          "科沃斯",
           "追觅"
         ],
         "stages": [
           "供应链与采购",
           "制造与交付",
+          "渠道与销售",
           "经营与组织",
           "质量与合规",
           "需求与规划"
         ],
         "recruitmentCompanies": [
-          "科大讯飞"
+          "科大讯飞",
+          "科沃斯"
         ],
-        "gaps": [
-          "官方招聘公司 1/2"
-        ],
-        "usableSources": 13
-      }
+        "gaps": [],
+        "usableSources": 17
+      },
+      "revisions": [
+        {
+          "reason": "补入晨间截稿后公布的澜起客户端内存供电芯片量产信息，并补齐科沃斯产品线岗位复核。",
+          "replacedAt": "2026-12-30T10:44:57.624054+00:00",
+          "edition": {
+            "id": "daily-2026-12-30",
+            "date": "2026-12-30",
+            "generatedAt": "2026-12-30T01:04:23.138016+00:00",
+            "state": "partial",
+            "bootstrap": false,
+            "windowNote": "优先最近 72 小时的新事件；按北京时间出刊。7 期内同一进展不重复。",
+            "itemIds": [
+              "d30-1edca570de82282f",
+              "d30-713da4f507d6cd1c"
+            ],
+            "developmentKeys": [
+              [
+                "d30-1edca570de82282f",
+                "d30-1edca570de82282f"
+              ],
+              [
+                "d30-713da4f507d6cd1c",
+                "d30-713da4f507d6cd1c"
+              ]
+            ],
+            "reviewedCount": 2,
+            "failedSources": [
+              "浏览器未能复核既有岗位职责锚点。",
+              "官方岗位详情加载超时，未取得当前职责与业务范围。"
+            ],
+            "coverage": "核对存储合约价格分化、显示芯片产能和产线复工。",
+            "knownGaps": [
+              "未核实 DRAM 案新进展及同料号合同报价。",
+              "未取得作业帮和小猿岗位正文、换料验证工时和放行后的可切换订单。",
+              "官方招聘公司 1/2"
+            ],
+            "coverageCheck": {
+              "newsResearch": {
+                "passed": true,
+                "bodyCount": 9,
+                "publisherGroups": [
+                  "TrendForce",
+                  "东京大学",
+                  "乐享科技",
+                  "京东",
+                  "惠科",
+                  "江西区政府",
+                  "界面新闻",
+                  "韩联社"
+                ],
+                "requiredBodies": 6,
+                "requiredPublisherGroups": 3
+              },
+              "passed": false,
+              "companies": [
+                "作业帮",
+                "科大讯飞",
+                "追觅"
+              ],
+              "stages": [
+                "供应链与采购",
+                "制造与交付",
+                "经营与组织",
+                "质量与合规",
+                "需求与规划"
+              ],
+              "recruitmentCompanies": [
+                "科大讯飞"
+              ],
+              "gaps": [
+                "官方招聘公司 1/2"
+              ],
+              "usableSources": 13
+            }
+          }
+        }
+      ]
     },
     {
       "id": "daily-2026-12-29",
