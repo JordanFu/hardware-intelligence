@@ -1,8 +1,202 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2026-12-29T10:38:26.115580+00:00",
+  "lastCompletedAt": "2026-12-30T01:04:23.136813+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "d30-713da4f507d6cd1c",
+      "eventId": "d30-713da4f507d6cd1c",
+      "developmentId": "d30-713da4f507d6cd1c",
+      "titleZh": "惠科南充 M-LED 一期点亮，离稳定供货还有多远？",
+      "originalTitle": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元",
+      "brief": {
+        "lead": "据 IT 之家转述惠科公告，南充一期点亮，规划建设 4 英寸全色系 M-LED 芯片线，设计月产能 15 万片。",
+        "points": [
+          "项目覆盖外延生长、芯片制造与封装。",
+          "采购评估背光模组时，还需核对分档良率、客户送样与可分配批次。"
+        ]
+      },
+      "stages": [
+        "制造与交付",
+        "供应链与采购"
+      ],
+      "domestic": true,
+      "companies": [
+        "惠科"
+      ],
+      "publishedAt": "2026-12-29T08:57:08+00:00",
+      "kind": "新闻",
+      "category": "端侧 AI 与芯片",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "确认一期点亮和规划规模，可作为背光器件送样跟踪起点。"
+        }
+      },
+      "boundary": "设计能力不代表当月产出，未见客户验收数据。",
+      "meaning": "将点亮记作工程节点，暂不计入可承诺交期。",
+      "question": "哪些背光模组已完成批次验证？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "facts": [
+        {
+          "claim": "据 IT 之家转述惠科公告，南充一期点亮，规划建设 4 英寸全色系 M-LED 芯片线，设计月产能 15 万片。",
+          "sourceUrl": "https://www.ithome.com/1/049/230.htm",
+          "locator": "正文相关段落"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/230.htm",
+          "publishedAt": "2026-12-29T08:57:08+00:00",
+          "publisherGroup": "惠科",
+          "role": "media",
+          "textHash": "f3a325d3a4604b088ec651b14d584616f8a74ee94d5f962847fe87e73b6089a7",
+          "readAt": "2026-12-30T01:01:50.563859+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-30T01:04:23.123357+00:00",
+      "sourceDate": "2026-12-29T08:57:08+00:00",
+      "date": "2026-12-29T08:57:08+00:00",
+      "title": "惠科南充 M-LED 一期点亮，离稳定供货还有多远？",
+      "summary": "据 IT 之家转述惠科公告，南充一期点亮，规划建设 4 英寸全色系 M-LED 芯片线，设计月产能 15 万片。"
+    },
+    {
+      "id": "d30-1edca570de82282f",
+      "eventId": "d30-1edca570de82282f",
+      "developmentId": "d30-1edca570de82282f",
+      "titleZh": "内存看涨、闪存看跌，学习机该不该换料？",
+      "originalTitle": "集邦咨询：预估明年 Q1 DRAM 合约价涨势放缓，NAND Flash 转跌",
+      "brief": {
+        "lead": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%。手机 LPDDR4X、LPDDR5X 仍看涨，eMMC 与 UFS 则可能转跌。",
+        "points": [
+          "长期合约限制部分涨幅。手机厂商消化库存，采购量收缩也可能伴随内存涨价。",
+          "学习机换料推演：采购先让原供应商按相同交期重报，再与替代料比较。研发和质量给出验证成本与最早放行日，计划只统计放行后还没锁单的数量。",
+          "假设原料同步降价后替代料每台仍省 2 元，验证费 6 万元，需 3 万台才回本。若只剩 2 万台可切换，节约额还差 2 万元，先续用原料。"
+        ]
+      },
+      "stages": [
+        "供应链与采购",
+        "质量与合规"
+      ],
+      "domestic": false,
+      "companies": [
+        "TrendForce"
+      ],
+      "publishedAt": "2026-12-29T07:04:09+00:00",
+      "kind": "新闻",
+      "category": "端侧 AI 与芯片",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "对照集邦英文原文确认比较期为环比，存储两类物料方向不同。"
+        }
+      },
+      "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
+      "meaning": "先扣除同规格原料也能享受的降价，再判断换料是否值得。",
+      "question": "验证放行后能切换的订单量够覆盖验证成本吗？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "impactLevel": "industry-wide",
+      "impactReason": "手机、平板等采购共用存储器件。两类合约价格分化会改变整机成本，改用替代料还需验证，可能错过交付窗口。",
+      "organization": [
+        {
+          "title": "换料收益由谁核算？",
+          "kind": "研究问题",
+          "observation": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%。手机 LPDDR4X、LPDDR5X 仍看涨，eMMC 与 UFS 则可能转跌。",
+          "implication": "学习机换料推演：采购先让原供应商按相同交期重报，再与替代料比较。研发和质量给出验证成本与最早放行日，计划只统计放行后还没锁单的数量。",
+          "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
+          "factIndexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "practices": [
+        {
+          "title": "把降价收益和换料收益分开",
+          "method": "学习机换料推演：采购先让原供应商按相同交期重报，再与替代料比较。研发和质量给出验证成本与最早放行日，计划只统计放行后还没锁单的数量。",
+          "conditions": "同规格可替代且验证有固定开支时。",
+          "outcome": "情景计算可确定回本数量，未取得真实报价及可靠性数据。",
+          "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
+          "nextCheck": "验证放行后能切换的订单量够覆盖验证成本吗？",
+          "stages": [
+            "供应链与采购"
+          ],
+          "factIndexes": [
+            0,
+            1,
+            2
+          ],
+          "evidenceLevel": "实践线索"
+        }
+      ],
+      "facts": [
+        {
+          "claim": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%",
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "locator": "行业预测首段"
+        },
+        {
+          "claim": "手机内存合约价格仍可能上涨。",
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "locator": "移动内存"
+        },
+        {
+          "claim": "嵌入式闪存合约价格预计环比转跌。",
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "locator": "嵌入式闪存段落"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "name": "TrendForce 原始预测",
+          "role": "official",
+          "publisherGroup": "TrendForce",
+          "publishedAt": "2026-12-29",
+          "textHash": "6fb69a82822a796636225d908102237477f5628b449a759f5a9a449f2c94f3ed",
+          "readAt": "2026-12-30T01:02:15.217837+00:00",
+          "coverage": "body"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/104.htm",
+          "publishedAt": "2026-12-29T07:04:09+00:00",
+          "publisherGroup": "TrendForce",
+          "role": "media",
+          "textHash": "2f568c7dc7035f6b56aae4d762f4ba1d2ebe8b047b34966489ce91447bb03c03",
+          "readAt": "2026-12-30T01:01:50.573732+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2026-12-30T01:04:23.122860+00:00",
+      "sourceDate": "2026-12-29T07:04:09+00:00",
+      "date": "2026-12-29T07:04:09+00:00",
+      "title": "内存看涨、闪存看跌，学习机该不该换料？",
+      "summary": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%。手机 LPDDR4X、LPDDR5X 仍看涨，eMMC 与 UFS 则可能转跌。"
+    },
     {
       "id": "d29-4f76f38850470df3",
       "eventId": "d29-4f76f38850470df3",
@@ -24699,6 +24893,34 @@
   ],
   "events": [
     {
+      "id": "d30-713da4f507d6cd1c",
+      "representativeId": "d30-713da4f507d6cd1c",
+      "itemIds": [
+        "d30-713da4f507d6cd1c"
+      ],
+      "publisherGroups": [
+        "惠科"
+      ],
+      "developmentIds": [
+        "d30-713da4f507d6cd1c"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d30-1edca570de82282f",
+      "representativeId": "d30-1edca570de82282f",
+      "itemIds": [
+        "d30-1edca570de82282f"
+      ],
+      "publisherGroups": [
+        "TrendForce"
+      ],
+      "developmentIds": [
+        "d30-1edca570de82282f"
+      ],
+      "selected": true
+    },
+    {
       "id": "d29-4f76f38850470df3",
       "representativeId": "d29-4f76f38850470df3",
       "itemIds": [
@@ -28565,200 +28787,6 @@
     }
   ],
   "runs": [
-    {
-      "coverage": "审读七篇近期正文，覆盖库存供给、量产质量、渠道以及产品交付。官方招聘正文待补。",
-      "sourceChecks": [
-        {
-          "url": "https://www.ithome.com/1/040/012.htm",
-          "company": "DJI 大疆",
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "需求与规划",
-            "制造与交付"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:44.000272+00:00",
-          "note": "发布涉及三个设备品类，实际连续作业效果和交付范围仍需核验。",
-          "readId": "rss-e3488e907eb1f634",
-          "publishedAt": "2026-12-10T09:28:09+00:00",
-          "publisherGroup": "大疆",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "发布涉及三个设备品类，实际连续作业效果和交付范围仍需核验。",
-            "anchor": "覆盖空中植保和田间灌溉"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/039/884.htm",
-          "company": "小米",
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:32.575749+00:00",
-          "note": "正文明确转述量产应用，获奖与良率改善的量化证据分别核对。",
-          "readId": "rss-1861705548c7b6c3",
-          "publishedAt": "2026-12-10T07:18:09+00:00",
-          "publisherGroup": "小米汽车",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "正文明确转述量产应用，获奖与良率改善的量化证据分别核对。",
-            "anchor": "两项技术均已在小米汽车量产应用"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/040/009.htm",
-          "company": "华为",
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "渠道与销售",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:45.716291+00:00",
-          "note": "正文包含开售信息及活动价，性能参数属于厂商口径，暂不单独入选。",
-          "readId": "rss-b7118ca02b38d620",
-          "publishedAt": "2026-12-10T09:23:15+00:00",
-          "publisherGroup": "华为",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "正文包含开售信息及活动价，性能参数属于厂商口径，暂不单独入选。",
-            "anchor": "建议零售价 3199 元"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/039/753.htm",
-          "company": "长鑫存储",
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:56.471331+00:00",
-          "note": "报道正文同比数字存在残缺且与其他机构口径不同，保留环比与结构作为跟踪线索，待原报告。",
-          "readId": "rss-d80868fba8229338",
-          "publishedAt": "2026-12-10T08:13:37+00:00",
-          "publisherGroup": "Counterpoint",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "报道正文同比数字存在残缺且与其他机构口径不同，保留环比与结构作为跟踪线索，待原报告。",
-            "anchor": "全球 DRAM 营收环比增长 26%"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/039/757.htm",
-          "company": "长江存储",
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:51.549921+00:00",
-          "note": "原报告统计口径和客户料号未取得，企业盘份额变化暂不推导消费设备交期。",
-          "readId": "rss-891b0674a538dc34",
-          "publishedAt": "2026-12-10T08:21:27+00:00",
-          "publisherGroup": "Counterpoint",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "原报告统计口径和客户料号未取得，企业盘份额变化暂不推导消费设备交期。",
-            "anchor": "在苹果的季节性因素影响下超越了美光"
-          }
-        },
-        {
-          "url": "https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop",
-          "company": "拓竹科技",
-          "name": "Bambu Lab Blog",
-          "purpose": "news",
-          "stages": [
-            "制造与交付",
-            "需求与规划"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:44.252820+00:00",
-          "note": "厂商案例说明模块化工装原型反复迭代，交付时效与打印成本缺少对照。",
-          "readId": "rss-339bd5357f81a5a4",
-          "publishedAt": "2026-12-09T09:32:28+00:00",
-          "publisherGroup": "Bambu Lab",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "厂商案例说明模块化工装原型反复迭代，交付时效与打印成本缺少对照。",
-            "anchor": "Developing a system with many components and sizes required repeated prototyping"
-          }
-        },
-        {
-          "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
-          "company": null,
-          "name": "Tom's Hardware",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购",
-            "渠道与销售"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-10T10:37:39.064990+00:00",
-          "note": "媒体复述历史零售出货数据，不能代表当期嵌入式 NAND 合约供给。",
-          "readId": "rss-ee775dd53ba93bcf",
-          "publishedAt": "2026-12-09T22:30:00+00:00",
-          "publisherGroup": "TrendForce",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "媒体复述历史零售出货数据，不能代表当期嵌入式 NAND 合约供给。",
-            "anchor": "TrendForce does a yearly retrospective of the SSD market"
-          }
-        }
-      ],
-      "failedSources": [],
-      "knownGaps": [
-        "DRAM 与 NAND 研究机构统计口径不同，缺 LPDDR 和嵌入式存储的料号报价及交期。",
-        "公开检索未见 26-cv-06345-NW 新的实体裁判。MATCH Act 需核立法进度；CPSC 可见条目需核产品级公告。",
-        "量产质量案例缺异常处置和复验记录，待进一步核对团队实际交付物。",
-        "官方招聘公司 0/2"
-      ],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": true,
-          "bodyCount": 6,
-          "publisherGroups": [
-            "Bambu Lab",
-            "Counterpoint",
-            "TrendForce",
-            "华为",
-            "小米汽车"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": false,
-        "companies": [
-          "DJI 大疆",
-          "华为",
-          "小米"
-        ],
-        "stages": [
-          "供应链与采购",
-          "制造与交付",
-          "渠道与销售",
-          "质量与合规",
-          "需求与规划"
-        ],
-        "recruitmentCompanies": [],
-        "gaps": [
-          "官方招聘公司 0/2"
-        ],
-        "usableSources": 7
-      },
-      "successfulScan": true,
-      "completedAt": "2026-12-10T10:38:37.921958+00:00",
-      "reviewedCount": 2,
-      "selectedCount": 2
-    },
     {
       "coverage": "审读七篇近期新闻正文，并通过浏览器核查三家公司官方岗位职责及作业帮一条已关闭岗位。",
       "sourceChecks": [
@@ -36769,6 +36797,406 @@
       "completedAt": "2026-12-29T10:38:26.115580+00:00",
       "reviewedCount": 1,
       "selectedCount": 1
+    },
+    {
+      "coverage": "核对存储合约价格分化、显示芯片产能和产线复工。",
+      "sourceChecks": [
+        {
+          "url": "https://www.ithome.com/1/049/104.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.573732+00:00",
+          "note": "对照集邦英文原文确认比较期为环比，存储两类物料方向不同。",
+          "readId": "rss-1edca570de82282f",
+          "publishedAt": "2026-12-29T07:04:09+00:00",
+          "publisherGroup": "TrendForce",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "对照集邦英文原文确认比较期为环比，存储两类物料方向不同。",
+            "anchor": "原厂将扩大生产 HBM 以消化产能"
+          }
+        },
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "name": "TrendForce",
+          "company": "TrendForce",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:02:15.217837+00:00",
+          "note": "核对环比口径、移动内存与嵌入式闪存分项。"
+        },
+        {
+          "url": "https://www.ithome.com/1/049/230.htm",
+          "company": "惠科",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付",
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.563859+00:00",
+          "note": "确认一期点亮和规划规模，可作为背光器件送样跟踪起点。",
+          "readId": "rss-713da4f507d6cd1c",
+          "publishedAt": "2026-12-29T08:57:08+00:00",
+          "publisherGroup": "惠科",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "确认一期点亮和规划规模，可作为背光器件送样跟踪起点。",
+            "anchor": "设计月产能为 15 万片"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/430.htm",
+          "company": "乐享科技",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.557326+00:00",
+          "note": "仪式规模和厂商日产能口径尚不能核实终端签收数。",
+          "readId": "rss-55071eb01ad03e65",
+          "publishedAt": "2026-12-29T14:56:05+00:00",
+          "publisherGroup": "乐享科技",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "仪式规模和厂商日产能口径尚不能核实终端签收数。",
+            "anchor": "5,000 台人形机器人量产下线交付仪式"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/157.htm",
+          "company": "追觅",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付",
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.560751+00:00",
+          "note": "复工计划来自知情人士，未见实际到料、开工及交付单据。",
+          "readId": "rss-41a22b2920c335aa",
+          "publishedAt": "2026-12-29T07:37:40+00:00",
+          "publisherGroup": "界面新闻",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "复工计划来自知情人士，未见实际到料、开工及交付单据。",
+            "anchor": "复工的业务涉及 多条扫地机器人产线"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/324.htm",
+          "company": "京东",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "经营与组织"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.550238+00:00",
+          "note": "培训意向未披露转岗结果，不能据此估算留岗人数。",
+          "readId": "rss-9890f03b9f89009e",
+          "publishedAt": "2026-12-29T10:11:25+00:00",
+          "publisherGroup": "京东",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "培训意向未披露转岗结果，不能据此估算留岗人数。",
+            "anchor": "计划分批对员工开展新技能培训"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/134.htm",
+          "company": "京东",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.570307+00:00",
+          "note": "同场发布，五年采购计划不能算已签订单。",
+          "readId": "rss-604d191156f4c54c",
+          "publishedAt": "2026-12-29T07:30:06+00:00",
+          "publisherGroup": "京东",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "同场发布，五年采购计划不能算已签订单。",
+            "anchor": "无人车、无人机四大全球运控中心"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/105.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "制造与交付",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:50.567185+00:00",
+          "note": "暂未取得指南全文，不据报道判断具体工位能否取消围栏。",
+          "readId": "rss-34bad31fcbe1c2d6",
+          "publishedAt": "2026-12-29T07:07:06+00:00",
+          "publisherGroup": "韩联社",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "暂未取得指南全文，不据报道判断具体工位能否取消围栏。",
+            "anchor": "制造及安装方须在设计与制造阶段"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/049/297.htm",
+          "company": null,
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:02:12.776777+00:00",
+          "note": "试点尚无不同雪况的实测停车距离。",
+          "readId": "rss-fcf020096be77556",
+          "publishedAt": "2026-12-29T10:03:03+00:00",
+          "publisherGroup": "江西区政府",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "试点尚无不同雪况的实测停车距离。",
+            "anchor": "语音提示以及遇到障碍物时自动停车"
+          }
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+          "company": null,
+          "name": "Tom's Hardware",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:57.387830+00:00",
+          "note": "研究原型未提供可采购交期及量产成本。",
+          "readId": "rss-c8d7887c6eb48cd4",
+          "publishedAt": "2026-12-29T12:30:00+00:00",
+          "publisherGroup": "东京大学",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "研究原型未提供可采购交期及量产成本。",
+            "anchor": "stack 48 DRAM dies vertically"
+          }
+        },
+        {
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "company": "科大讯飞",
+          "name": "AI研究院-数学教研员（小初）-合肥",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:39.703070+00:00",
+          "note": "同一岗位ID当前正文与11月12日观察版本存在实质变化，实际修改时间未披露；不能据文字删除推断职责取消、团队合并或扩缩编。标题与正文的学段边界待核，学习机归属、人数、汇报线及成效未知。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "company": "猿辅导（小猿）",
+          "name": "算法实习生-多模态文档理解",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-30T01:01:50.697333+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "company": "作业帮",
+          "name": "题库教研（D111300）",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2026-12-30T01:01:50.696074+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "company": "作业帮",
+          "name": "算法工程师（D110740）",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "作业帮",
+          "name": "硬件结构工程师（D110856）",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "质量与合规"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "2026届校招-AI产品教研",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "2026届春招-硬件研发工程师",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "制造与交付",
+            "质量与合规"
+          ],
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "2026届春招-供应链运营管培生",
+          "purpose": "recruitment",
+          "stages": [
+            "供应链与采购",
+            "制造与交付",
+            "服务与生命周期"
+          ],
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "作业帮",
+          "name": "电商运营（D111648）",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "checkedAt": "2026-12-30T09:02:16.511371+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "url": "https://smart.zuoyebang.com/about",
+          "company": "作业帮",
+          "name": "zuoyebang-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:46.426843+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        },
+        {
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "company": "科大讯飞",
+          "name": "iflytek-tablet",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2026-12-30T01:01:46.886927+00:00",
+          "note": "查阅官方或开发者公开产品能力章节。"
+        }
+      ],
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。",
+        "官方岗位详情加载超时，未取得当前职责与业务范围。"
+      ],
+      "knownGaps": [
+        "未核实 DRAM 案新进展及同料号合同报价。",
+        "未取得作业帮和小猿岗位正文、换料验证工时和放行后的可切换订单。",
+        "官方招聘公司 1/2"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 9,
+          "publisherGroups": [
+            "TrendForce",
+            "东京大学",
+            "乐享科技",
+            "京东",
+            "惠科",
+            "江西区政府",
+            "界面新闻",
+            "韩联社"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": false,
+        "companies": [
+          "作业帮",
+          "科大讯飞",
+          "追觅"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "经营与组织",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞"
+        ],
+        "gaps": [
+          "官方招聘公司 1/2"
+        ],
+        "usableSources": 13
+      },
+      "successfulScan": true,
+      "completedAt": "2026-12-30T01:04:23.136813+00:00",
+      "reviewedCount": 2,
+      "selectedCount": 2
     }
   ]
 }
