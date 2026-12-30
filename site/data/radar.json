@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-  "lastSuccessfulAt": "2026-12-29T17:59:55.387508+00:00",
+  "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+  "lastSuccessfulAt": "2026-12-30T01:05:19.574683+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 32,
       "matched": 13,
       "excluded": 19,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 60,
-      "matched": 5,
-      "excluded": 55,
+      "matched": 8,
+      "excluded": 52,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2026-12-29T17:59:55.387508+00:00",
-      "lastSuccessAt": "2026-12-29T17:59:55.387508+00:00",
+      "checkedAt": "2026-12-30T01:05:19.574683+00:00",
+      "lastSuccessAt": "2026-12-30T01:05:19.574683+00:00",
       "received": 50,
       "matched": 3,
       "excluded": 47,
@@ -74,6 +74,54 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-3e21f535cd654c92",
+      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+      "url": "https://www.ithome.com/1/049/461.htm",
+      "date": "2026-12-30T00:55:54+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-30T01:05:19.574683+00:00"
+    },
+    {
+      "id": "rss-93fb0ce2d12554ee",
+      "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+      "url": "https://www.ithome.com/1/049/456.htm",
+      "date": "2026-12-30T00:05:15+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-30T01:05:19.574683+00:00"
+    },
+    {
+      "id": "rss-8009ad98ecaf6766",
+      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+      "url": "https://www.ithome.com/1/049/446.htm",
+      "date": "2026-12-29T23:22:37+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2026-12-30T01:05:19.574683+00:00"
+    },
+    {
+      "id": "rss-fc93470eaacdaa49",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "url": "https://www.ithome.com/1/049/442.htm",
+      "date": "2026-12-29T23:03:39+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2026-12-30T01:05:19.574683+00:00"
+    },
     {
       "id": "rss-a7a84b48b415ebbc",
       "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
@@ -4825,54 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-10T14:28:05.997418+00:00"
-    },
-    {
-      "id": "rss-473a22ba20e39f3f",
-      "title": "卢伟冰：小米调研显示 2026 年旗舰手机用户换机最关注性能 / 芯片，不搭载当代旗舰芯很难叫当代旗舰手机",
-      "url": "https://www.ithome.com/1/040/106.htm",
-      "date": "2026-12-10T11:18:35+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-10T14:28:05.997418+00:00"
-    },
-    {
-      "id": "rss-a5e4d3122b1b803b",
-      "title": "宜家首款智能恒温器 Liljebagge 发售，支持 Matter over Thread",
-      "url": "https://www.ithome.com/1/040/096.htm",
-      "date": "2026-12-10T10:53:15+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "智能家居",
-      "status": "待核验",
-      "discoveredAt": "2026-12-10T14:28:05.997418+00:00"
-    },
-    {
-      "id": "rss-88b8af7e050b5104",
-      "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
-      "url": "https://www.ithome.com/1/040/023.htm",
-      "date": "2026-12-10T09:33:41+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-10T10:40:14.752782+00:00"
-    },
-    {
-      "id": "rss-e3488e907eb1f634",
-      "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
-      "url": "https://www.ithome.com/1/040/012.htm",
-      "date": "2026-12-10T09:28:09+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-10T10:40:14.752782+00:00"
     }
   ]
 }
