@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-  "lastSuccessfulAt": "2027-01-01T00:45:07.479094+00:00",
+  "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+  "lastSuccessfulAt": "2027-01-01T06:53:26.035540+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 32,
       "matched": 11,
       "excluded": 21,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 60,
-      "matched": 5,
-      "excluded": 55,
+      "matched": 3,
+      "excluded": 57,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2027-01-01T00:45:07.479094+00:00",
-      "lastSuccessAt": "2027-01-01T00:45:07.479094+00:00",
+      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
+      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,42 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-ceb5b86a3268eb2d",
+      "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+      "url": "https://www.ithome.com/1/050/738.htm",
+      "date": "2027-01-01T04:57:46+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2027-01-01T06:53:26.035540+00:00"
+    },
+    {
+      "id": "rss-3fe9c249c72fef29",
+      "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
+      "url": "https://www.ithome.com/1/050/713.htm",
+      "date": "2027-01-01T02:49:58+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2027-01-01T06:53:26.035540+00:00"
+    },
+    {
+      "id": "rss-e4fbec891fd476b3",
+      "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+      "url": "https://www.ithome.com/1/050/691.htm",
+      "date": "2027-01-01T01:10:52+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "可穿戴与眼镜",
+      "status": "待核验",
+      "discoveredAt": "2027-01-01T06:53:26.035540+00:00"
+    },
     {
       "id": "rss-9774e4871b2f7b96",
       "title": "三星 3 款新品渲染图曝光：首款耳挂式耳机、十余年来首款头戴耳机与高尔夫版手表亮相",
@@ -4835,42 +4871,6 @@
       "source": "Tom's Hardware",
       "tier": "媒体补充",
       "category": "制造与创作",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
-    },
-    {
-      "id": "rss-551645bf80e3ebd8",
-      "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
-      "url": "https://www.ithome.com/1/041/262.htm",
-      "date": "2026-12-13T15:54:47+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
-    },
-    {
-      "id": "rss-049f01170eaf3c61",
-      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
-      "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
-      "date": "2026-12-13T14:00:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
-    },
-    {
-      "id": "rss-ab66b049f5e448ad",
-      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "date": "2026-12-13T13:30:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
     }
