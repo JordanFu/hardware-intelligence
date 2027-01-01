@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-  "lastSuccessfulAt": "2027-01-01T06:53:26.035540+00:00",
+  "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+  "lastSuccessfulAt": "2027-01-01T10:39:52.727584+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 32,
       "matched": 11,
       "excluded": 21,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 60,
-      "matched": 3,
-      "excluded": 57,
+      "matched": 2,
+      "excluded": 58,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2027-01-01T06:53:26.035540+00:00",
-      "lastSuccessAt": "2027-01-01T06:53:26.035540+00:00",
+      "checkedAt": "2027-01-01T10:39:52.727584+00:00",
+      "lastSuccessAt": "2027-01-01T10:39:52.727584+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,18 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-934d01bb844c5077",
+      "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+      "url": "https://www.ithome.com/1/050/771.htm",
+      "date": "2027-01-01T07:14:57+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-01T10:39:52.727584+00:00"
+    },
     {
       "id": "rss-ceb5b86a3268eb2d",
       "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
@@ -4859,18 +4871,6 @@
       "source": "IT之家",
       "tier": "媒体补充",
       "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
-    },
-    {
-      "id": "rss-e3be52fbd3ee366b",
-      "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
-      "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
-      "date": "2026-12-13T16:30:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "制造与创作",
       "status": "待核验",
       "discoveredAt": "2026-12-14T00:38:50.416374+00:00"
     }
