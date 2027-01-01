@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T00:43:52.269995+00:00",
+  "checkedAt": "2027-01-01T10:39:08.568739+00:00",
   "jobs": [
     {
       "company": "DJI 大疆",
@@ -488,7 +488,7 @@
       "coverage": "完整岗位正文，未取得完整招聘目录",
       "id": "job-6fc8b2bd45170acd",
       "firstSeen": "2026-11-08T00:49:20.123039+00:00",
-      "lastSeen": "2027-01-01T00:43:52.269995+00:00",
+      "lastSeen": "2027-01-01T10:39:08.568739+00:00",
       "sourceHash": "d1c54e2abe7a853b28270d778fbc6e052f79f7cfa6b358af07bb3d599173f2ff",
       "change": "持续可见",
       "versions": [
@@ -1029,7 +1029,7 @@
       "scopeNote": "当前正文为学科资源标准、质量和产品研究；标题小初与正文初高中不一致，业务学段待核；未明确学习机",
       "id": "job-72c2576db513719a",
       "firstSeen": "2026-11-09T02:30:42.120805+00:00",
-      "lastSeen": "2027-01-01T00:43:52.269995+00:00",
+      "lastSeen": "2027-01-01T10:39:08.568739+00:00",
       "sourceHash": "f7f4f8cef06685155c1819fd69444984325de22c2eeb3f62ff850a1d2b2a61e4",
       "change": "持续可见",
       "versions": [
@@ -2850,96 +2850,6 @@
     }
   ],
   "scans": [
-    {
-      "company": "科大讯飞",
-      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
-      "complete": false,
-      "state": "partial",
-      "familyChecks": [
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=dc4e67cc-59ed-4a75-8b7a-e0d6ae6faaa9",
-          "note": "集团统一招聘的OCR能力，未指定学习机或词典笔项目",
-          "jobIds": [
-            "job-6ad13572c435cde0"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-15T10:39:47.922639+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-      "complete": false,
-      "state": "partial",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
-          "note": "小学AIGC教育产品，正文未限定设备或学习机团队",
-          "jobIds": [
-            "job-03f79073b0d9a735"
-          ]
-        },
-        {
-          "family": "硬件",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
-          "note": "原文明确小猿产品及学习机、学练机业务，未划分具体型号",
-          "jobIds": [
-            "job-6c6331e12e6b4c66"
-          ]
-        },
-        {
-          "family": "供应链",
-          "state": "body",
-          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
-          "note": "正文明确学习机售后及小猿设备业务；管培生职责可能含轮岗，不能视为固定组织架构",
-          "jobIds": [
-            "job-547c6c04c9807a51"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-15T10:39:47.922639+00:00"
-    },
-    {
-      "company": "科大讯飞",
-      "state": "partial",
-      "complete": false,
-      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
-      "familyChecks": [
-        {
-          "family": "教研",
-          "state": "body",
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
-          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
-          "jobIds": [
-            "job-72c2576db513719a"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-16T01:50:55.881437+00:00"
-    },
-    {
-      "company": "猿辅导（小猿）",
-      "state": "partial",
-      "complete": false,
-      "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
-      "familyChecks": [
-        {
-          "family": "算法",
-          "state": "body",
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
-          "note": "教育文档识别及线上轻量化部署，未披露设备端部署。",
-          "jobIds": [
-            "job-36588c371ea71881"
-          ]
-        }
-      ],
-      "checkedAt": "2026-12-16T01:50:55.881437+00:00"
-    },
     {
       "company": "作业帮",
       "state": "partial",
@@ -4889,6 +4799,105 @@
       "complete": false,
       "note": "复查产品线经理职责，包含上市支持和退市计划。发布日期与当前是否在招未知。",
       "checkedAt": "2027-01-01T00:43:52.269995+00:00"
+    },
+    {
+      "company": "科大讯飞",
+      "state": "partial",
+      "complete": false,
+      "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "body",
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "note": "教研标准建设与资源生产质控，未披露具体设备与审批权。",
+          "jobIds": [
+            "job-72c2576db513719a"
+          ]
+        }
+      ],
+      "checkedAt": "2027-01-01T10:39:08.568739+00:00"
+    },
+    {
+      "company": "猿辅导（小猿）",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "算法",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        },
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/70dc09b3-4eef-444b-8b17-f31ad6614dcf",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        },
+        {
+          "family": "硬件",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/2cc39ade-54ea-48f5-b68d-7c15e4046578",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        },
+        {
+          "family": "供应链",
+          "state": "error",
+          "url": "https://hr.yuanfudao.com/campus-recruitment/fenbi/47742/?from=kousuan#/job/5f91bdbb-5b25-46ea-8b67-ae9ffc1b2212",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2027-01-01T10:39:08.568739+00:00"
+    },
+    {
+      "company": "作业帮",
+      "state": "error",
+      "complete": false,
+      "note": "浏览器未能复核既有岗位职责锚点。",
+      "familyChecks": [
+        {
+          "family": "教研",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "note": "浏览器未能复核既有岗位职责锚点。",
+          "jobIds": []
+        },
+        {
+          "family": "算法",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/e6056b1d-580b-442d-a27f-9ab9f12cd4b1",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        },
+        {
+          "family": "硬件",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/bce3303d-d5ee-41f0-b76f-30e4a45d7d43",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        },
+        {
+          "family": "渠道",
+          "state": "error",
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。",
+          "jobIds": []
+        }
+      ],
+      "checkedAt": "2027-01-01T10:39:08.568739+00:00"
+    },
+    {
+      "company": "科沃斯",
+      "state": "partial",
+      "complete": false,
+      "note": "复查产品线经理职责，包含上市支持和退市计划。发布日期与当前是否在招未知。",
+      "checkedAt": "2027-01-01T10:39:08.568739+00:00"
     }
   ],
   "insights": [

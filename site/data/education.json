@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2027-01-01T00:43:52.356628+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -182,7 +182,7 @@
         }
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
-      "reviewedAt": "2027-01-01T00:43:52.356628+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -245,7 +245,7 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2027-01-01T00:43:52.356628+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
@@ -622,7 +622,7 @@
         }
       ],
       "updatedAt": "2026-11-21T00:46:30.147094+00:00",
-      "reviewedAt": "2027-01-01T00:43:52.356628+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -710,7 +710,7 @@
         }
       ],
       "updatedAt": "2026-11-29T10:46:57.655164+00:00",
-      "reviewedAt": "2027-01-01T00:43:52.356628+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "钉钉",
@@ -1184,50 +1184,50 @@
         "MatePad Mini 悦读版"
       ],
       "brief": {
-        "lead": "华为列明的 MatePad Mini 机型支持跨设备拍照，照片先进入平板的「跨端图片」。该面板内的照片有效期为 15 天；用户添加到笔记后，图片才可长期保存并参与多端同步。",
+        "lead": "华为笔记把全景智记的设备清单分为发起连接和被连接两张表。MatePad Mini 系列在两张表中都列为 HarmonyOS 7.0.0.105 及以上。手机出现在被连接设备表中，不能从这一项推定手机也能发起。",
         "points": [
-          "课堂上看到缩略图，只能说明照片到达面板。要把它当作课后复习资料，还要核对是否已添加至笔记，以及另一端能否重新打开。",
-          "做需求验收时，用一张获准拍摄的测试图片，记录拍照、出现在面板、加入笔记、换端重开的结果。一次只改变一个动作，才能定位丢失环节。"
+          "建议门店按实际课堂任务演示。先由平板发起、手机配合，再交换角色。测试分别记录发起入口、发现设备、建立连接、内容进入笔记四步，区分没有入口与连接失败。",
+          "例如孩子要用手机辅助平板记笔记，销售应先核对两端型号和版本。即使成功连接，也要在课后重新打开笔记，确认内容已保存。"
         ]
       },
       "dimensions": {
-        "product": "指定 MatePad Mini 配置可协同拍照、录音、转写和标记重点。",
-        "content": "听课时可把图片加入笔记，录音结束后生成摘要。",
-        "channel": "比较机型前核对指南所列配置与功能版本。",
-        "delivery": "跨端图片面板内照片有效期为 15 天；添加至笔记后可长期保存并参与多端同步。",
-        "organization": "研究问题：录入端已拍到照片、学生端却找不到时，应用、跨端同步和客服各能查到哪步？"
+        "product": "MatePad Mini 在两张角色表中均有列出，须核对平板与另一端各自的支持版本。",
+        "content": "用一段测试笔记分别检查连接、采集、保存和重新打开。",
+        "channel": "演示时明确由哪台设备发起，另一端用什么型号配合。",
+        "delivery": "旧版指南曾记载跨端图片暂存 15 天。本轮原链接返回搜索页，当前期限待核。",
+        "organization": "客服能否根据两台设备各自的角色和版本，复现用户卡住的那一步？"
       },
-      "boundary": "仅适用于指南所列机型、版本及协同功能。未验证离线传播、删除时限或真实用户遗忘保存的比例。",
+      "boundary": "清单只说明列明设备和系统版本的协同支持，未验证所有组合或每项功能。反向未列明的能力保留未知。",
       "gaps": [
-        "断网、主动删除及长期多端恢复的实测待补。"
+        "原指南未能重新读取，暂存时限及离线恢复待复核。"
       ],
       "sources": [
         {
-          "id": "huawei-mini-panorama",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
-          "title": "全景智记辅助笔记记录",
-          "publishedAt": null,
+          "id": "huawei-notes-roles",
+          "title": "华为笔记全景智记多设备协同能力支持差异清单",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16113883/",
           "role": "official",
-          "readAt": "2026-12-01T00:45:44.046937+00:00",
+          "publishedAt": null,
+          "readAt": "2027-01-01T10:37:48.989136+00:00",
           "coverage": "body",
-          "textHash": "1125042c3a73b1cd89f2c57071c50be4d38ad8f38466b06e0a11572b3d443110"
+          "textHash": "4cb5dd916fcdafaa16c109161ae8b375fc46839f2a5a7b086bc3e7f279f5ea78"
         }
       ],
       "facts": [
         {
-          "sourceId": "huawei-mini-panorama",
-          "claim": "厂商区分面板暂存与正式笔记中的图片。",
-          "locator": "管理跨端图片"
+          "sourceId": "huawei-notes-roles",
+          "claim": "发起连接设备表列出 MatePad Mini 系列。",
+          "locator": "发起连接设备表 · 平板"
         },
         {
-          "sourceId": "huawei-mini-panorama",
-          "claim": "跨端图片面板的照片在 15 天后自动清除。",
-          "locator": "管理跨端图片"
+          "sourceId": "huawei-notes-roles",
+          "claim": "被连接设备表列出手机和平板，Mini 系列对应 HarmonyOS 7.0.0.105 及以上。",
+          "locator": "被连接设备表 · 合并版本栏"
         }
       ],
-      "updatedAt": "2026-12-01T00:51:26.182166+00:00",
-      "reviewedAt": "2026-12-03T01:27:10.226347+00:00",
-      "lastReviewStatus": "error"
+      "updatedAt": "2027-01-01T10:39:08.655672+00:00",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "lastReviewStatus": "reviewed"
     },
     {
       "id": "huawei-tablet-repair",
@@ -9815,6 +9815,100 @@
           "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
         }
       ]
+    },
+    {
+      "completedAt": "2027-01-01T10:39:08.655672+00:00",
+      "summary": "复核三家核心竞品与华为全景智记。旧指南跳转至搜索页，另核华为协同兼容清单。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2027-01-01T10:37:23.768919+00:00",
+          "state": "body",
+          "note": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2027-01-01T10:37:24.176026+00:00",
+          "state": "body",
+          "note": "官方说明部分资源按学段、教材和机型限定，渠道应按购买型号核对；未见可比较提分结果。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2027-01-01T10:37:24.669824+00:00",
+          "state": "body",
+          "note": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "pen"
+          ],
+          "name": "科大讯飞 · AI翻译笔",
+          "url": "https://edu.iflytek.com/solution/family/transpen",
+          "checkedAt": "2027-01-01T10:37:24.196794+00:00",
+          "state": "body",
+          "note": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。"
+        },
+        {
+          "company": "钉钉",
+          "categoryIds": [
+            "recorder"
+          ],
+          "name": "钉钉 A1 官方功能介绍",
+          "url": "https://www.dingtalk.com/qidian/page-MrWUxKIr.html",
+          "checkedAt": "2027-01-01T10:37:23.819836+00:00",
+          "state": "body",
+          "note": "钉钉官方展示录音设备与应用组合可生成转写和摘要；离线、默认分享与异常恢复待核。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "全景智记辅助笔记记录",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
+          "checkedAt": "2027-01-01T10:37:25.166314+00:00",
+          "state": "index",
+          "note": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "华为笔记全景智记多设备协同能力支持差异清单",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16113883/",
+          "checkedAt": "2027-01-01T10:37:48.989136+00:00",
+          "state": "body",
+          "note": "协同角色与版本表分别核对。"
+        },
+        {
+          "company": "华为",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "华为 MatePad Mini 产品页",
+          "url": "https://consumer.huawei.com/cn/tablets/matepad-mini/",
+          "checkedAt": "2027-01-01T10:37:49.750426+00:00",
+          "state": "body",
+          "note": "核查机型产品页，未据其推断跨端照片留存期限。"
+        }
+      ]
     }
   ],
   "history": [
@@ -15726,6 +15820,145 @@
       "status": "error",
       "assessment": "读取受阻：原链接转到搜索页，未返回课堂笔记功能正文。",
       "changes": {}
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "官方说明部分资源按学段、教材和机型限定，渠道应按购买型号核对；未见可比较提分结果。",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-pen",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "官方区分 P20 扫读、跟读与 P20Plus 的语法和作文反馈，独立学习效果待查。",
+      "changes": {}
+    },
+    {
+      "profileId": "dingtalk-recorder",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "钉钉官方展示录音设备与应用组合可生成转写和摘要；离线、默认分享与异常恢复待核。",
+      "changes": {}
+    },
+    {
+      "profileId": "huawei-mini-class-notes",
+      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "status": "reviewed",
+      "assessment": "按当前官方清单核对发起端和配合端，旧文的图片有效期只保留为历史说明。",
+      "changes": {
+        "brief": {
+          "before": {
+            "lead": "华为列明的 MatePad Mini 机型支持跨设备拍照，照片先进入平板的「跨端图片」。该面板内的照片有效期为 15 天；用户添加到笔记后，图片才可长期保存并参与多端同步。",
+            "points": [
+              "课堂上看到缩略图，只能说明照片到达面板。要把它当作课后复习资料，还要核对是否已添加至笔记，以及另一端能否重新打开。",
+              "做需求验收时，用一张获准拍摄的测试图片，记录拍照、出现在面板、加入笔记、换端重开的结果。一次只改变一个动作，才能定位丢失环节。"
+            ]
+          },
+          "after": {
+            "lead": "华为笔记把全景智记的设备清单分为发起连接和被连接两张表。MatePad Mini 系列在两张表中都列为 HarmonyOS 7.0.0.105 及以上。手机出现在被连接设备表中，不能从这一项推定手机也能发起。",
+            "points": [
+              "建议门店按实际课堂任务演示。先由平板发起、手机配合，再交换角色。测试分别记录发起入口、发现设备、建立连接、内容进入笔记四步，区分没有入口与连接失败。",
+              "例如孩子要用手机辅助平板记笔记，销售应先核对两端型号和版本。即使成功连接，也要在课后重新打开笔记，确认内容已保存。"
+            ]
+          }
+        },
+        "dimensions": {
+          "before": {
+            "product": "指定 MatePad Mini 配置可协同拍照、录音、转写和标记重点。",
+            "content": "听课时可把图片加入笔记，录音结束后生成摘要。",
+            "channel": "比较机型前核对指南所列配置与功能版本。",
+            "delivery": "跨端图片面板内照片有效期为 15 天；添加至笔记后可长期保存并参与多端同步。",
+            "organization": "研究问题：录入端已拍到照片、学生端却找不到时，应用、跨端同步和客服各能查到哪步？"
+          },
+          "after": {
+            "product": "MatePad Mini 在两张角色表中均有列出，须核对平板与另一端各自的支持版本。",
+            "content": "用一段测试笔记分别检查连接、采集、保存和重新打开。",
+            "channel": "演示时明确由哪台设备发起，另一端用什么型号配合。",
+            "delivery": "旧版指南曾记载跨端图片暂存 15 天。本轮原链接返回搜索页，当前期限待核。",
+            "organization": "客服能否根据两台设备各自的角色和版本，复现用户卡住的那一步？"
+          }
+        },
+        "boundary": {
+          "before": "仅适用于指南所列机型、版本及协同功能。未验证离线传播、删除时限或真实用户遗忘保存的比例。",
+          "after": "清单只说明列明设备和系统版本的协同支持，未验证所有组合或每项功能。反向未列明的能力保留未知。"
+        },
+        "gaps": {
+          "before": [
+            "断网、主动删除及长期多端恢复的实测待补。"
+          ],
+          "after": [
+            "原指南未能重新读取，暂存时限及离线恢复待复核。"
+          ]
+        },
+        "sources": {
+          "before": [
+            {
+              "id": "huawei-mini-panorama",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16115314/",
+              "title": "全景智记辅助笔记记录",
+              "publishedAt": null,
+              "role": "official",
+              "readAt": "2026-12-01T00:45:44.046937+00:00",
+              "coverage": "body",
+              "textHash": "1125042c3a73b1cd89f2c57071c50be4d38ad8f38466b06e0a11572b3d443110"
+            }
+          ],
+          "after": [
+            {
+              "id": "huawei-notes-roles",
+              "title": "华为笔记全景智记多设备协同能力支持差异清单",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16113883/",
+              "role": "official",
+              "publishedAt": null,
+              "readAt": "2027-01-01T10:37:48.989136+00:00",
+              "coverage": "body",
+              "textHash": "4cb5dd916fcdafaa16c109161ae8b375fc46839f2a5a7b086bc3e7f279f5ea78"
+            }
+          ]
+        },
+        "facts": {
+          "before": [
+            {
+              "sourceId": "huawei-mini-panorama",
+              "claim": "厂商区分面板暂存与正式笔记中的图片。",
+              "locator": "管理跨端图片"
+            },
+            {
+              "sourceId": "huawei-mini-panorama",
+              "claim": "跨端图片面板的照片在 15 天后自动清除。",
+              "locator": "管理跨端图片"
+            }
+          ],
+          "after": [
+            {
+              "sourceId": "huawei-notes-roles",
+              "claim": "发起连接设备表列出 MatePad Mini 系列。",
+              "locator": "发起连接设备表 · 平板"
+            },
+            {
+              "sourceId": "huawei-notes-roles",
+              "claim": "被连接设备表列出手机和平板，Mini 系列对应 HarmonyOS 7.0.0.105 及以上。",
+              "locator": "被连接设备表 · 合并版本栏"
+            }
+          ]
+        }
+      }
     }
   ],
   "reference": {
