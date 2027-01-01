@@ -846,41 +846,52 @@
       "updatedAt": "2026-11-30T10:43:36.647592+00:00"
     },
     "chain-1": {
-      "attemptedAt": "2026-12-29T10:39:21.072230+00:00",
+      "attemptedAt": "2027-01-01T00:44:30.804853+00:00",
       "status": "partial",
-      "assessment": "钉钉听记区分提交反馈与另行选择内容参与优化，问题登记和样本使用需分开验收。",
+      "assessment": "华为儿童手表的上课禁用模式对管理员来电和去电分开规定。需求验证需标明机型、电话类型和方向，用孩子拨出与家长呼入两条路径验收。",
       "gaps": [
-        "实际样本访问权限及留存期未知。"
+        "尚未核对全部机型版本与课堂场景的真实使用结果。"
       ],
       "reviewedFields": [
+        "exercise",
         "flow"
       ],
       "evidence": [
         {
-          "itemId": "dingtalk-feedback-scope",
-          "title": "录音转写出错，用户点了差评，算法团队能拿到原音吗？",
+          "itemId": "m28-hwatch",
+          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
           "facts": [
             {
-              "claim": "仅提交评价时匿名统计反馈行为。",
-              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-              "locator": "AI 听记反馈处理条款"
+              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "locator": "设置说明，机型差异及禁用期间行为段"
             },
             {
-              "claim": "选择服务优化并单独同意后，材料可涉及文字修改、音视频和相关标识。",
-              "sourceUrl": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-              "locator": "AI 听记反馈处理条款"
+              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "locator": "SOS 启动及停止条件"
             }
           ],
-          "boundary": "政策说明的是钉钉 AI 听记的反馈用途。原先转写所需的处理另有约定。未验证后台执行、内部岗位分工或识别率变化。",
+          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
           "sources": [
             {
-              "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-              "name": "钉钉基本功能隐私权政策",
-              "publisherGroup": "钉钉",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
               "role": "official",
-              "publishedAt": "2026-09-18",
-              "textHash": "7b300b22ce3962e0a8be7e973263deb25e18d792227a90d484171ca561fd8fcf",
-              "readAt": "2026-12-29T10:36:57.158905+00:00",
+              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
+              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
+              "readAt": "2026-11-28T00:45:12.460479+00:00",
               "coverage": "body"
             }
           ]
@@ -888,14 +899,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "dingtalk-feedback-scope",
-          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html?lwfrom=20150831112501761",
-          "checkedAt": "2026-12-29T10:36:57.158905+00:00",
+          "itemId": "m28-hwatch",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2027-01-01T00:42:03.353563+00:00",
           "state": "body",
-          "note": "钉钉听记区分提交反馈与另行选择内容参与优化，问题登记和样本使用需分开验收。"
+          "note": "华为儿童手表的上课禁用模式对管理员来电和去电分开规定。需求验证需标明机型、电话类型和方向，用孩子拨出与家长呼入两条路径验收。"
         }
       ],
-      "reviewedAt": "2026-12-29T10:39:21.072230+00:00",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
       "patch": {
         "team": "用户研究、产品、销售、服务一起区分使用者、购买者与渠道反馈。 平台型硬件还需区分内容创作者、最终使用者与实体履约伙伴；活动意见是需求线索，不能替代使用验证。",
         "exercise": "选一种学习设备，分别写出孩子要完成的学习任务、家长要完成的管理任务，以及操作入口和成功条件。Kindle说明区分儿童档案与设备本地限制，前者和后者的远程管理能力不同；实际需求仍需访谈与任务观察，不能由功能存在直接推断。 让参与者按相同条件尝试一次任务，记录人数、需要协助的环节和最终结果。 再标记改版后哪些环节仍未经独立完成测试。 为儿童设备写下载验收用例时，给出应用来源、儿童档案、批准人及拒绝后的可见状态。 先写要检验的学习任务，再固定功能开关。为同一组学生安排可比较材料，交替不同条件的先后，检查情境是否足以解释观察到的变化。 安排整班试用时，分别记录每组设备排队、等待老师排障和独立完成任务的时间，同时核实是否来得及根据反馈改第二版。 选具体机型，分别演练上课禁用是否生效、孩子能否联系管理员，再区分设备开始呼叫、对方接听和呼叫终止。 在得到参与者同意的模拟会议中分别核对应用收到音频、语音服务返回文字、绑定账号收到纪要。测试账号的访问权限与纪要质量各自验收。 在指定 MatePad Mini 的全景智记流程中，分别检查图片已到跨端面板、已添加至笔记、能在另一端重新打开三个状态。面板有效期为 15 天，学生需要知道哪一步完成了长期保存。",
@@ -1064,52 +1075,58 @@
       "updatedAt": "2026-12-29T10:39:21.072230+00:00"
     },
     "chain-4": {
-      "attemptedAt": "2026-12-29T10:39:21.072230+00:00",
+      "attemptedAt": "2027-01-01T00:44:30.804853+00:00",
       "status": "partial",
-      "assessment": "靖邦首件核对涉及图纸、BOM 和 Gerber，试产前需先确认三份资料对应同一版次。",
+      "assessment": "市场监管总局分别说明外包装、机体标识和非易失性存储。以学习机为例，装箱称重不能发现两台等重设备外箱互换，换板后应按实际编号策略复核绑定。",
       "gaps": [
-        "未取得变更签核与放行记录。"
+        "未核实具体厂商的返工权限与序列号变更流程。"
       ],
       "reviewedFields": [
+        "exercise",
         "flow",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "m29-jb",
-          "title": "换线后第一块板怎么验？从 BOM、工程图纸追到出货检查",
+          "itemId": "j01-4cb75fa745fd50cf",
+          "title": "无人机识别码国标实施，装箱前要核对哪些记录？",
           "facts": [
             {
-              "claim": "靖邦介绍了过程质检核料时采用的依据。",
-              "sourceUrl": "https://m.cnpcba.cn/index.php/about-39",
-              "locator": "IPQC 核对物料、SMT 首件测试和出货检查"
+              "claim": "标准于 2027 年 1 月 1 日实施。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "首段实施时间"
             },
             {
-              "claim": "伟锦称换线时做首件检测，另有出货前批次检验。",
-              "sourceUrl": "https://www.wjpcba.com/company.html",
-              "locator": "公司质量体系说明"
+              "claim": "制造商生产的无人机识别码由三段组成。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "编码规则段"
+            },
+            {
+              "claim": "标识要求涉及包装、机体以及设备内的存储。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "标识和存储段"
             }
           ],
-          "boundary": "两家公司的公开流程描述不提供某笔订单的签核、直通率、抽样方案或漏检率。",
+          "boundary": "标准针对民用无人驾驶航空器。学习机示例为研究建议，编号策略由产品自行定义，未核验厂商执行情况。",
           "sources": [
             {
-              "url": "https://m.cnpcba.cn/index.php/about-39",
-              "publisherGroup": "深圳靖邦电子",
-              "name": "深圳靖邦电子",
-              "publishedAt": null,
+              "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "name": "市场监管总局实施说明",
+              "publishedAt": "2026-12-31T18:00:00+08:00",
               "role": "official",
-              "textHash": "ada372880186582f9ff7a062b0358c3fbfa6eda828c1c548b066afb9011d84c7",
-              "readAt": "2026-11-29T00:38:08.467301+00:00",
+              "publisherGroup": "市场监管总局",
+              "textHash": "a1321e9bf57dc2a959431835d17f40239078adacf19eb8c5db1bd55c7c9fd13a",
+              "readAt": "2027-01-01T00:42:31.662424+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://www.wjpcba.com/company.html",
-              "publisherGroup": "深圳伟锦科技",
-              "name": "深圳伟锦科技",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "e55d0797abdb9b3afb94cc19614f89eccbcc7dd45d03c0641b6b23cf1dc2a003",
-              "readAt": "2026-11-29T00:38:08.378142+00:00",
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/589.htm",
+              "publishedAt": "2026-12-31T10:21:33+00:00",
+              "publisherGroup": "市场监管总局",
+              "role": "media",
+              "textHash": "dc4143edf63e8aa8ce66a18735ac48d2e79d6860fdb2b7943819a99cf6f8146a",
+              "readAt": "2027-01-01T00:41:37.910109+00:00",
               "coverage": "body"
             }
           ]
@@ -1117,14 +1134,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m29-jb",
-          "url": "https://m.cnpcba.cn/index.php/about-39",
-          "checkedAt": "2026-12-29T10:36:57.075575+00:00",
+          "itemId": "j01-4cb75fa745fd50cf",
+          "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+          "checkedAt": "2027-01-01T00:42:31.662424+00:00",
           "state": "body",
-          "note": "靖邦首件核对涉及图纸、BOM 和 Gerber，试产前需先确认三份资料对应同一版次。"
+          "note": "市场监管总局分别说明外包装、机体标识和非易失性存储。以学习机为例，装箱称重不能发现两台等重设备外箱互换，换板后应按实际编号策略复核绑定。"
         }
       ],
-      "reviewedAt": "2026-12-29T10:39:21.072230+00:00",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
       "patch": {
         "team": "研发、NPI、制造、工艺、设备、质量共同处理设计可制造性和产线爬坡。石头商城岗位正文提供具体样本：NPI-PE输出DFX报告、组包流程、作业文件及治具要求；PQE衔接试制、量产、代工与售后质量；PQC监督出货及过程。正式放行权仍须项目证据。 平台和内存可以同时开发。最初样品失效时保留样品编号、平台及固件版本，由能重现故障的一方与供应商交叉验证。 崧盛在试产中按设计缺陷和工艺缺陷分配整改，再评估是否二次试产；验证阶段仍有最终不合格项时另有批准要求。 把装配异常、板级启动失败、装箱缺件各自关联到相应的检测记录和跟进岗位。具体质量放行权需看项目授权。 工厂引入机器人时，使用方参与训练和真实任务验证。区分已到厂、任务受训、试点与正式排产四种状态，分别列证据、验收人和现场接管条件。 换线核料时由过程质检将首件板实物与图纸、BOM 对照。批次出货检查另有对应记录；客户与代工商的签核权需查具体质量约定。",
         "exercise": "沿一次试产异常核对设计版本、工艺条件和关闭证据；为进入下一阶段列清交付物、依赖、验收人和未关闭问题。Autodesk阶段门说明可作为检查框架，系统状态完成不能替代实际验证。",
@@ -1277,9 +1294,20 @@
             "m29-jb"
           ],
           "updatedAt": "2026-11-29T00:44:00.017373+00:00"
+        },
+        {
+          "id": "board-rework-serial-match",
+          "title": "学习机换板后，怎样查出重量相同的两台机器装错了箱？",
+          "learning": "无人机识别码的实施说明涉及外包装、机体和设备内存储。迁移到学习机返工时，先明确哪些编号应相同，哪些只需存在可查的对应关系。",
+          "application": "维修登记整机号和换板前后的主板号。产线用两台同型号测试机交换外箱，确认错配被拦截，再按正确配对复测。售后分别查询两台机器，只有换板的那台应显示此次维修。",
+          "boundary": "这是学习设备的验收建议。无人机标准不规定学习机的编码规则。若包装只有型号没有单机号，须另查出库扫描与物流绑定记录。",
+          "itemIds": [
+            "j01-4cb75fa745fd50cf"
+          ],
+          "updatedAt": "2027-01-01T00:44:30.804853+00:00"
         }
       ],
-      "updatedAt": "2026-11-29T00:44:00.017373+00:00"
+      "updatedAt": "2027-01-01T00:44:30.804853+00:00"
     },
     "track-2": {
       "attemptedAt": "2026-12-30T10:45:31.427426+00:00",
@@ -2711,11 +2739,11 @@
       "updatedAt": "2026-12-31T10:43:29.103407+00:00"
     },
     "track-1": {
-      "attemptedAt": "2026-12-29T10:39:21.072230+00:00",
+      "attemptedAt": "2027-01-01T00:44:30.804853+00:00",
       "status": "partial",
-      "assessment": "小米 XR-1 编辑示范实验报告域外成功率从 11.1% 到 82.2%，仅适用于该任务设置。",
+      "assessment": "智元在龙旗的平板质检上下料包含设备通信、治具放置与结果分流。转到喇叭装配后，抓放成功率不能替代装配质量和返工统计。",
       "gaps": [
-        "不能代替工厂连续运行指标。"
+        "未取得可比较的装配良率、停机及人工干预记录。"
       ],
       "reviewedFields": [
         "constraint",
@@ -2723,40 +2751,40 @@
       ],
       "evidence": [
         {
-          "itemId": "d02-mi",
-          "title": "小米给双臂机器人换了训练场景，45 次陌生环境试验怎样计分？",
+          "itemId": "m28-r2",
+          "title": "机器人从平板质检转到装喇叭，龙旗产线上要重新验收什么？",
           "facts": [
             {
-              "claim": "项目页列出加入编辑数据后的未见环境结果。",
-              "sourceUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
-              "locator": "Real-Robot Gains"
+              "claim": "报道转述企业披露的新工序为喇叭模组安装。",
+              "sourceUrl": "https://www.ithome.com/1/033/744.htm",
+              "locator": "11 月 27 日报道首段；质检直播回顾另列"
             },
             {
-              "claim": "结果表给出每组试验次数和成功数。",
-              "sourceUrl": "https://raw.githubusercontent.com/XiaomiRobotics/Xiaomi-Robotics-U1/main/README.md",
-              "locator": "Real-robot results 表格和脚注"
+              "claim": "智元四月原文将当时部署识别为 MMIT 测试站上下料。",
+              "sourceUrl": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "locator": "Longcheer production environment"
             }
           ],
-          "boundary": "小米团队自行报告，范围是五项双臂任务。工厂节拍、生产良率和第三方复现仍待核实。",
+          "boundary": "并线来自供应商披露，本轮未获得龙旗逐件验收数据。不能把旧工序成功率移用于新工序或推算人力变化。",
           "sources": [
             {
-              "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
-              "publisherGroup": "小米机器人团队",
-              "name": "小米机器人团队",
-              "publishedAt": "2026-12-02T10:10:04+00:00",
-              "role": "official",
-              "textHash": "5841dd854d77d77a5abd567c065696d2593c5583e602e81c6d0966c0355f5a6f",
-              "readAt": "2026-12-02T10:40:34.908344+00:00",
+              "url": "https://www.ithome.com/1/033/744.htm",
+              "publisherGroup": "智元",
+              "name": "IT之家（转述智元披露）",
+              "publishedAt": "2026-11-27T12:43:43+00:00",
+              "role": "media",
+              "textHash": "9a3e7cf521a6c01141f37023c2c1f68341fa5baf1017a303aa5b5f592287a13e",
+              "readAt": "2026-11-28T00:44:27.420635+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://raw.githubusercontent.com/XiaomiRobotics/Xiaomi-Robotics-U1/main/README.md",
-              "publisherGroup": "小米机器人团队",
-              "name": "小米机器人团队",
-              "publishedAt": "2026-12-02T10:10:04+00:00",
+              "url": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "publisherGroup": "智元",
+              "name": "智元",
+              "publishedAt": "2026-04-14",
               "role": "official",
-              "textHash": "b4b72ab5b54a1f3cd5807cd38627ee467031f153d0e15a40221f9b9ecda25cee",
-              "readAt": "2026-12-02T10:40:35.129214+00:00",
+              "textHash": "8cb197dec508e3ca94d768cbce086dbc128c119d42860fe66a0b7952746abdb1",
+              "readAt": "2026-11-28T00:46:44.771334+00:00",
               "coverage": "body"
             }
           ]
@@ -2764,14 +2792,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "d02-mi",
-          "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
-          "checkedAt": "2026-12-29T10:36:56.920324+00:00",
+          "itemId": "m28-r2",
+          "url": "https://www.ithome.com/1/033/744.htm",
+          "checkedAt": "2027-01-01T00:42:01.884516+00:00",
           "state": "body",
-          "note": "小米 XR-1 编辑示范实验报告域外成功率从 11.1% 到 82.2%，仅适用于该任务设置。"
+          "note": "智元在龙旗的平板质检上下料包含设备通信、治具放置与结果分流。转到喇叭装配后，抓放成功率不能替代装配质量和返工统计。"
         }
       ],
-      "reviewedAt": "2026-12-29T10:39:21.072230+00:00",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
       "patch": {
         "examples": "DJI、宇树、NVIDIA 生态；新增上纬新材启元作为量产与商业化阶段观察对象，HALO 作为基于宇树 G1 的研究系统样本。",
         "constraint": "真实环境中的安全、可靠性与维护成本。宇树实物部署说明明确其程序仅为示例、不是稳定控制；模型能运行与业务可交付须分别取证，不能从演示外推任务可靠性。 比较服务周转时间时应记录机型、服务等级和使用地区。大疆该计划的三档服务均含清洁、检查、更新及校准，核心部件更换只列在高级档。",
@@ -5286,6 +5314,22 @@
           "hash": "dc4293cd14a0e34c86beb7cc9213995d0944ccc779a2bd557109fe6a11fa1352",
           "decision": "integrated",
           "reason": "增加跨品牌联系人和消息能力分项验证方法，避免由局部互通推导全部社交功能。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2027-01-01T00:44:30.804853+00:00",
+      "reviewedNodes": [
+        "chain-1",
+        "track-1",
+        "chain-4"
+      ],
+      "decisions": [
+        {
+          "itemId": "j01-4cb75fa745fd50cf",
+          "hash": "f726efc042ac654cf4c5933b15435be65ace5b9eef3042de7618ef69ff22b8c5",
+          "decision": "integrated",
+          "reason": "补足称重无法区分同型号错箱的情形，并加入换板后售后记录核验。"
         }
       ]
     }
@@ -32401,6 +32445,221 @@
           "state": "index",
           "checkedAt": "2026-12-31T10:40:35.795142+00:00",
           "note": "标准信息页面只核实标准编号与日期。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-1",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
+      "status": "partial",
+      "assessment": "华为儿童手表的上课禁用模式对管理员来电和去电分开规定。需求验证需标明机型、电话类型和方向，用孩子拨出与家长呼入两条路径验收。",
+      "gaps": [
+        "尚未核对全部机型版本与课堂场景的真实使用结果。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m28-hwatch",
+          "title": "儿童手表进入上课模式后，孩子还能找谁，家长会看到什么？",
+          "facts": [
+            {
+              "claim": "上课禁用说明明确列出了仍可使用的联系功能。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "locator": "设置说明，机型差异及禁用期间行为段"
+            },
+            {
+              "claim": "官方对适用机型说明了管理员顺序与呼叫循环。",
+              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "locator": "SOS 启动及停止条件"
+            }
+          ],
+          "boundary": "厂商支持文档说明设计行为；未测实地连接、真实接通率或救助结果，不将不同系列的例外合并。",
+          "sources": [
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "07714bd6542b85102a87ed462fdbbc39b87dc1e412feca2309a91e38548667de",
+              "readAt": "2026-11-28T00:45:12.042154+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15502387/",
+              "publisherGroup": "华为消费者业务",
+              "name": "华为消费者业务",
+              "publishedAt": null,
+              "role": "official",
+              "textHash": "e1a3d333dbf2ede8001ec1b59bcff7b538e55422ad0df55044cdd0809963709f",
+              "readAt": "2026-11-28T00:45:12.460479+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m28-hwatch",
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00737229/",
+          "checkedAt": "2027-01-01T00:42:03.353563+00:00",
+          "state": "body",
+          "note": "华为儿童手表的上课禁用模式对管理员来电和去电分开规定。需求验证需标明机型、电话类型和方向，用孩子拨出与家长呼入两条路径验收。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-1",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
+      "status": "partial",
+      "assessment": "智元在龙旗的平板质检上下料包含设备通信、治具放置与结果分流。转到喇叭装配后，抓放成功率不能替代装配质量和返工统计。",
+      "gaps": [
+        "未取得可比较的装配良率、停机及人工干预记录。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "m28-r2",
+          "title": "机器人从平板质检转到装喇叭，龙旗产线上要重新验收什么？",
+          "facts": [
+            {
+              "claim": "报道转述企业披露的新工序为喇叭模组安装。",
+              "sourceUrl": "https://www.ithome.com/1/033/744.htm",
+              "locator": "11 月 27 日报道首段；质检直播回顾另列"
+            },
+            {
+              "claim": "智元四月原文将当时部署识别为 MMIT 测试站上下料。",
+              "sourceUrl": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "locator": "Longcheer production environment"
+            }
+          ],
+          "boundary": "并线来自供应商披露，本轮未获得龙旗逐件验收数据。不能把旧工序成功率移用于新工序或推算人力变化。",
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/033/744.htm",
+              "publisherGroup": "智元",
+              "name": "IT之家（转述智元披露）",
+              "publishedAt": "2026-11-27T12:43:43+00:00",
+              "role": "media",
+              "textHash": "9a3e7cf521a6c01141f37023c2c1f68341fa5baf1017a303aa5b5f592287a13e",
+              "readAt": "2026-11-28T00:44:27.420635+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://agibot.com/news/newsroom/agibot-and-longcheer-technology-achieve-60",
+              "publisherGroup": "智元",
+              "name": "智元",
+              "publishedAt": "2026-04-14",
+              "role": "official",
+              "textHash": "8cb197dec508e3ca94d768cbce086dbc128c119d42860fe66a0b7952746abdb1",
+              "readAt": "2026-11-28T00:46:44.771334+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "m28-r2",
+          "url": "https://www.ithome.com/1/033/744.htm",
+          "checkedAt": "2027-01-01T00:42:01.884516+00:00",
+          "state": "body",
+          "note": "智元在龙旗的平板质检上下料包含设备通信、治具放置与结果分流。转到喇叭装配后，抓放成功率不能替代装配质量和返工统计。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-4",
+      "reviewedAt": "2027-01-01T00:44:30.804853+00:00",
+      "status": "partial",
+      "assessment": "市场监管总局分别说明外包装、机体标识和非易失性存储。以学习机为例，装箱称重不能发现两台等重设备外箱互换，换板后应按实际编号策略复核绑定。",
+      "gaps": [
+        "未核实具体厂商的返工权限与序列号变更流程。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "board-rework-serial-match",
+            "title": "学习机换板后，怎样查出重量相同的两台机器装错了箱？",
+            "learning": "无人机识别码的实施说明涉及外包装、机体和设备内存储。迁移到学习机返工时，先明确哪些编号应相同，哪些只需存在可查的对应关系。",
+            "application": "维修登记整机号和换板前后的主板号。产线用两台同型号测试机交换外箱，确认错配被拦截，再按正确配对复测。售后分别查询两台机器，只有换板的那台应显示此次维修。",
+            "boundary": "这是学习设备的验收建议。无人机标准不规定学习机的编码规则。若包装只有型号没有单机号，须另查出库扫描与物流绑定记录。",
+            "itemIds": [
+              "j01-4cb75fa745fd50cf"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "j01-4cb75fa745fd50cf",
+          "title": "无人机识别码国标实施，装箱前要核对哪些记录？",
+          "facts": [
+            {
+              "claim": "标准于 2027 年 1 月 1 日实施。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "首段实施时间"
+            },
+            {
+              "claim": "制造商生产的无人机识别码由三段组成。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "编码规则段"
+            },
+            {
+              "claim": "标识要求涉及包装、机体以及设备内的存储。",
+              "sourceUrl": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "locator": "标识和存储段"
+            }
+          ],
+          "boundary": "标准针对民用无人驾驶航空器。学习机示例为研究建议，编号策略由产品自行定义，未核验厂商执行情况。",
+          "sources": [
+            {
+              "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+              "name": "市场监管总局实施说明",
+              "publishedAt": "2026-12-31T18:00:00+08:00",
+              "role": "official",
+              "publisherGroup": "市场监管总局",
+              "textHash": "a1321e9bf57dc2a959431835d17f40239078adacf19eb8c5db1bd55c7c9fd13a",
+              "readAt": "2027-01-01T00:42:31.662424+00:00",
+              "coverage": "body"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/589.htm",
+              "publishedAt": "2026-12-31T10:21:33+00:00",
+              "publisherGroup": "市场监管总局",
+              "role": "media",
+              "textHash": "dc4143edf63e8aa8ce66a18735ac48d2e79d6860fdb2b7943819a99cf6f8146a",
+              "readAt": "2027-01-01T00:41:37.910109+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "j01-4cb75fa745fd50cf",
+          "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_25872e0b08be40c79f1a34d93fb32ac3.html",
+          "checkedAt": "2027-01-01T00:42:31.662424+00:00",
+          "state": "body",
+          "note": "市场监管总局分别说明外包装、机体标识和非易失性存储。以学习机为例，装箱称重不能发现两台等重设备外箱互换，换板后应按实际编号策略复核绑定。"
         }
       ]
     }
