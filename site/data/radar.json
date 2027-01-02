@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-  "lastSuccessfulAt": "2027-01-02T00:41:05.717388+00:00",
+  "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+  "lastSuccessfulAt": "2027-01-02T06:12:21.922445+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 32,
       "matched": 11,
       "excluded": 21,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 60,
-      "matched": 7,
-      "excluded": 53,
+      "matched": 10,
+      "excluded": 50,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2027-01-02T00:41:05.717388+00:00",
-      "lastSuccessAt": "2027-01-02T00:41:05.717388+00:00",
+      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
+      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,90 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-fc15970954ec1bd3",
+      "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "url": "https://www.ithome.com/1/050/945.htm",
+      "date": "2027-01-02T05:49:30+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "机器人与无人机",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-a59719fd70218d96",
+      "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
+      "url": "https://www.ithome.com/1/050/942.htm",
+      "date": "2027-01-02T05:16:35+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-cc2cf51a420974d2",
+      "title": "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才",
+      "url": "https://www.ithome.com/1/050/939.htm",
+      "date": "2027-01-02T05:08:56+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-ff6680fbab307b8f",
+      "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+      "url": "https://www.ithome.com/1/050/931.htm",
+      "date": "2027-01-02T04:05:36+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-1fed30412862d47c",
+      "title": "文石 Leaf5+ 电纸书新增“暮山紫”配色发售：Carta 1300 黑白墨水屏面板，1899 元",
+      "url": "https://www.ithome.com/1/050/887.htm",
+      "date": "2027-01-02T03:18:39+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "学习硬件",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-5d6760af79d8307e",
+      "title": "2012 年开发至今：《上古卷轴 5》Skyblivion 大型游戏模组 3 月 20 日正式发布，用五代引擎重制四代体验",
+      "url": "https://www.ithome.com/1/050/872.htm",
+      "date": "2027-01-02T01:51:58+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
+    {
+      "id": "rss-0166381da058abf7",
+      "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
+      "url": "https://www.ithome.com/1/050/859.htm",
+      "date": "2027-01-02T00:32:01+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "端侧 AI 与芯片",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T06:12:21.922445+00:00"
+    },
     {
       "id": "rss-ab5f92775876bede",
       "title": "消息称三星淘汰旧款 P-Die DDR5 内存产品：最后一批样品 3 月完成出货、新一代 Q-Die 接棒",
@@ -4789,90 +4873,6 @@
       "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
-    },
-    {
-      "id": "rss-85908ea36a8e4dfc",
-      "title": "Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs",
-      "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
-      "date": "2026-12-14T10:35:00+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-456084ab9fbaa221",
-      "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649",
-      "url": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
-      "date": "2026-12-14T10:20:19+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "制造与创作",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-08ec37d3aae93121",
-      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
-      "url": "https://www.ithome.com/1/041/679.htm",
-      "date": "2026-12-14T10:04:59+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-b3079076dae35460",
-      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
-      "url": "https://www.ithome.com/1/041/665.htm",
-      "date": "2026-12-14T09:44:03+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "机器人与无人机",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-0706ecd87294aaa5",
-      "title": "黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市",
-      "url": "https://www.ithome.com/1/041/646.htm",
-      "date": "2026-12-14T09:31:51+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-249f14b480b1b5da",
-      "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
-      "url": "https://www.ithome.com/1/041/643.htm",
-      "date": "2026-12-14T09:25:45+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
-    },
-    {
-      "id": "rss-62c81166e312ec7a",
-      "title": "消息称三星电子开发高速型 V8 / V9 NAND：升级外围电路，改进数据吞吐",
-      "url": "https://www.ithome.com/1/041/623.htm",
-      "date": "2026-12-14T08:14:12+00:00",
-      "sourceId": "ithome",
-      "source": "IT之家",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T10:37:29.117749+00:00"
     }
   ]
 }
