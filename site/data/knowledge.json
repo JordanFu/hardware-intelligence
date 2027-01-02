@@ -478,37 +478,68 @@
       "updatedAt": "2027-01-02T00:40:40.632325+00:00"
     },
     "track-5": {
-      "attemptedAt": "2026-12-31T00:44:06.003419+00:00",
+      "attemptedAt": "2027-01-02T11:24:05.052326+00:00",
       "status": "partial",
-      "assessment": "英国产品安全报告追溯到随箱适配器的输入输出绝缘问题，记录的是边境拒绝进口并销毁。成品放行应覆盖实际装箱的附件版本。",
+      "assessment": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。",
       "gaps": [
-        "包装核验来源受阻，尚未复核全部工序指标。"
+        "未复核所有模组的试产和法规限制。"
       ],
       "reviewedFields": [
         "chain",
-        "constraint"
+        "constraint",
+        "metrics",
+        "team"
       ],
       "evidence": [
         {
-          "itemId": "m28-adapter",
-          "title": "随箱适配器出了问题，为什么整套工具在英国边境被拒？",
+          "itemId": "bambu-quality",
+          "title": "历史案例：拓竹如何把客户问题反馈到制造与设计",
           "facts": [
             {
-              "claim": "通报指出随货的技术文件与实物无法建立对应。",
-              "sourceUrl": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-              "locator": "Hazard / Corrective action"
+              "claim": "2023 年公司披露增加客服人员，目标是缩短支持等待。",
+              "sourceUrl": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "locator": "正文定位：历史案例：拓竹如何把客户问题反馈到制造与设计"
+            },
+            {
+              "claim": "公司披露针对运输损伤调整包装及打印机结构。",
+              "sourceUrl": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "locator": "正文 Z-axis related issues 小节"
             }
           ],
-          "boundary": "英国通报针对特定批货。迁移示例不代表任何学习设备使用相同部件或存在相同缺陷。",
+          "boundary": "2023 年历史披露，不代表 2026 年组织或质量水平；没有可比结果，保留零效果结论。",
           "sources": [
             {
-              "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-              "publisherGroup": "英国 OPSS",
-              "name": "英国 OPSS",
-              "publishedAt": "2026-11-27",
+              "name": "Bambu Lab 官方",
+              "url": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "publishedAt": "2023-02-23T00:00:00Z",
+              "publisherGroup": "Bambu Lab",
               "role": "official",
-              "textHash": "6c1eca032fa565dd267107244b4458c080c9eb71c33b28c7709133e4ac685de7",
-              "readAt": "2026-11-28T00:47:09.158146+00:00",
+              "textHash": "bf9e90d4b7038f1f4d72fcc8fbc3ba2d76f04713a19107f4e3276cf7811f7118",
+              "readAt": "2026-11-05T10:27:56.463255+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "bambu-service",
+          "title": "拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修",
+          "facts": [
+            {
+              "claim": "官方将问题关联到 2026 年 5—7 月生产批次，并称确切受影响数量尚不确定。",
+              "sourceUrl": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "locator": "正文定位：拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修"
+            }
+          ],
+          "boundary": "官方说明与用户讨论分开：不采信论坛回帖作为官方结论；缺少实际替换完成率、故障率分母与长期结果。",
+          "sources": [
+            {
+              "name": "Bambu Lab 官方",
+              "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "publishedAt": "2026-10-27T07:05:00Z",
+              "publisherGroup": "Bambu Lab",
+              "role": "official",
+              "textHash": "1b0a1cbcb271b1a1ae9b359073cb826ff53960c8e70588c1452f12bc0f63e5f8",
+              "readAt": "2026-11-05T10:27:57.891947+00:00",
               "coverage": "body"
             }
           ]
@@ -516,14 +547,21 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m28-adapter",
-          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253",
-          "checkedAt": "2026-12-31T00:42:23.126968+00:00",
+          "itemId": "bambu-quality",
+          "url": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+          "checkedAt": "2027-01-02T11:22:20.299698+00:00",
           "state": "body",
-          "note": "英国产品安全报告追溯到随箱适配器的输入输出绝缘问题，记录的是边境拒绝进口并销毁。成品放行应覆盖实际装箱的附件版本。"
+          "note": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。"
+        },
+        {
+          "itemId": "bambu-service",
+          "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+          "checkedAt": "2027-01-02T11:22:19.984377+00:00",
+          "state": "body",
+          "note": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。"
         }
       ],
-      "reviewedAt": "2026-12-31T00:44:06.003419+00:00",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
       "patch": {
         "constraint": "成本、质量、交期、维修和供货风险；互联设备另需检查设备、应用、云的协同安全与退出时的数据处理。 混合工艺还需同时检查区域边界衔接、路径避让和切换开销，界面步骤减少不能掩盖质量约束。 试寄可以先检验结构与包装；是否扩大生产还要权衡反馈覆盖、工厂日历及继续等待的代价。 装箱称重可筛查缺件；重量相近的不同附件仍须按型号和版本核对。验证随箱组合时，用实物上的主机和附件标识反查文件。",
         "team": "产品、系统工程、制造、采购、质量、法规与售后。研究外协时另核技术文件提供方、参数变更权、驻厂支持与验收记录；公司之间的边界不能由生产地点直接推断。 小猿历史岗位把测试用例、模块到整机定位、设计评审和试产整改列为同一岗位可参与的环节。责任接口要用项目记录另行确认。 采购提供替换料号，质量核对可用的证明和实物，包装核对实际装箱组合。整机与附件配套验收时保留可反查的记录。",
@@ -665,9 +703,20 @@
             "m29-jb"
           ],
           "updatedAt": "2026-11-30T10:43:36.647592+00:00"
+        },
+        {
+          "id": "feeder-shipment-install",
+          "title": "替换件寄出了，有多少台设备完成修复？",
+          "learning": "拓竹在 2026 年 10 月的公告中说明，部分送料器润滑覆盖不足。公司面向相关批次寄出替换件，允许用户收货后按磨损情况决定是否更换。",
+          "application": "若学习硬件采用用户可自行更换的配件，质量团队先按序列号确定覆盖范围，物流按包裹统计签收，客服按设备区分已换装并通过自检、暂不更换、结果未知。每台可有多件，不能用发件数除以设备数估算修复率。",
+          "boundary": "这是对可选换件的研究建议。公告未给出实际换装率，涉及强制停用的安全事件须遵循对应公告。",
+          "itemIds": [
+            "bambu-service"
+          ],
+          "updatedAt": "2027-01-02T11:24:05.052326+00:00"
         }
       ],
-      "updatedAt": "2026-11-30T10:43:36.647592+00:00"
+      "updatedAt": "2027-01-02T11:24:05.052326+00:00"
     },
     "chain-1": {
       "attemptedAt": "2027-01-01T00:44:30.804853+00:00",
@@ -1740,52 +1789,83 @@
       "updatedAt": "2026-11-29T10:46:57.768274+00:00"
     },
     "chain-8": {
-      "attemptedAt": "2026-12-31T10:43:29.103407+00:00",
+      "attemptedAt": "2027-01-02T11:24:05.052326+00:00",
       "status": "partial",
-      "assessment": "RAKTA 的合作备忘录将后续推进与评估通过和主管机构批准关联。联合评估与批准进入下一阶段由不同记录证明。",
+      "assessment": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。",
       "gaps": [
-        "作业帮支持页面重定向失败，学习机远程排障授权流程待复核。"
+        "岗位授予的预算权限和实际工作负担缺少独立记录。"
       ],
       "reviewedFields": [
+        "exercise",
         "flow",
+        "pitfall",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "m28-rak",
-          "title": "曹操出行签署拉斯海马备忘录，谁决定车辆能否进入试点？",
+          "itemId": "li-auto-pdt-pct-product-line",
+          "title": "理想的 PDT 与 PCT 怎样围绕同一款车做取舍",
           "facts": [
             {
-              "claim": "主管部门说明拟按已批准的五阶段方法评估。",
-              "sourceUrl": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
-              "locator": "备忘录目标与方法段"
+              "claim": "MEGA 的开发、商业和供应团队分别吸收不同职能的代表。",
+              "sourceUrl": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "locator": "MEGA 组队实例段"
             },
             {
-              "claim": "报道补充拟议的车辆运营和维护职责。",
-              "sourceUrl": "https://www.ithome.com/1/033/596.htm",
-              "locator": "双方工作安排段"
+              "claim": "受访负责人以续航举例，描述车型与电动平台共同确定目标。",
+              "sourceUrl": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "locator": "车型与平台协作段"
+            },
+            {
+              "claim": "报道回顾车型开发和商业团队在 2024 年合并，并在 2026 年披露部分产品定义团队拟调整。",
+              "sourceUrl": "https://www.36kr.com/p/3877919172047111",
+              "locator": "产品线沿革与调整动向段"
             }
           ],
-          "boundary": "公开材料没有该车型的阶段通过记录、载客准入结果或商业运营量。",
+          "boundary": "依据媒体采访与历史报道。具体签字权限、绩效权重、调整后的决策耗时和商业成效均缺少可比较数据。",
           "sources": [
             {
-              "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
-              "publisherGroup": "拉斯海马交通管理局",
-              "name": "拉斯海马交通管理局",
-              "publishedAt": "2026-11-26",
-              "role": "official",
-              "textHash": "e79a654ca2100c22365d8bfe6d0286beab5dcabec7444274fb44912e7a96d921",
-              "readAt": "2026-11-28T00:45:12.505156+00:00",
+              "url": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "publisherGroup": "晚点 Auto",
+              "name": "晚点 Auto 原创报道（新浪刊载）",
+              "publishedAt": "2024-04-17",
+              "role": "media",
+              "textHash": "c6aa44493505970be42b191166307e294325e82c9a0d4de80f3cae97f0c1ba88",
+              "readAt": "2026-11-18T01:48:49.826902+00:00",
               "coverage": "body"
             },
             {
-              "url": "https://www.ithome.com/1/033/596.htm",
-              "publisherGroup": "IT之家",
-              "name": "IT之家",
-              "publishedAt": "2026-11-27T08:57:35+00:00",
+              "url": "https://www.36kr.com/p/3877919172047111",
+              "publisherGroup": "36氪",
+              "name": "36氪汽车 · 肖漫",
+              "publishedAt": "2026-07-03",
               "role": "media",
-              "textHash": "3341d66d3d3df23018bd586f21d5bf15a5ac7b1d5f2402678564ee12173eb212",
-              "readAt": "2026-11-28T00:44:27.485836+00:00",
+              "textHash": "528422366fee17a17ae9d847d00b162da9510b6e9f36d33678d1946e566ca015",
+              "readAt": "2026-11-18T01:48:50.283661+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "bambu-service",
+          "title": "拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修",
+          "facts": [
+            {
+              "claim": "官方将问题关联到 2026 年 5—7 月生产批次，并称确切受影响数量尚不确定。",
+              "sourceUrl": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "locator": "正文定位：拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修"
+            }
+          ],
+          "boundary": "官方说明与用户讨论分开：不采信论坛回帖作为官方结论；缺少实际替换完成率、故障率分母与长期结果。",
+          "sources": [
+            {
+              "name": "Bambu Lab 官方",
+              "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "publishedAt": "2026-10-27T07:05:00Z",
+              "publisherGroup": "Bambu Lab",
+              "role": "official",
+              "textHash": "1b0a1cbcb271b1a1ae9b359073cb826ff53960c8e70588c1452f12bc0f63e5f8",
+              "readAt": "2026-11-05T10:27:57.891947+00:00",
               "coverage": "body"
             }
           ]
@@ -1793,14 +1873,21 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "m28-rak",
-          "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/",
+          "itemId": "li-auto-pdt-pct-product-line",
+          "url": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+          "checkedAt": "2027-01-02T11:22:19.152891+00:00",
           "state": "body",
-          "checkedAt": "2026-12-31T10:40:50.085968+00:00",
-          "note": "RAKTA 的合作备忘录将后续推进与评估通过和主管机构批准关联。联合评估与批准进入下一阶段由不同记录证明。"
+          "note": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。"
+        },
+        {
+          "itemId": "bambu-service",
+          "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+          "checkedAt": "2027-01-02T11:22:19.984377+00:00",
+          "state": "body",
+          "note": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。"
         }
       ],
-      "reviewedAt": "2026-12-31T10:43:29.103407+00:00",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
       "patch": {
         "team": "经营、产品线与专业职能明确谁决策、谁提供证据、谁对交付负责。 科沃斯岗位样本把退市纳入产品线职责，追觅索引把团队建设、资源协调与经营指标并列；研究时需进一步查明这些责任对应的预算、授权和跨部门接口。 按一次具体物料变更区分寻源、核价、研发样品签收、样品验证和降本核算。供应商管理岗承担样品交付，最终验证与量产放行权需要单独查项目记录。 新品牌可以独立运营产品与社区、逐步建立研发预算，同时沿用母公司技术及售后。核实分工时把已经单列、正在调整和继续共用的能力分开标记。 客服负责检测、跟进和远程指导，并不足以确认其拥有换机、返修或质量放行权。应核对授权和交接记录。 试点分开记录设备提供方、当地运营方、准入评估方，以及每一阶段的放行文件。 华为寄修由服务中心检测和报价，用户决定是否接受。线上限时支付、拒修回寄和收货回执分别对应不同参与方；核查同一工单的记录。",
         "exercise": "为一个跨团队取舍写清最终负责人、异议处理、所需证据和复盘窗口。 从一个新品上线或老产品退出案例，分别列出产品、制造、渠道与服务的交付物，核实谁能调配资源，谁承担未解决的用户问题。 选一个共用固件缺陷，沿品牌反馈、技术排期、用户通知和售后关闭追踪一遍；取一张真实问题单核对有权改优先级的人。 拆解一款学习设备的毛利变化，先固定型号和比较期间。让采购核实器件成本进入哪一批产品，让渠道核实实际净售价，再由经营核对机型组合。 用一张学习机故障工单，分别填写谁接单、谁检测、谁能批准换件、谁确认恢复使用。对照职责正文，在缺失处保留待确认。",
@@ -2311,52 +2398,38 @@
       "updatedAt": "2026-12-31T00:44:06.003419+00:00"
     },
     "track-0": {
-      "attemptedAt": "2026-12-31T10:43:29.103407+00:00",
+      "attemptedAt": "2027-01-02T11:24:05.052326+00:00",
       "status": "partial",
-      "assessment": "官方平台确认国标实施日期。报道所称跨品牌交换号码和昵称，不足以证明消息、群聊和所有设备组合都可用。",
+      "assessment": "华为手表双手机通话要求配套应用与服务满足版本条件。研发和门店复测时按版本组合记录实际接听成功次数和总尝试次数。",
       "gaps": [
-        "未核验标准具体条文全文，各型号的互通范围、权限和版本仍待实测。"
+        "眼镜召回材料 e23-inmoweb 访问返回403，未复核光学、续航和退货口径。"
       ],
       "reviewedFields": [
         "constraint",
+        "metrics",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "d31-a31070347c083b92",
-          "title": "儿童手表国标明天实施，跨品牌交换号码能否承诺为「互加好友」？",
+          "itemId": "d29-1378f8ad48f42d3d",
+          "title": "一块手表接两部手机，测试时要核对哪些版本？",
           "facts": [
             {
-              "claim": "实施日期为 2027 年 1 月 1 日。",
-              "sourceUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BE01E81598A96AF64B885B0FED3B2DFB",
-              "locator": "实施日期栏"
-            },
-            {
-              "claim": "媒体报道所指的跨品牌交换字段为电话号码和昵称。",
-              "sourceUrl": "https://www.ithome.com/1/050/161.htm",
-              "locator": "报道末段"
+              "claim": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。",
+              "sourceUrl": "https://www.ithome.com/1/048/635.htm",
+              "locator": "正文相关段落"
             }
           ],
-          "boundary": "官方页面核实了标准号及日期。交换字段来自报道，未取得正式条文全文。测试方案为研究建议，具体品牌兼容性未知。",
+          "boundary": "据用户反馈及更新说明整理，实际推送分批进行。职责安排为研究推演，儿童手表适配范围另核。",
           "sources": [
             {
               "name": "IT之家",
-              "url": "https://www.ithome.com/1/050/161.htm",
-              "publishedAt": "2026-12-31T03:02:54+00:00",
-              "publisherGroup": "央视新闻",
+              "url": "https://www.ithome.com/1/048/635.htm",
+              "publishedAt": "2026-12-28T09:55:32+00:00",
+              "publisherGroup": "IT之家",
               "role": "media",
-              "textHash": "e04d109c8fbba223b1a8b46fa6d793de24618b59ba479dde247247e59d7efc8f",
-              "readAt": "2026-12-31T10:39:41.224524+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BE01E81598A96AF64B885B0FED3B2DFB",
-              "name": "国家标准全文公开系统 · GB 46859-2025",
-              "publishedAt": "2025-12-02",
-              "role": "official",
-              "publisherGroup": "国家标准化管理委员会",
-              "textHash": "80f7a0c2d89a74cbb0e43d423415ce62be116fcc9839bbe41cd7cbebee19cd64",
-              "readAt": "2026-12-31T10:40:35.795142+00:00",
+              "textHash": "eb8c231077a344a37e6978d65645c8f7d8f616b4d230ef14167c7a212acb8be0",
+              "readAt": "2026-12-29T00:42:43.731292+00:00",
               "coverage": "body"
             }
           ]
@@ -2364,21 +2437,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "d31-a31070347c083b92",
-          "url": "https://www.ithome.com/1/050/161.htm",
+          "itemId": "d29-1378f8ad48f42d3d",
+          "url": "https://www.ithome.com/1/048/635.htm",
+          "checkedAt": "2027-01-02T11:22:19.062442+00:00",
           "state": "body",
-          "checkedAt": "2026-12-31T10:39:41.224524+00:00",
-          "note": "官方平台确认国标实施日期。报道所称跨品牌交换号码和昵称，不足以证明消息、群聊和所有设备组合都可用。"
-        },
-        {
-          "itemId": "d31-a31070347c083b92",
-          "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BE01E81598A96AF64B885B0FED3B2DFB",
-          "state": "index",
-          "checkedAt": "2026-12-31T10:40:35.795142+00:00",
-          "note": "标准信息页面只核实标准编号与日期。"
+          "note": "华为手表双手机通话要求配套应用与服务满足版本条件。研发和门店复测时按版本组合记录实际接听成功次数和总尝试次数。"
         }
       ],
-      "reviewedAt": "2026-12-31T10:43:29.103407+00:00",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
       "patch": {
         "examples": "Meta、Apple、Samsung、雷鸟；本轮新增 XREAL 作为渠道与服务研究对象，不构成排名。",
         "constraint": "佩戴舒适度、续航、隐私和持续使用 离线能力需按字幕、翻译等具体任务核验手机依赖、App 版本和预下载资源；不能仅凭“离线”断言数据不出端。 记录功能还应分别核对音频、转写、摘要与标签：雷鸟Life Log声明不存原始音频，但仍保留文字，不能据此推断没有个人数据留存。 儿童手表的远程规则需观察表端状态。华为上课禁用排查先核对时段与节假日，再核网络并可更换管理员。 穿戴产品的热风险会随应用负载和使用时长变化。影目 AIR3 召回公告限定了受影响批次，并将长时间运行部分第三方应用与左镜腿可能过热联系起来。 对带摄像头和语音回复的眼镜，抽查模拟任务中所说的动作是否有外部执行回执，并检查旁人摄录和场景警示是否能被正确处理。 儿童手表的防护指标要回到具体机型和使用说明。记录厂商测试条件、排除的活动及磨损影响，分别回答实验室通过与家长能否在泳池使用。 按型号列明上课时保留的联系能力。SOS 呼叫结束有多种可能，支持人员还须核对接听状态。 Apple 亲子设置允许子女暂时退出课堂时间，家长会收到通知，孩子放低手腕后恢复限制。要验证例外处理，可分开检查手表状态、管理端提示和恢复时点。",
@@ -5167,6 +5233,15 @@
           "reason": "补充回执丢失时按原任务编号复核结果唯一性的验收方法。"
         }
       ]
+    },
+    {
+      "completedAt": "2027-01-02T11:24:05.052326+00:00",
+      "reviewedNodes": [
+        "track-5",
+        "chain-8",
+        "track-0"
+      ],
+      "decisions": []
     }
   ],
   "history": [
@@ -33081,6 +33156,262 @@
           "checkedAt": "2027-01-02T00:38:13.752315+00:00",
           "state": "body",
           "note": "媒体转述重启和等待步骤，仅有部分恢复反馈。客服在连接恢复后仍需确认原任务是否完成。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-5",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
+      "status": "partial",
+      "assessment": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。",
+      "gaps": [
+        "未复核所有模组的试产和法规限制。"
+      ],
+      "reviewedFields": [
+        "chain",
+        "constraint",
+        "metrics",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "feeder-shipment-install",
+            "title": "替换件寄出了，有多少台设备完成修复？",
+            "learning": "拓竹在 2026 年 10 月的公告中说明，部分送料器润滑覆盖不足。公司面向相关批次寄出替换件，允许用户收货后按磨损情况决定是否更换。",
+            "application": "若学习硬件采用用户可自行更换的配件，质量团队先按序列号确定覆盖范围，物流按包裹统计签收，客服按设备区分已换装并通过自检、暂不更换、结果未知。每台可有多件，不能用发件数除以设备数估算修复率。",
+            "boundary": "这是对可选换件的研究建议。公告未给出实际换装率，涉及强制停用的安全事件须遵循对应公告。",
+            "itemIds": [
+              "bambu-service"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "bambu-quality",
+          "title": "历史案例：拓竹如何把客户问题反馈到制造与设计",
+          "facts": [
+            {
+              "claim": "2023 年公司披露增加客服人员，目标是缩短支持等待。",
+              "sourceUrl": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "locator": "正文定位：历史案例：拓竹如何把客户问题反馈到制造与设计"
+            },
+            {
+              "claim": "公司披露针对运输损伤调整包装及打印机结构。",
+              "sourceUrl": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "locator": "正文 Z-axis related issues 小节"
+            }
+          ],
+          "boundary": "2023 年历史披露，不代表 2026 年组织或质量水平；没有可比结果，保留零效果结论。",
+          "sources": [
+            {
+              "name": "Bambu Lab 官方",
+              "url": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+              "publishedAt": "2023-02-23T00:00:00Z",
+              "publisherGroup": "Bambu Lab",
+              "role": "official",
+              "textHash": "bf9e90d4b7038f1f4d72fcc8fbc3ba2d76f04713a19107f4e3276cf7811f7118",
+              "readAt": "2026-11-05T10:27:56.463255+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "bambu-service",
+          "title": "拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修",
+          "facts": [
+            {
+              "claim": "官方将问题关联到 2026 年 5—7 月生产批次，并称确切受影响数量尚不确定。",
+              "sourceUrl": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "locator": "正文定位：拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修"
+            }
+          ],
+          "boundary": "官方说明与用户讨论分开：不采信论坛回帖作为官方结论；缺少实际替换完成率、故障率分母与长期结果。",
+          "sources": [
+            {
+              "name": "Bambu Lab 官方",
+              "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "publishedAt": "2026-10-27T07:05:00Z",
+              "publisherGroup": "Bambu Lab",
+              "role": "official",
+              "textHash": "1b0a1cbcb271b1a1ae9b359073cb826ff53960c8e70588c1452f12bc0f63e5f8",
+              "readAt": "2026-11-05T10:27:57.891947+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "bambu-quality",
+          "url": "https://blog.bambulab.com/quality-assurance-and-operations-update/",
+          "checkedAt": "2027-01-02T11:22:20.299698+00:00",
+          "state": "body",
+          "note": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。"
+        },
+        {
+          "itemId": "bambu-service",
+          "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+          "checkedAt": "2027-01-02T11:22:19.984377+00:00",
+          "state": "body",
+          "note": "拓竹热床案例涉及制造、质量和物流。送料器案例按生产期安排寄件，用户可等收到后再判断是否换装。故障数、寄出数、换装数需要分别统计。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-8",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
+      "status": "partial",
+      "assessment": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。",
+      "gaps": [
+        "岗位授予的预算权限和实际工作负担缺少独立记录。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow",
+        "pitfall",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "li-auto-pdt-pct-product-line",
+          "title": "理想的 PDT 与 PCT 怎样围绕同一款车做取舍",
+          "facts": [
+            {
+              "claim": "MEGA 的开发、商业和供应团队分别吸收不同职能的代表。",
+              "sourceUrl": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "locator": "MEGA 组队实例段"
+            },
+            {
+              "claim": "受访负责人以续航举例，描述车型与电动平台共同确定目标。",
+              "sourceUrl": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "locator": "车型与平台协作段"
+            },
+            {
+              "claim": "报道回顾车型开发和商业团队在 2024 年合并，并在 2026 年披露部分产品定义团队拟调整。",
+              "sourceUrl": "https://www.36kr.com/p/3877919172047111",
+              "locator": "产品线沿革与调整动向段"
+            }
+          ],
+          "boundary": "依据媒体采访与历史报道。具体签字权限、绩效权重、调整后的决策耗时和商业成效均缺少可比较数据。",
+          "sources": [
+            {
+              "url": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+              "publisherGroup": "晚点 Auto",
+              "name": "晚点 Auto 原创报道（新浪刊载）",
+              "publishedAt": "2024-04-17",
+              "role": "media",
+              "textHash": "c6aa44493505970be42b191166307e294325e82c9a0d4de80f3cae97f0c1ba88",
+              "readAt": "2026-11-18T01:48:49.826902+00:00",
+              "coverage": "body"
+            },
+            {
+              "url": "https://www.36kr.com/p/3877919172047111",
+              "publisherGroup": "36氪",
+              "name": "36氪汽车 · 肖漫",
+              "publishedAt": "2026-07-03",
+              "role": "media",
+              "textHash": "528422366fee17a17ae9d847d00b162da9510b6e9f36d33678d1946e566ca015",
+              "readAt": "2026-11-18T01:48:50.283661+00:00",
+              "coverage": "body"
+            }
+          ]
+        },
+        {
+          "itemId": "bambu-service",
+          "title": "拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修",
+          "facts": [
+            {
+              "claim": "官方将问题关联到 2026 年 5—7 月生产批次，并称确切受影响数量尚不确定。",
+              "sourceUrl": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "locator": "正文定位：拓竹 AMS 2 Pro 服务计划：从生产批次追到替换与保修"
+            }
+          ],
+          "boundary": "官方说明与用户讨论分开：不采信论坛回帖作为官方结论；缺少实际替换完成率、故障率分母与长期结果。",
+          "sources": [
+            {
+              "name": "Bambu Lab 官方",
+              "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+              "publishedAt": "2026-10-27T07:05:00Z",
+              "publisherGroup": "Bambu Lab",
+              "role": "official",
+              "textHash": "1b0a1cbcb271b1a1ae9b359073cb826ff53960c8e70588c1452f12bc0f63e5f8",
+              "readAt": "2026-11-05T10:27:57.891947+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "li-auto-pdt-pct-product-line",
+          "url": "https://k.sina.com.cn/article_7294209083_1b2c4cc3b00101gcpi.html",
+          "checkedAt": "2027-01-02T11:22:19.152891+00:00",
+          "state": "body",
+          "note": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。"
+        },
+        {
+          "itemId": "bambu-service",
+          "url": "https://forum.bambulab.com/t/service-notice-for-ams-2-pro-feeder-unit/261618",
+          "checkedAt": "2027-01-02T11:22:19.984377+00:00",
+          "state": "body",
+          "note": "理想案例把车型商业目标交给开发和商业团队共同承担。用批次补救作练习时，应区分谁批准费用、谁发件、谁核对换装。共同目标无法证明个人审批权限。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-0",
+      "reviewedAt": "2027-01-02T11:24:05.052326+00:00",
+      "status": "partial",
+      "assessment": "华为手表双手机通话要求配套应用与服务满足版本条件。研发和门店复测时按版本组合记录实际接听成功次数和总尝试次数。",
+      "gaps": [
+        "眼镜召回材料 e23-inmoweb 访问返回403，未复核光学、续航和退货口径。"
+      ],
+      "reviewedFields": [
+        "constraint",
+        "metrics",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d29-1378f8ad48f42d3d",
+          "title": "一块手表接两部手机，测试时要核对哪些版本？",
+          "facts": [
+            {
+              "claim": "据 IT之家转录的华为 WATCH 6 更新说明，双手机通话管理要求运动健康应用及服务均达到 17.0.10.300 或以上。",
+              "sourceUrl": "https://www.ithome.com/1/048/635.htm",
+              "locator": "正文相关段落"
+            }
+          ],
+          "boundary": "据用户反馈及更新说明整理，实际推送分批进行。职责安排为研究推演，儿童手表适配范围另核。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/635.htm",
+              "publishedAt": "2026-12-28T09:55:32+00:00",
+              "publisherGroup": "IT之家",
+              "role": "media",
+              "textHash": "eb8c231077a344a37e6978d65645c8f7d8f616b4d230ef14167c7a212acb8be0",
+              "readAt": "2026-12-29T00:42:43.731292+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d29-1378f8ad48f42d3d",
+          "url": "https://www.ithome.com/1/048/635.htm",
+          "checkedAt": "2027-01-02T11:22:19.062442+00:00",
+          "state": "body",
+          "note": "华为手表双手机通话要求配套应用与服务满足版本条件。研发和门店复测时按版本组合记录实际接听成功次数和总尝试次数。"
         }
       ]
     }

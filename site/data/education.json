@@ -795,7 +795,7 @@
         }
       ],
       "updatedAt": "2026-11-24T00:50:43.175847+00:00",
-      "reviewedAt": "2026-12-27T10:37:36.606058+00:00",
+      "reviewedAt": "2027-01-02T11:23:29.459882+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -848,7 +848,7 @@
         }
       ],
       "updatedAt": "2026-11-20T00:43:29.502492+00:00",
-      "reviewedAt": "2026-12-31T10:43:07.402014+00:00",
+      "reviewedAt": "2027-01-02T11:23:29.459882+00:00",
       "lastReviewStatus": "reviewed"
     },
     {
@@ -9948,6 +9948,45 @@
           "note": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。"
         }
       ]
+    },
+    {
+      "completedAt": "2027-01-02T11:23:29.459882+00:00",
+      "summary": "复核文石阅读、手写笔记迁移条件与掌阅历史固件说明，未确认新版本变化。",
+      "checks": [
+        {
+          "company": "文石 BOOX",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "文石帮助 · 阅读数据同步和备份",
+          "url": "https://help.boox.com/fa5fa/f733d/56960",
+          "checkedAt": "2027-01-02T11:22:51.726420+00:00",
+          "state": "body",
+          "note": "文石区分阅读数据和笔记同步，核对账号、服务器和书籍目录。英文说明不能覆盖所有国行型号。"
+        },
+        {
+          "company": "文石 BOOX",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "文石帮助 · 手写笔记同步",
+          "url": "https://help.boox.com/653d4/f3f2e/affe8",
+          "checkedAt": "2027-01-02T11:22:51.870481+00:00",
+          "state": "body",
+          "note": "文石区分阅读数据和笔记同步，核对账号、服务器和书籍目录。英文说明不能覆盖所有国行型号。"
+        },
+        {
+          "company": "掌阅",
+          "categoryIds": [
+            "reader"
+          ],
+          "name": "IT之家整理掌阅 SmartOS 2.4 更新说明",
+          "url": "https://m.ithome.com/html/811360.htm",
+          "checkedAt": "2027-01-02T11:22:50.990489+00:00",
+          "state": "body",
+          "note": "历史报道仅说明 SmartOS 2.4 的快刷和第三方应用按键翻页，无法确认所有机型当前支持范围。"
+        }
+      ]
     }
   ],
   "history": [
@@ -16018,6 +16057,20 @@
       "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
       "status": "reviewed",
       "assessment": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。",
+      "changes": {}
+    },
+    {
+      "profileId": "boox-reading-workflow",
+      "reviewedAt": "2027-01-02T11:23:29.459882+00:00",
+      "status": "reviewed",
+      "assessment": "文石区分阅读数据和笔记同步，核对账号、服务器和书籍目录。英文说明不能覆盖所有国行型号。",
+      "changes": {}
+    },
+    {
+      "profileId": "ireader-smartos",
+      "reviewedAt": "2027-01-02T11:23:29.459882+00:00",
+      "status": "reviewed",
+      "assessment": "历史报道仅说明 SmartOS 2.4 的快刷和第三方应用按键翻页，无法确认所有机型当前支持范围。",
       "changes": {}
     }
   ],
