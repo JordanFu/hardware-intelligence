@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-  "lastSuccessfulAt": "2027-01-02T06:12:21.922445+00:00",
+  "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+  "lastSuccessfulAt": "2027-01-02T11:24:19.260864+00:00",
   "health": [
     {
       "id": "nvidia",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 18,
       "matched": 0,
       "excluded": 18,
@@ -15,8 +15,8 @@
     {
       "id": "samsung",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 50,
       "matched": 6,
       "excluded": 44,
@@ -25,8 +25,8 @@
     {
       "id": "meta",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 10,
       "matched": 1,
       "excluded": 9,
@@ -35,8 +35,8 @@
     {
       "id": "bambu",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 15,
       "matched": 15,
       "excluded": 0,
@@ -45,8 +45,8 @@
     {
       "id": "cnx",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 32,
       "matched": 11,
       "excluded": 21,
@@ -55,18 +55,18 @@
     {
       "id": "ithome",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 60,
-      "matched": 10,
-      "excluded": 50,
+      "matched": 6,
+      "excluded": 54,
       "error": null
     },
     {
       "id": "tomshardware",
       "state": "ok",
-      "checkedAt": "2027-01-02T06:12:21.922445+00:00",
-      "lastSuccessAt": "2027-01-02T06:12:21.922445+00:00",
+      "checkedAt": "2027-01-02T11:24:19.260864+00:00",
+      "lastSuccessAt": "2027-01-02T11:24:19.260864+00:00",
       "received": 50,
       "matched": 5,
       "excluded": 45,
@@ -74,6 +74,18 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-43f68805ac9e3776",
+      "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+      "url": "https://www.ithome.com/1/050/952.htm",
+      "date": "2027-01-02T06:50:03+00:00",
+      "sourceId": "ithome",
+      "source": "IT之家",
+      "tier": "媒体补充",
+      "category": "学习硬件",
+      "status": "待核验",
+      "discoveredAt": "2027-01-02T11:24:19.260864+00:00"
+    },
     {
       "id": "rss-fc15970954ec1bd3",
       "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
@@ -376,7 +388,7 @@
     },
     {
       "id": "rss-e3d8120f32ecc8a1",
-      "title": "Same Sky, Different Blueprints: When Three Makers Took Their Wildest Builds Offline",
+      "title": "Same sky, different blueprints - when three makers took their wildest builds offline",
       "url": "https://blog.bambulab.com/same-sky-different-blueprints-when-three-makers-took-their-wildest-builds-offline",
       "date": "2026-12-31T13:00:00+00:00",
       "sourceId": "bambu",
@@ -4859,18 +4871,6 @@
       "source": "IT之家",
       "tier": "媒体补充",
       "category": "可穿戴与眼镜",
-      "status": "待核验",
-      "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
-    },
-    {
-      "id": "rss-8b39ec5ba4548bb4",
-      "title": "Grab 32GB DDR5 at its lowest price since July and save $160, now $369",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/grab-32gb-ddr5-at-its-lowest-price-since-july-and-save-usd160-now-usd369-this-fast-v-color-ram-is-the-perfect-upgrade-for-your-gaming-pc-with-rgb-lighting-and-6-000-mt-s-speeds",
-      "date": "2026-12-14T10:39:28+00:00",
-      "sourceId": "tomshardware",
-      "source": "Tom's Hardware",
-      "tier": "媒体补充",
-      "category": "端侧 AI 与芯片",
       "status": "待核验",
       "discoveredAt": "2026-12-14T14:03:51.774130+00:00"
     }
