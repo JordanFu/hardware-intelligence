@@ -1,8 +1,115 @@
 {
   "schemaVersion": 1,
-  "lastCompletedAt": "2027-01-01T10:39:08.449127+00:00",
+  "lastCompletedAt": "2027-01-02T00:40:01.615047+00:00",
   "method": "Codex 初筛评分 + 逐条证据复核；非两个独立模型评分",
   "items": [
+    {
+      "id": "j02-5723f952434e113b",
+      "eventId": "j02-5723f952434e113b",
+      "developmentId": "j02-5723f952434e113b",
+      "titleZh": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
+      "originalTitle": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+      "brief": {
+        "lead": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+        "points": [
+          "用户此前报告 App 配网失败、离线，部分机身按键也无响应。",
+          "对学习机同类故障，客服可先留存失败时间和版本，分别复测本机打开课程、手机端下发任务和学习记录回传。",
+          "若只恢复在线标志，保留工单交由端侧与云端按任务编号核对，确认作业只收到一次且结果可读后再结单。"
+        ]
+      },
+      "stages": [
+        "服务与生命周期",
+        "质量与合规"
+      ],
+      "domestic": true,
+      "companies": [
+        "科沃斯"
+      ],
+      "publishedAt": "2027-01-01T12:48:57+00:00",
+      "kind": "新闻",
+      "category": "智能家居",
+      "selection": {
+        "scores": {
+          "相关性": 19,
+          "增量信息": 17,
+          "证据质量": 15,
+          "机制清晰": 16,
+          "可行动性": 17
+        },
+        "review": {
+          "decision": "pass",
+          "reason": "报道转述处理步骤，区分恢复反馈与全量修复。"
+        }
+      },
+      "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
+      "meaning": "恢复连接与完成用户任务是两项验收，分开记录可减少重复报修。",
+      "question": "恢复后离线期间的任务会漏发或重复执行吗？",
+      "eventReason": "按主体、行动与本次披露时间归组。",
+      "organization": [
+        {
+          "title": "谁能确认服务恢复？",
+          "kind": "研究问题",
+          "observation": "报道汇总了配网异常和实体按键无响应的反馈。",
+          "implication": "客服按同一任务编号保留故障前状态，端侧检查离线执行，云端核对重连后的补发和去重，最后由用户端确认结果只出现一次。",
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
+          "factIndexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "practices": [
+        {
+          "title": "重连后按原任务验收",
+          "method": "客服按同一任务编号保留故障前状态，端侧检查离线执行，云端核对重连后的补发和去重，最后由用户端确认结果只出现一次。",
+          "conditions": "适用于断网后会缓存任务的设备。",
+          "outcome": "已有部分恢复反馈，任务完整性未披露。",
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
+          "nextCheck": "恢复后离线期间的任务会漏发或重复执行吗？",
+          "stages": [
+            "服务与生命周期",
+            "质量与合规"
+          ],
+          "factIndexes": [
+            0,
+            1
+          ],
+          "evidenceLevel": "实践线索"
+        }
+      ],
+      "facts": [
+        {
+          "claim": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+          "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+          "locator": "正文相关段落"
+        },
+        {
+          "claim": "报道汇总了配网异常和实体按键无响应的反馈。",
+          "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+          "locator": "公开反馈段"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "publishedAt": "2027-01-01T12:48:57+00:00",
+          "publisherGroup": "科沃斯",
+          "role": "media",
+          "textHash": "32ec394fa21eb62052232ed8e47b3b0e557914db207029953e82b80e1a117f1c",
+          "readAt": "2027-01-02T00:38:13.752315+00:00",
+          "coverage": "body"
+        }
+      ],
+      "score": 84,
+      "selected": true,
+      "status": "AI 整理 · 未经人工核验",
+      "generatedAt": "2027-01-02T00:40:01.600538+00:00",
+      "sourceDate": "2027-01-01T12:48:57+00:00",
+      "date": "2027-01-01T12:48:57+00:00",
+      "title": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
+      "summary": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。"
+    },
     {
       "id": "j01-4cb75fa745fd50cf",
       "eventId": "j01-4cb75fa745fd50cf",
@@ -25794,6 +25901,20 @@
   ],
   "events": [
     {
+      "id": "j02-5723f952434e113b",
+      "representativeId": "j02-5723f952434e113b",
+      "itemIds": [
+        "j02-5723f952434e113b"
+      ],
+      "publisherGroups": [
+        "科沃斯"
+      ],
+      "developmentIds": [
+        "j02-5723f952434e113b"
+      ],
+      "selected": true
+    },
+    {
       "id": "j01-4cb75fa745fd50cf",
       "representativeId": "j01-4cb75fa745fd50cf",
       "itemIds": [
@@ -29815,193 +29936,6 @@
     }
   ],
   "runs": [
-    {
-      "coverage": "审读存储需求、机器人现场部署及显示组件，复查三家核心竞品官方招聘。",
-      "sourceChecks": [
-        {
-          "url": "https://www.ithome.com/1/041/190.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "制造与交付",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:43.786967+00:00",
-          "note": "创始人披露先部署真实作业的思路，报道缺少现场结果和验收阈值。",
-          "readId": "rss-e3758927cc7306c7",
-          "publishedAt": "2026-12-13T08:51:38+00:00",
-          "publisherGroup": "仙工智能",
-          "bodyReview": {
-            "decision": "pass",
-            "reason": "创始人披露先部署真实作业的思路，报道缺少现场结果和验收阈值。",
-            "anchor": "关键是把模型能力变成真实作业能力"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/041/182.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:43.790673+00:00",
-          "note": "发言属于需求判断，未披露采购承诺、产能及价格。",
-          "readId": "rss-5565b46908d1a832",
-          "publishedAt": "2026-12-13T07:56:52+00:00",
-          "publisherGroup": "BusinessKorea",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "发言属于需求判断，未披露采购承诺、产能及价格。",
-            "anchor": "预测 AI 与存储半导体需求均将保持强劲"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/041/194.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "制造与交付"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:43.793842+00:00",
-          "note": "展示计划披露软件控制的思路，缺少量产和可靠性证据。",
-          "readId": "rss-1d7a6ae5bb77a611",
-          "publishedAt": "2026-12-13T09:03:59+00:00",
-          "publisherGroup": "LG Display",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "展示计划披露软件控制的思路，缺少量产和可靠性证据。",
-            "anchor": "无需增加额外硬件组件"
-          }
-        },
-        {
-          "url": "https://www.ithome.com/1/041/020.htm",
-          "company": null,
-          "name": "IT之家",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:43.809896+00:00",
-          "note": "会议观点已在上一期审读，本次复核消费级预测边界。",
-          "readId": "rss-b25f8fcccfe7dab0",
-          "publishedAt": "2026-12-12T10:28:43+00:00",
-          "publisherGroup": "闪迪",
-          "bodyReview": {
-            "decision": "hold",
-            "reason": "会议观点已在上一期审读，本次复核消费级预测边界。",
-            "anchor": "闪存比特需求将持平或小幅下降"
-          }
-        },
-        {
-          "url": "https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04",
-          "company": null,
-          "name": "UP WCL Review – A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04",
-          "purpose": "news",
-          "stages": [
-            "供应链与采购"
-          ],
-          "state": "error",
-          "checkedAt": "2026-12-14T00:38:11.877577+00:00",
-          "note": "公开正文连接超时，本轮未纳入审读。"
-        },
-        {
-          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
-          "company": "科大讯飞",
-          "name": "AI研究院-数学教研员（小初）-合肥",
-          "purpose": "recruitment",
-          "stages": [
-            "需求与规划",
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:48.121265+00:00",
-          "note": "同一岗位ID当前正文与11月12日观察版本存在实质变化，实际修改时间未披露；不能据文字删除推断职责取消、团队合并或扩缩编。标题与正文的学段边界待核，学习机归属、人数、汇报线及成效未知。"
-        },
-        {
-          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
-          "company": "猿辅导（小猿）",
-          "name": "算法实习生-多模态文档理解",
-          "purpose": "recruitment",
-          "stages": [
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:48.653100+00:00",
-          "note": "基础研发部教育OCR能力，未说明专属学习机；仅为公开职责基线，首次收录不等于新增岗位，页面可见不保证仍在招；人数、汇报线及实际成效未知。"
-        },
-        {
-          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
-          "company": "作业帮",
-          "name": "题库教研（D111300）",
-          "purpose": "recruitment",
-          "stages": [
-            "需求与规划",
-            "研发与系统",
-            "质量与合规"
-          ],
-          "state": "read",
-          "checkedAt": "2026-12-14T00:37:49.371402+00:00",
-          "note": "实习岗位正文为教育内容参考，未证明学习机归属；学段和地点表述存在不一致，需向招聘方核实。不同岗位ID之间不视为替岗，首次收录不等于新增编制，人数、工作量及实际权限未知。"
-        }
-      ],
-      "failedSources": [
-        "https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04",
-        "公开正文连接超时，本轮未纳入审读。"
-      ],
-      "knownGaps": [
-        "消费级 NAND 预测缺同料号合同价格、验证周期和交付数据。",
-        "机器人部署资料尚缺客户验收门槛、停线退出条件和责任归属。",
-        "暂未核实内存案新裁判或出口限制的实质变化。",
-        "近期新闻正文审读 3/6"
-      ],
-      "coverageCheck": {
-        "newsResearch": {
-          "passed": false,
-          "bodyCount": 3,
-          "publisherGroups": [
-            "BusinessKorea",
-            "仙工智能",
-            "闪迪"
-          ],
-          "requiredBodies": 6,
-          "requiredPublisherGroups": 3
-        },
-        "passed": false,
-        "companies": [
-          "作业帮",
-          "猿辅导（小猿）",
-          "科大讯飞"
-        ],
-        "stages": [
-          "供应链与采购",
-          "制造与交付",
-          "质量与合规",
-          "需求与规划"
-        ],
-        "recruitmentCompanies": [
-          "作业帮",
-          "猿辅导（小猿）",
-          "科大讯飞"
-        ],
-        "gaps": [
-          "近期新闻正文审读 3/6"
-        ],
-        "usableSources": 7
-      },
-      "successfulScan": true,
-      "completedAt": "2026-12-14T00:38:29.827057+00:00",
-      "reviewedCount": 1,
-      "selectedCount": 1
-    },
     {
       "revisionReason": "重试后读到华为定制 HBM、联想手表和传音平板正文，补记筛选和证据边界。",
       "coverage": "审读存储需求、机器人现场部署及显示组件，复查三家核心竞品官方招聘。",
@@ -39703,6 +39637,412 @@
       },
       "successfulScan": true,
       "completedAt": "2027-01-01T10:39:08.449127+00:00",
+      "reviewedCount": 1,
+      "selectedCount": 1
+    },
+    {
+      "coverage": "核查存储报价和换代线索、扫地机离线恢复、零售与学习硬件服务。",
+      "sourceChecks": [
+        {
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "company": "科沃斯",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "服务与生命周期",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.752315+00:00",
+          "note": "报道转述处理步骤，区分恢复反馈与全量修复。",
+          "readId": "rss-5723f952434e113b",
+          "publishedAt": "2027-01-01T12:48:57+00:00",
+          "publisherGroup": "科沃斯",
+          "bodyReview": {
+            "decision": "pass",
+            "reason": "报道转述处理步骤，区分恢复反馈与全量修复。",
+            "anchor": "将地宝放置于网络信号良好区域"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/811.htm",
+          "company": "科沃斯",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "服务与生命周期"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.763207+00:00",
+          "note": "与晚间解决方案属同一事件，合并呈现。",
+          "readId": "rss-c5117e586497f6d6",
+          "publishedAt": "2027-01-01T11:24:59+00:00",
+          "publisherGroup": "科沃斯",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "与晚间解决方案属同一事件，合并呈现。",
+            "anchor": "科沃斯扫地机器人长时间离线"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/852.htm",
+          "company": "三星",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:39:23.810607+00:00",
+          "note": "未见原厂停产通知和对应料号，不据此启动替换。",
+          "readId": "rss-ab5f92775876bede",
+          "publishedAt": "2027-01-01T23:31:02+00:00",
+          "publisherGroup": "Wccftech",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "未见原厂停产通知和对应料号，不据此启动替换。",
+            "anchor": "一份在社交平台上流传的备忘录"
+          }
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+          "company": null,
+          "name": "Tom's Hardware",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:14.900646+00:00",
+          "note": "与已收录集邦季度展望重合，未见采购落地价格。",
+          "readId": "rss-e5b58d2d0cc2cb9f",
+          "publishedAt": "2027-01-01T13:40:00+00:00",
+          "publisherGroup": "TrendForce",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "与已收录集邦季度展望重合，未见采购落地价格。",
+            "anchor": "Contract prices of client drives are set to decline"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/845.htm",
+          "company": "AMD",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.745669+00:00",
+          "note": "日本渠道访谈不代表国内具体产品供货期限。",
+          "readId": "rss-9908fa81e3c83885",
+          "publishedAt": "2027-01-01T15:44:37+00:00",
+          "publisherGroup": "AKIBA PC Hotline!",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "日本渠道访谈不代表国内具体产品供货期限。",
+            "anchor": "继续延长 AM4 平台支持"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/806.htm",
+          "company": "原道",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "渠道与销售"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.759648+00:00",
+          "note": "购买链接与正文开售月份不一致，暂缓采用。",
+          "readId": "rss-263dc002ca9c7813",
+          "publishedAt": "2027-01-01T10:56:25+00:00",
+          "publisherGroup": "原道",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "购买链接与正文开售月份不一致，暂缓采用。",
+            "anchor": "支持左右声道智能切换"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/771.htm",
+          "company": "AMD",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.770401+00:00",
+          "note": "未取得驱动原始更新记录，不外推新品发布时间。",
+          "readId": "rss-934d01bb844c5077",
+          "publishedAt": "2027-01-01T07:14:57+00:00",
+          "publisherGroup": "AMD",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "未取得驱动原始更新记录，不外推新品发布时间。",
+            "anchor": "覆盖 AM4、AM5 平"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/818.htm",
+          "company": "联想",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.742005+00:00",
+          "note": "曝光图片不足以确认量产规格及渠道安排。",
+          "readId": "rss-aab6a1bc13e53811",
+          "publishedAt": "2027-01-01T12:58:50+00:00",
+          "publisherGroup": "94G8LA",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "曝光图片不足以确认量产规格及渠道安排。",
+            "anchor": "其电池规格标签相对模糊"
+          }
+        },
+        {
+          "url": "https://www.ithome.com/1/050/691.htm",
+          "company": "华为",
+          "name": "IT之家",
+          "purpose": "news",
+          "stages": [
+            "渠道与销售"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:13.766984+00:00",
+          "note": "配色和限时优惠无法支持渠道政策长期变化。",
+          "readId": "rss-e4fbec891fd476b3",
+          "publishedAt": "2027-01-01T01:10:52+00:00",
+          "publisherGroup": "华为",
+          "bodyReview": {
+            "decision": "hold",
+            "reason": "配色和限时优惠无法支持渠道政策长期变化。",
+            "anchor": "购机可享至高 378 元赠礼优惠"
+          }
+        },
+        {
+          "url": "https://iflytek.zhiye.com/social/detail?jobAdId=b3cb393c-b37e-4b1a-a6bb-88af35871a09",
+          "company": "科大讯飞",
+          "name": "AI研究院-数学教研员（小初）-合肥",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "read",
+          "checkedAt": "2027-01-02T00:38:17.069394+00:00",
+          "note": "同一岗位ID当前正文与11月12日观察版本存在实质变化，实际修改时间未披露；不能据文字删除推断职责取消、团队合并或扩缩编。标题与正文的学段边界待核，学习机归属、人数、汇报线及成效未知。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "company": "猿辅导（小猿）",
+          "name": "算法实习生-多模态文档理解",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2027-01-02T00:38:27.997048+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/0223c4d9-1a3a-4d44-b3da-ce58723e1311",
+          "company": "作业帮",
+          "name": "题库教研（D111300）",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统",
+            "质量与合规"
+          ],
+          "state": "error",
+          "checkedAt": "2027-01-02T00:38:28.015060+00:00",
+          "note": "浏览器未能复核既有岗位职责锚点。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "算法实习生-多模态文档理解",
+          "purpose": "recruitment",
+          "stages": [
+            "研发与系统",
+            "质量与合规"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/fenbi/45505#/job/5ecdce43-9ab2-48bb-ade9-ff021311daef",
+          "checkedAt": "2027-01-02T08:38:25.319052+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "作业帮",
+          "name": "教研实习生（D111629）",
+          "purpose": "recruitment",
+          "stages": [
+            "需求与规划",
+            "研发与系统"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/1a72785c-8ca4-4b9b-85e6-e28a2fdc73fb",
+          "checkedAt": "2027-01-02T08:38:25.319052+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "作业帮",
+          "name": "电商运营（D111648）",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "供应链与采购",
+            "经营与组织"
+          ],
+          "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/52663bd8-7c2f-4c72-abeb-0d2a0b3a2cb5",
+          "checkedAt": "2027-01-02T08:38:25.319052+08:00",
+          "state": "error",
+          "note": "官方岗位详情加载超时，未取得当前职责与业务范围。"
+        },
+        {
+          "company": "科沃斯",
+          "name": "产品线经理",
+          "url": "https://mall.ecovacs.cn/job-detail-516.html",
+          "checkedAt": "2027-01-02T00:38:31.338055+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "渠道与销售",
+            "制造与交付"
+          ],
+          "state": "read",
+          "note": "复核产品线经理对老产品退市的职责，未见审批权。"
+        },
+        {
+          "company": "石头科技",
+          "name": "石头科技",
+          "url": "https://mall.roborock.com/introduction/jobs",
+          "checkedAt": "2027-01-02T00:38:31.146146+00:00",
+          "purpose": "recruitment",
+          "stages": [
+            "制造与交付"
+          ],
+          "state": "error",
+          "note": "招聘页未取得岗位正文。"
+        },
+        {
+          "company": "美国法院",
+          "name": "美国法院",
+          "url": "https://law.justia.com/cases/federal/district-courts/california/candce/5%3A2026cv06345/472931/68/",
+          "checkedAt": "2027-01-02T00:38:31.593817+00:00",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "error",
+          "note": "公开裁定镜像访问受阻，未核实新进展。"
+        },
+        {
+          "company": "澜起科技",
+          "name": "澜起科技",
+          "url": "https://www.montage-tech.com/cn",
+          "checkedAt": "2027-01-02T00:38:37.787311+00:00",
+          "purpose": "practice",
+          "stages": [
+            "供应链与采购"
+          ],
+          "state": "error",
+          "note": "企业入口重定向未取得公告原文。"
+        },
+        {
+          "company": "作业帮",
+          "name": "作业帮",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2027-01-02T00:39:23.778422+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "note": "核对智能硬件中心自述，未确认团队变化。"
+        },
+        {
+          "company": "科大讯飞",
+          "name": "科大讯飞",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2027-01-02T00:38:31.567616+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "note": "核对学习机答疑与精准学功能，效果有待验证。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "name": "猿辅导（小猿）",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2027-01-02T00:38:31.692660+00:00",
+          "purpose": "practice",
+          "stages": [
+            "需求与规划"
+          ],
+          "state": "read",
+          "note": "配套应用说明支持多孩子与多设备管理。"
+        }
+      ],
+      "failedSources": [
+        "浏览器未能复核既有岗位职责锚点。",
+        "官方岗位详情加载超时，未取得当前职责与业务范围。",
+        "招聘页未取得岗位正文。",
+        "公开裁定镜像访问受阻，未核实新进展。",
+        "企业入口重定向未取得公告原文。"
+      ],
+      "knownGaps": [
+        "作业帮与小猿职位详情超时，学习硬件仅核到讯飞教研正文。",
+        "DRAM 案镜像访问失败，未确认新裁定。三星换代缺料号级原始通知，集邦预测已收录。",
+        "科沃斯公告依赖媒体转述，离线期间指令是否补发、是否重复执行待核。作业帮介绍和三星报道首次超时后重试成功。"
+      ],
+      "coverageCheck": {
+        "newsResearch": {
+          "passed": true,
+          "bodyCount": 7,
+          "publisherGroups": [
+            "AKIBA PC Hotline!",
+            "AMD",
+            "TrendForce",
+            "Wccftech",
+            "华为",
+            "科沃斯"
+          ],
+          "requiredBodies": 6,
+          "requiredPublisherGroups": 3
+        },
+        "passed": true,
+        "companies": [
+          "作业帮",
+          "华为",
+          "猿辅导（小猿）",
+          "科大讯飞",
+          "科沃斯"
+        ],
+        "stages": [
+          "供应链与采购",
+          "制造与交付",
+          "服务与生命周期",
+          "渠道与销售",
+          "质量与合规",
+          "需求与规划"
+        ],
+        "recruitmentCompanies": [
+          "科大讯飞",
+          "科沃斯"
+        ],
+        "gaps": [],
+        "usableSources": 14
+      },
+      "successfulScan": true,
+      "completedAt": "2027-01-02T00:40:01.615047+00:00",
       "reviewedCount": 1,
       "selectedCount": 1
     }

@@ -125,7 +125,7 @@
         }
       ],
       "updatedAt": "2026-11-26T10:50:29.664312+00:00",
-      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "作业帮"
@@ -182,7 +182,7 @@
         }
       ],
       "updatedAt": "2026-11-17T00:46:36.233260+00:00",
-      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "科大讯飞",
@@ -245,7 +245,7 @@
         }
       ],
       "updatedAt": "2026-11-29T00:43:13.670269+00:00",
-      "reviewedAt": "2027-01-01T10:39:08.655672+00:00",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
       "lastReviewStatus": "reviewed",
       "aliases": [
         "猿辅导",
@@ -9909,6 +9909,45 @@
           "note": "核查机型产品页，未据其推断跨端照片留存期限。"
         }
       ]
+    },
+    {
+      "completedAt": "2027-01-02T00:40:07.567798+00:00",
+      "summary": "复核三家学习机资料，产品介绍未提供新的岗位职责证据。",
+      "checks": [
+        {
+          "company": "作业帮",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "作业帮智能 · 品牌介绍",
+          "url": "https://smart.zuoyebang.com/about",
+          "checkedAt": "2027-01-02T00:39:23.778422+00:00",
+          "state": "body",
+          "note": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。"
+        },
+        {
+          "company": "科大讯飞",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "科大讯飞 · AI学习机",
+          "url": "https://edu.iflytek.com/solution/family/learning-pad",
+          "checkedAt": "2027-01-02T00:38:31.567616+00:00",
+          "state": "body",
+          "note": "官方说明部分资源按学段、教材和机型限定，渠道应按购买型号核对；未见可比较提分结果。"
+        },
+        {
+          "company": "猿辅导（小猿）",
+          "categoryIds": [
+            "tablet"
+          ],
+          "name": "小猿智能设备 · App Store开发者说明",
+          "url": "https://apps.apple.com/cn/app/id6738277050",
+          "checkedAt": "2027-01-02T00:38:31.692660+00:00",
+          "state": "body",
+          "note": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。"
+        }
+      ]
     }
   ],
   "history": [
@@ -15959,6 +15998,27 @@
           ]
         }
       }
+    },
+    {
+      "profileId": "zuoyebang-tablet",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
+      "status": "reviewed",
+      "assessment": "品牌说明把聪明学系统用于多款学习产品，未公布各型号资源覆盖及实测收益。",
+      "changes": {}
+    },
+    {
+      "profileId": "iflytek-tablet",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
+      "status": "reviewed",
+      "assessment": "官方说明部分资源按学段、教材和机型限定，渠道应按购买型号核对；未见可比较提分结果。",
+      "changes": {}
+    },
+    {
+      "profileId": "yuan-tablet",
+      "reviewedAt": "2027-01-02T00:40:07.567798+00:00",
+      "status": "reviewed",
+      "assessment": "开发者说明列出时长、答案解析和多设备管理；具体权限随设备与应用版本核验。",
+      "changes": {}
     }
   ],
   "reference": {

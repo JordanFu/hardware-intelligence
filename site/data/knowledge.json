@@ -248,91 +248,43 @@
       "updatedAt": "2026-12-30T10:45:31.427426+00:00"
     },
     "chain-7": {
-      "attemptedAt": "2027-01-01T10:39:34.857534+00:00",
+      "attemptedAt": "2027-01-02T00:40:40.632325+00:00",
       "status": "partial",
-      "assessment": "华为笔记同步排障涉及账号、开关和云空间。寄修协议要求用户自行准备备份，授权中心无权代存。客服可提示家长先核对资料能否打开。",
+      "assessment": "媒体转述重启和等待步骤，仅有部分恢复反馈。客服在连接恢复后仍需确认原任务是否完成。",
       "gaps": [
-        "尚缺维修后资料可恢复比例和服务时长分布。"
+        "缺失任务重放和数据一致性实测。"
       ],
       "reviewedFields": [
+        "exercise",
         "flow",
         "team"
       ],
       "evidence": [
         {
-          "itemId": "d03-sync",
-          "title": "送修前笔记显示“正在同步”，家长怎样确认最后一页已传过去？",
+          "itemId": "j02-5723f952434e113b",
+          "title": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
           "facts": [
             {
-              "claim": "支持文档提供了单份笔记同步异常时的上传端操作。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-              "locator": "第七节·部分华为笔记无法同步"
+              "claim": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "正文相关段落"
             },
             {
-              "claim": "华为说明同一账号开启笔记同步的设备会同步删除数据。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
-              "locator": "华为云空间·HarmonyOS 5.0及以上"
+              "claim": "报道汇总了配网异常和实体按键无响应的反馈。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "公开反馈段"
             }
           ],
-          "boundary": "文档针对华为笔记及适用的云空间版本。另一台设备能否读到特定学生的笔记、关机前最后一次修改是否上传，均需实测。",
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
           "sources": [
             {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-              "publisherGroup": "华为",
-              "name": "华为",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "43846c6a25114d0d92e2dc21f2d48edec0b8a67d279f586041e538502a78ddff",
-              "readAt": "2026-12-03T01:21:56.582360+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16024005/",
-              "publisherGroup": "华为",
-              "name": "华为",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "939d62b6fc913e250949b78e0d6c6a6ad67ccbae572c19089ca298b71c0c6336",
-              "readAt": "2026-12-03T01:21:56.599797+00:00",
-              "coverage": "body"
-            }
-          ]
-        },
-        {
-          "itemId": "d02-terms",
-          "title": "学生平板要寄修，谁负责备份作业和笔记？",
-          "facts": [
-            {
-              "claim": "协议写明用户与寄修中心在备份环节的职责范围。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
-              "locator": "寄修协议·检测和维修条款"
-            },
-            {
-              "claim": "平板指引要求可开机时提前备份。",
-              "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
-              "locator": "设备维修前的准备工作"
-            }
-          ],
-          "boundary": "适用于华为协议列明的寄修服务。打开学习笔记是研究提出的验收方法，实际恢复率及第三方应用可恢复范围尚待实测。",
-          "sources": [
-            {
-              "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
-              "publisherGroup": "华为",
-              "name": "华为",
-              "publishedAt": "2026-11-19",
-              "role": "official",
-              "textHash": "4ec77ce25b139aed84c240425e9ac24b44a4b827883454b47a986b5b5d13fe03",
-              "readAt": "2026-12-02T10:40:04.227612+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn15995554/",
-              "publisherGroup": "华为",
-              "name": "华为",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "c5956e9c32a4eab0cb4e76c93bd03fe4ca874a92cec5ba0db6042bb79d809dee",
-              "readAt": "2026-12-02T10:40:05.220195+00:00",
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/817.htm",
+              "publishedAt": "2027-01-01T12:48:57+00:00",
+              "publisherGroup": "科沃斯",
+              "role": "media",
+              "textHash": "32ec394fa21eb62052232ed8e47b3b0e557914db207029953e82b80e1a117f1c",
+              "readAt": "2027-01-02T00:38:13.752315+00:00",
               "coverage": "body"
             }
           ]
@@ -340,21 +292,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "d03-sync",
-          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15931676/",
-          "checkedAt": "2027-01-01T10:38:02.810714+00:00",
+          "itemId": "j02-5723f952434e113b",
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "checkedAt": "2027-01-02T00:38:13.752315+00:00",
           "state": "body",
-          "note": "华为笔记同步排障涉及账号、开关和云空间。寄修协议要求用户自行准备备份，授权中心无权代存。客服可提示家长先核对资料能否打开。"
-        },
-        {
-          "itemId": "d02-terms",
-          "url": "https://consumer.huawei.com/cn/support/legal/express-repair-agreement/",
-          "checkedAt": "2027-01-01T10:37:55.999668+00:00",
-          "state": "body",
-          "note": "华为笔记同步排障涉及账号、开关和云空间。寄修协议要求用户自行准备备份，授权中心无权代存。客服可提示家长先核对资料能否打开。"
+          "note": "媒体转述重启和等待步骤，仅有部分恢复反馈。客服在连接恢复后仍需确认原任务是否完成。"
         }
       ],
-      "reviewedAt": "2027-01-01T10:39:34.857534+00:00",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
       "patch": {
         "basics": "OTA 是远程软件更新；支持周期、回滚和停止服务的安排也是产品承诺。 对互联设备，还应检查所有权转移、恢复出厂与退出时的数据处理；这些是从岗位职责提炼的验收问题，不能视为全行业已落实的规范。",
         "exercise": "追踪一次服务事件，从用户发现到真正恢复使用，找出重复解释和重复操作。 补充一次设备转售或恢复出厂场景，列清设备、账号和云端数据的处理责任与验证证据。 对返修场景增加购买证明、排障记录、寄送指引与恢复使用四步，检查哪些信息能在授权范围内复用，避免用户重复解释。 阅读器迁移时核对账号、上传标志、私密设置与新设备本地可读状态；书架中的一条记录不能单独证明文件已经恢复。 阅读器换机后分别验证独立笔记、书内批注和源文件；让用户核对原账号、服务器和同步开关，并在两台设备上检查文档目录和恢复版本。 选一份模拟笔记，写入可区分版本的末页标记，核对两端账号、同步开关、云空间容量，再在另一台设备打开这份笔记记录可见版本。保留原始笔记。",
@@ -517,9 +462,20 @@
             "d03-sync"
           ],
           "updatedAt": "2026-12-03T01:28:18.156140+00:00"
+        },
+        {
+          "id": "offline-task-replay",
+          "title": "离线后重新上线，原任务完成了几次？",
+          "learning": "科沃斯离线事件中，媒体转述了重启建议，部分用户反馈恢复。在线图标只能回答连接状态，不能确认断网前的任务是否丢失或重复。",
+          "application": "学习机测试可在作业已接收、回执尚未发出时断网。客服保留原任务号，设备端核对本地记录，云端检查补发与去重，家长端确认只出现一份正确结果。缺失、重复和延迟分开统计。",
+          "boundary": "面向有任务缓存和回执机制的产品设计的验收建议。科沃斯未在该报道中证实任务重复或丢失。",
+          "itemIds": [
+            "j02-5723f952434e113b"
+          ],
+          "updatedAt": "2027-01-02T00:40:40.632325+00:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:28:18.156140+00:00"
+      "updatedAt": "2027-01-02T00:40:40.632325+00:00"
     },
     "track-5": {
       "attemptedAt": "2026-12-31T00:44:06.003419+00:00",
@@ -1610,52 +1566,42 @@
       "updatedAt": "2027-01-01T10:39:34.857534+00:00"
     },
     "chain-5": {
-      "attemptedAt": "2026-12-31T00:44:06.003419+00:00",
+      "attemptedAt": "2027-01-02T00:40:40.632325+00:00",
       "status": "partial",
-      "assessment": "美国消费品安全委员会公告说明，收到早期充电线的用户仍需申请电池更换套件。旧措施执行记录不能代替后续措施的完成证据。",
+      "assessment": "故障反馈同时涉及实体按键与配网，验收时分别记录本地动作、重新联网及任务结果，按原故障样本计算通过率。",
       "gaps": [
-        "澳大利亚公告与厂商后续操作页读取失败，未核实跨地区处理差异。"
+        "未披露各型号故障数和恢复分母。"
       ],
       "reviewedFields": [
-        "flow",
-        "pitfall"
+        "exercise",
+        "metrics"
       ],
       "evidence": [
         {
-          "itemId": "e25-yoto",
-          "title": "儿童播放器召回方案升级，已经领过配件的家庭还要做什么？",
+          "itemId": "j02-5723f952434e113b",
+          "title": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
           "facts": [
             {
-              "claim": "第二轮通知覆盖已经领取上一轮配件的消费者。",
-              "sourceUrl": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-              "locator": "Remedy 段"
+              "claim": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "正文相关段落"
             },
             {
-              "claim": "首轮通知列明智能充电线。",
-              "sourceUrl": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
-              "locator": "原召回补救说明"
+              "claim": "报道汇总了配网异常和实体按键无响应的反馈。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "公开反馈段"
             }
           ],
-          "boundary": "两轮公开通知说明补救方案改变；公开资料没有给出逐户触达率、更换完成率或团队内部汇报关系。",
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
           "sources": [
             {
-              "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-              "publisherGroup": "美国消费品安全委员会",
-              "name": "美国消费品安全委员会",
-              "publishedAt": "2024-12-12",
-              "role": "official",
-              "textHash": "24dfdcb291f3624909affe7023bf39ad31d7ff9f9b0215a37f423703f9922801",
-              "readAt": "2026-11-25T10:42:58.281180+00:00",
-              "coverage": "body"
-            },
-            {
-              "url": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards",
-              "publisherGroup": "美国消费品安全委员会",
-              "name": "美国消费品安全委员会",
-              "publishedAt": "2024-04-11",
-              "role": "official",
-              "textHash": "cf583ab4e9acaaaf0fbae26c4d4a485a574b736b32470bb0423121463dc44ab8",
-              "readAt": "2026-11-25T10:42:58.464676+00:00",
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/817.htm",
+              "publishedAt": "2027-01-01T12:48:57+00:00",
+              "publisherGroup": "科沃斯",
+              "role": "media",
+              "textHash": "32ec394fa21eb62052232ed8e47b3b0e557914db207029953e82b80e1a117f1c",
+              "readAt": "2027-01-02T00:38:13.752315+00:00",
               "coverage": "body"
             }
           ]
@@ -1663,14 +1609,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "e25-yoto",
-          "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available",
-          "checkedAt": "2026-12-31T00:42:22.676156+00:00",
+          "itemId": "j02-5723f952434e113b",
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "checkedAt": "2027-01-02T00:38:13.752315+00:00",
           "state": "body",
-          "note": "美国消费品安全委员会公告说明，收到早期充电线的用户仍需申请电池更换套件。旧措施执行记录不能代替后续措施的完成证据。"
+          "note": "故障反馈同时涉及实体按键与配网，验收时分别记录本地动作、重新联网及任务结果，按原故障样本计算通过率。"
         }
       ],
-      "reviewedAt": "2026-12-31T00:44:06.003419+00:00",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
       "patch": {
         "flow": "风险识别与需求 → 验证证据、过程控制与上市条件 对有明确使用限制的设备，还要检查现场条件、训练和责任人员是否满足该型号说明，不能仅凭设备合格就认为现场可用。 对适用美国纽扣电池要求的产品，出货评审同时核对电池仓样件、使用与滥用测试、实物及包装警示和随附说明；不同版本的包材分别检查。 儿童可拆部件发生风险时，记录部件怎样脱落、包装识别码、销售渠道和售后处置凭证。分别记录涉及数量与已办理数量。 固件升级作为召回措施时，登记涉及的序列或批次、设备实际版本、通知和升级回执，再验证修复后的风险。 召回方案更改后，以设备批次和补救版本核对通知范围，分开记录已通知、领取套件及完成更换；在上一版登记为完成的用户仍可能需要第二次联系。",
         "team": "质量、安全、研发、制造与服务协同定义缺陷等级、放行权和整改验证。 MetalFab 官方资料要求指定激光安全负责人并限制进入受控区域的人员；这是特定产品的部署职责样本，不能替代其他产品的法规与风险评估。",
@@ -2121,49 +2067,57 @@
       "updatedAt": "2026-11-29T00:44:00.017373+00:00"
     },
     "chain-6": {
-      "attemptedAt": "2026-12-31T00:44:06.003419+00:00",
+      "attemptedAt": "2027-01-02T00:40:40.632325+00:00",
       "status": "partial",
-      "assessment": "光谷通知明确学习机归类、订单与物流关联、退款剔除、绩效门槛及协议上限。运营应分别追踪消费者抵扣额和企业结算额。",
+      "assessment": "常规内存与闪存的合约价预测方向不同。渠道核价须把实际进货批次与促销补贴拆开，不能从季度预测倒推终端售价。",
       "gaps": [
-        "尚未复核其他地区的规则与全渠道转化指标。"
+        "未核到具体渠道进货价及返利条件。"
       ],
       "reviewedFields": [
         "exercise",
-        "flow",
-        "metrics",
-        "team"
+        "metrics"
       ],
       "evidence": [
         {
-          "itemId": "wh-voucher-reconciliation",
-          "title": "学习机已用券成交，为什么财务还不能按券面额算回款？",
+          "itemId": "d30-1edca570de82282f",
+          "title": "内存看涨、闪存看跌，学习机该不该换料？",
           "facts": [
             {
-              "claim": "武汉东湖高新区的 2027 年线上消费券方案把学习机列入平板电脑。3C 类按实际售价最高补贴 15%，单件上限 500 元，具体标准由承办企业设计。",
-              "sourceUrl": "https://www.wehdz.gov.cn/2022/zmq_75779/tzgg_75784/202612/t20261218_2896730.shtml",
-              "locator": "补贴范围表"
+              "claim": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "行业预测首段"
             },
             {
-              "claim": "退货退款后拉动比不达标可能影响整期拨付。",
-              "sourceUrl": "https://www.wehdz.gov.cn/2022/zmq_75779/tzgg_75784/202612/t20261218_2896730.shtml",
-              "locator": "审核与结算统计口径"
+              "claim": "手机内存合约价格仍可能上涨。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "移动内存"
             },
             {
-              "claim": "重大调整需事前书面报审。",
-              "sourceUrl": "https://www.wehdz.gov.cn/2022/zmq_75779/tzgg_75784/202612/t20261218_2896730.shtml",
-              "locator": "活动要求第一条"
+              "claim": "嵌入式闪存合约价格预计环比转跌。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "嵌入式闪存段落"
             }
           ],
-          "boundary": "仅适用于这项地方活动。未核实具体商家入选、机型可用或实际拨付。岗位分工为研究建议。",
+          "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
           "sources": [
             {
-              "url": "https://www.wehdz.gov.cn/2022/zmq_75779/tzgg_75784/202612/t20261218_2896730.shtml",
-              "name": "武汉东湖高新区政务网",
-              "publishedAt": "2026-12-18T14:54:00+08:00",
+              "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "name": "TrendForce 原始预测",
               "role": "official",
-              "publisherGroup": "东湖高新区商务外事局",
-              "textHash": "c4637b687d56b286e076486242c31a082440ce29e2218273ac52369624e94c42",
-              "readAt": "2026-12-31T00:41:55.892702+00:00",
+              "publisherGroup": "TrendForce",
+              "publishedAt": "2026-12-29",
+              "textHash": "6fb69a82822a796636225d908102237477f5628b449a759f5a9a449f2c94f3ed",
+              "readAt": "2026-12-30T01:02:15.217837+00:00",
+              "coverage": "body"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/104.htm",
+              "publishedAt": "2026-12-29T07:04:09+00:00",
+              "publisherGroup": "TrendForce",
+              "role": "media",
+              "textHash": "2f568c7dc7035f6b56aae4d762f4ba1d2ebe8b047b34966489ce91447bb03c03",
+              "readAt": "2026-12-30T01:01:50.573732+00:00",
               "coverage": "body"
             }
           ]
@@ -2171,14 +2125,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "wh-voucher-reconciliation",
-          "url": "https://www.wehdz.gov.cn/2022/zmq_75779/tzgg_75784/202612/t20261218_2896730.shtml",
-          "checkedAt": "2026-12-31T00:41:55.892702+00:00",
+          "itemId": "d30-1edca570de82282f",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "checkedAt": "2027-01-02T00:38:31.682766+00:00",
           "state": "body",
-          "note": "光谷通知明确学习机归类、订单与物流关联、退款剔除、绩效门槛及协议上限。运营应分别追踪消费者抵扣额和企业结算额。"
+          "note": "常规内存与闪存的合约价预测方向不同。渠道核价须把实际进货批次与促销补贴拆开，不能从季度预测倒推终端售价。"
         }
       ],
-      "reviewedAt": "2026-12-31T00:44:06.003419+00:00",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
       "patch": {
         "flow": "用户需求与库存 → 定价、渠道政策、交付承诺与终端反馈 还需核对销售主体、支持地区、购买凭证与设备序列号在售后受理中的衔接。 为体验承诺保存门店地点、开放时间及演示预约入口，再分别核对预约、到店、试机和购买记录。 核对订单号对应的选店、可取通知和取货核验记录。教育优惠另核购买人资格；核算实际交付时再查门店交接。 在平台自营渠道分别标记运营备货建议、采购下单、预约入仓和分仓可售。核对商品与活动时段，定位缺货发生在哪一步。",
         "team": "销售、市场、计划、零售、财务对齐销售预测、货盘、促销与退货规则。 XREAL 的公开流程提示渠道与服务之间存在购买证据交接；研究时应确认能否复用已授权订单信息，减少用户重复提交。 作业帮区域岗位将代理商和门店签约、区域经营与总部市场反馈列为职责。签约职责只说明岗位接口，具体合同金额、返利及调价授权范围需查企业制度和实际审批。",
@@ -2775,47 +2729,42 @@
       "updatedAt": "2026-12-02T10:43:42.663793+00:00"
     },
     "track-3": {
-      "attemptedAt": "2026-12-31T00:44:06.003419+00:00",
+      "attemptedAt": "2027-01-02T00:40:40.632325+00:00",
       "status": "partial",
-      "assessment": "Whisper Tiny En 模型卡将首个输出的等待与后续逐个生成的耗时分开，测试输入有时长限制。不能将解码速度直接当作整句听写时延。",
+      "assessment": "澜起两款电源管理芯片分别面向不同客户端模组。评估端侧设备选型前先确认主板使用模组还是焊接颗粒，再核模组接口。",
       "gaps": [
-        "未完成不同设备的驱动适配、能耗与中文数据集核验。"
+        "缺具体设备设计导入和验证记录。"
       ],
       "reviewedFields": [
-        "constraint",
-        "metrics"
+        "chain",
+        "constraint"
       ],
       "evidence": [
         {
-          "itemId": "e28-hf",
-          "title": "“2 毫秒”从哪一步算起？拆开端侧听写的两段耗时",
+          "itemId": "d30-605c97c8e93707cb",
+          "title": "澜起两款内存供电芯片量产，采购先核对模组类型",
           "facts": [
             {
-              "claim": "高通在该卡的示例任务中列出编码器的估算推理时间。",
-              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-              "locator": "Profile Job summary of WhisperEncoder / WhisperDecoder"
+              "claim": "据 IT 之家报道，澜起宣布量产两款客户端电源管理芯片。M88P5200 面向 LPDDR5 LPCAMM2，M88P5120 面向 DDR5 的台式机及笔记本内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "正文相关段落"
             },
             {
-              "claim": "同份示例的解码器估算时间是 2.06 毫秒。",
-              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-              "locator": "WhisperDecoder"
-            },
-            {
-              "claim": "该模型卡列了平均解码长度假设。",
-              "sourceUrl": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-              "locator": "模型说明"
+              "claim": "产品分别适配两类内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "报道第三段"
             }
           ],
-          "boundary": "固定版本的英文模型卡及参考设备示例。未在国内学习机上实测，儿童普通话识别正确率、散热和功耗仍待验证。",
+          "boundary": "依据媒体转述，未取得厂商规格书或客户验证记录。流程为研究建议，未确认任何学习机已采用。",
           "sources": [
             {
-              "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-              "publisherGroup": "高通 Qualcomm AI Hub",
-              "name": "高通 Qualcomm AI Hub",
-              "publishedAt": null,
-              "role": "official",
-              "textHash": "e465a8252c4d27dbdd2eb243089d205e51abd8754e462f429ce4102d48659600",
-              "readAt": "2026-11-28T10:43:18.144579+00:00",
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/652.htm",
+              "publishedAt": "2026-12-30T04:03:24+00:00",
+              "publisherGroup": "澜起科技",
+              "role": "media",
+              "textHash": "335b1b9e30ff786a43c1395eb6961fc55f29475c03d2632244838a9a52d1aea6",
+              "readAt": "2026-12-30T10:42:56.966951+00:00",
               "coverage": "body"
             }
           ]
@@ -2823,14 +2772,14 @@
       ],
       "sourceChecks": [
         {
-          "itemId": "e28-hf",
-          "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En/raw/f2cde1a0fd50698585747f8e25a8c53ce058b2bf/README.md",
-          "checkedAt": "2026-12-31T00:42:23.119761+00:00",
+          "itemId": "d30-605c97c8e93707cb",
+          "url": "https://www.ithome.com/1/049/652.htm",
+          "checkedAt": "2027-01-02T00:38:31.191671+00:00",
           "state": "body",
-          "note": "Whisper Tiny En 模型卡将首个输出的等待与后续逐个生成的耗时分开，测试输入有时长限制。不能将解码速度直接当作整句听写时延。"
+          "note": "澜起两款电源管理芯片分别面向不同客户端模组。评估端侧设备选型前先确认主板使用模组还是焊接颗粒，再核模组接口。"
         }
       ],
-      "reviewedAt": "2026-12-31T00:44:06.003419+00:00",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
       "patch": {
         "chain": "芯片 / 模组 → SDK与模型转换 → 板端运行时和驱动 → 整机集成。RKNN示例把转换工具、Python或C/C++接口与NPU内核驱动分层；模型文件交接不能替代运行环境核对。",
         "metrics": "同一任务下的延迟、功耗、内存与准确性 不同层级运行频率不能直接替代端到端响应延迟；需固定任务、系统边界和设备版本，再测功耗、内存与效果。 对Jetson样本还应记录功耗模式、核心/频率配置和温度日志；模组监测功耗不等于整机功耗，配置与散热条件不同的成绩不能直接比较。 MLPerf Tiny 固定任务及质量门槛，再比较时延和单次推理能耗；说明测试集、负载、配置和测量范围。比较整机续航时还需连续使用和待机耗能。 记录端侧语言模型测试所用数据集、准确性、模型大小与实际执行后端。相同芯片标称值不能替代运行配置。 语音设备验收按朗读与自由回答分组，分别核说话人、题目是否跨训练与测试集；保留人工转写与模型输出。词错误率、教学评分与整机时延分别测量。 录音转写增加一项单独验收：逐段对照原音，统计包含无依据新增整句的片段数，并注明样本、分母和非人声时段。 生成式听写分别交付首个 token 和后续每步的耗时，注明输出长度、模型版本和参考设备。面向学生的整句显示与评分返回另在目标整机计时。",
@@ -5199,6 +5148,23 @@
           "hash": "a4c36c353b6b8208f23279cb90fec51bdf3be8ae8e623cbcfb80204fe364150c",
           "decision": "integrated",
           "reason": "在版本组合之外增加设备角色方向和反向验证，避免把被连接能力解释为发起能力。"
+        }
+      ]
+    },
+    {
+      "completedAt": "2027-01-02T00:40:40.632325+00:00",
+      "reviewedNodes": [
+        "chain-5",
+        "chain-6",
+        "track-3",
+        "chain-7"
+      ],
+      "decisions": [
+        {
+          "itemId": "j02-5723f952434e113b",
+          "hash": "6eaf66af4a0322fd2d842e048c9fba7cc667337ef8816dc305c02d147bab5c66",
+          "decision": "integrated",
+          "reason": "补充回执丢失时按原任务编号复核结果唯一性的验收方法。"
         }
       ]
     }
@@ -32865,6 +32831,256 @@
           "checkedAt": "2027-01-01T10:37:48.989136+00:00",
           "state": "body",
           "note": "华为全景智记将设备按发起端和被连接端分表，MatePad Mini 两个角色都列明版本。联调时把角色和系统版本同时写进验收记录。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-5",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
+      "status": "partial",
+      "assessment": "故障反馈同时涉及实体按键与配网，验收时分别记录本地动作、重新联网及任务结果，按原故障样本计算通过率。",
+      "gaps": [
+        "未披露各型号故障数和恢复分母。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "j02-5723f952434e113b",
+          "title": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
+          "facts": [
+            {
+              "claim": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "正文相关段落"
+            },
+            {
+              "claim": "报道汇总了配网异常和实体按键无响应的反馈。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "公开反馈段"
+            }
+          ],
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/817.htm",
+              "publishedAt": "2027-01-01T12:48:57+00:00",
+              "publisherGroup": "科沃斯",
+              "role": "media",
+              "textHash": "32ec394fa21eb62052232ed8e47b3b0e557914db207029953e82b80e1a117f1c",
+              "readAt": "2027-01-02T00:38:13.752315+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "j02-5723f952434e113b",
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "checkedAt": "2027-01-02T00:38:13.752315+00:00",
+          "state": "body",
+          "note": "故障反馈同时涉及实体按键与配网，验收时分别记录本地动作、重新联网及任务结果，按原故障样本计算通过率。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-6",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
+      "status": "partial",
+      "assessment": "常规内存与闪存的合约价预测方向不同。渠道核价须把实际进货批次与促销补贴拆开，不能从季度预测倒推终端售价。",
+      "gaps": [
+        "未核到具体渠道进货价及返利条件。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "metrics"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d30-1edca570de82282f",
+          "title": "内存看涨、闪存看跌，学习机该不该换料？",
+          "facts": [
+            {
+              "claim": "集邦咨询预计 2027 年一季度常规 DRAM 合约价环比上涨 3%–8%，NAND Flash 整体合约价下降 3%–8%",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "行业预测首段"
+            },
+            {
+              "claim": "手机内存合约价格仍可能上涨。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "移动内存"
+            },
+            {
+              "claim": "嵌入式闪存合约价格预计环比转跌。",
+              "sourceUrl": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "locator": "嵌入式闪存段落"
+            }
+          ],
+          "boundary": "行业预测非学习机报价。示例为假设，未含返修风险和延期损失。",
+          "sources": [
+            {
+              "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+              "name": "TrendForce 原始预测",
+              "role": "official",
+              "publisherGroup": "TrendForce",
+              "publishedAt": "2026-12-29",
+              "textHash": "6fb69a82822a796636225d908102237477f5628b449a759f5a9a449f2c94f3ed",
+              "readAt": "2026-12-30T01:02:15.217837+00:00",
+              "coverage": "body"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/104.htm",
+              "publishedAt": "2026-12-29T07:04:09+00:00",
+              "publisherGroup": "TrendForce",
+              "role": "media",
+              "textHash": "2f568c7dc7035f6b56aae4d762f4ba1d2ebe8b047b34966489ce91447bb03c03",
+              "readAt": "2026-12-30T01:01:50.573732+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d30-1edca570de82282f",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "checkedAt": "2027-01-02T00:38:31.682766+00:00",
+          "state": "body",
+          "note": "常规内存与闪存的合约价预测方向不同。渠道核价须把实际进货批次与促销补贴拆开，不能从季度预测倒推终端售价。"
+        }
+      ]
+    },
+    {
+      "nodeId": "track-3",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
+      "status": "partial",
+      "assessment": "澜起两款电源管理芯片分别面向不同客户端模组。评估端侧设备选型前先确认主板使用模组还是焊接颗粒，再核模组接口。",
+      "gaps": [
+        "缺具体设备设计导入和验证记录。"
+      ],
+      "reviewedFields": [
+        "chain",
+        "constraint"
+      ],
+      "changes": {},
+      "lessonChanges": [],
+      "evidence": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "title": "澜起两款内存供电芯片量产，采购先核对模组类型",
+          "facts": [
+            {
+              "claim": "据 IT 之家报道，澜起宣布量产两款客户端电源管理芯片。M88P5200 面向 LPDDR5 LPCAMM2，M88P5120 面向 DDR5 的台式机及笔记本内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "正文相关段落"
+            },
+            {
+              "claim": "产品分别适配两类内存模组。",
+              "sourceUrl": "https://www.ithome.com/1/049/652.htm",
+              "locator": "报道第三段"
+            }
+          ],
+          "boundary": "依据媒体转述，未取得厂商规格书或客户验证记录。流程为研究建议，未确认任何学习机已采用。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/652.htm",
+              "publishedAt": "2026-12-30T04:03:24+00:00",
+              "publisherGroup": "澜起科技",
+              "role": "media",
+              "textHash": "335b1b9e30ff786a43c1395eb6961fc55f29475c03d2632244838a9a52d1aea6",
+              "readAt": "2026-12-30T10:42:56.966951+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "d30-605c97c8e93707cb",
+          "url": "https://www.ithome.com/1/049/652.htm",
+          "checkedAt": "2027-01-02T00:38:31.191671+00:00",
+          "state": "body",
+          "note": "澜起两款电源管理芯片分别面向不同客户端模组。评估端侧设备选型前先确认主板使用模组还是焊接颗粒，再核模组接口。"
+        }
+      ]
+    },
+    {
+      "nodeId": "chain-7",
+      "reviewedAt": "2027-01-02T00:40:40.632325+00:00",
+      "status": "partial",
+      "assessment": "媒体转述重启和等待步骤，仅有部分恢复反馈。客服在连接恢复后仍需确认原任务是否完成。",
+      "gaps": [
+        "缺失任务重放和数据一致性实测。"
+      ],
+      "reviewedFields": [
+        "exercise",
+        "flow",
+        "team"
+      ],
+      "changes": {},
+      "lessonChanges": [
+        {
+          "before": null,
+          "after": {
+            "id": "offline-task-replay",
+            "title": "离线后重新上线，原任务完成了几次？",
+            "learning": "科沃斯离线事件中，媒体转述了重启建议，部分用户反馈恢复。在线图标只能回答连接状态，不能确认断网前的任务是否丢失或重复。",
+            "application": "学习机测试可在作业已接收、回执尚未发出时断网。客服保留原任务号，设备端核对本地记录，云端检查补发与去重，家长端确认只出现一份正确结果。缺失、重复和延迟分开统计。",
+            "boundary": "面向有任务缓存和回执机制的产品设计的验收建议。科沃斯未在该报道中证实任务重复或丢失。",
+            "itemIds": [
+              "j02-5723f952434e113b"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "itemId": "j02-5723f952434e113b",
+          "title": "科沃斯部分扫地机离线后陆续恢复，客服何时可以结单？",
+          "facts": [
+            {
+              "claim": "IT之家转述科沃斯公告，建议在网络信号良好处重启地宝，等两分钟再使用。部分用户反馈恢复。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "正文相关段落"
+            },
+            {
+              "claim": "报道汇总了配网异常和实体按键无响应的反馈。",
+              "sourceUrl": "https://www.ithome.com/1/050/817.htm",
+              "locator": "公开反馈段"
+            }
+          ],
+          "boundary": "媒体转述与用户反馈，未核到独立公告原件、故障根因、受影响规模或全量恢复率。学习机流程为研究建议。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/817.htm",
+              "publishedAt": "2027-01-01T12:48:57+00:00",
+              "publisherGroup": "科沃斯",
+              "role": "media",
+              "textHash": "32ec394fa21eb62052232ed8e47b3b0e557914db207029953e82b80e1a117f1c",
+              "readAt": "2027-01-02T00:38:13.752315+00:00",
+              "coverage": "body"
+            }
+          ]
+        }
+      ],
+      "sourceChecks": [
+        {
+          "itemId": "j02-5723f952434e113b",
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "checkedAt": "2027-01-02T00:38:13.752315+00:00",
+          "state": "body",
+          "note": "媒体转述重启和等待步骤，仅有部分恢复反馈。客服在连接恢复后仍需确认原任务是否完成。"
         }
       ]
     }
